@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aviation Weather Learning Hub — METAR and TAF in Plain Words | Noryvello</title>
+<meta name="description" content="Aviation weather explained in plain words: how to read a METAR report and a TAF forecast, the hazards pilots watch for, and how forecasts are used in flight planning.">
+<link rel="canonical" href="https://noryvello.github.io/aviation-weather-learning-hub/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Aviation Weather Learning Hub — METAR and TAF in Plain Words">
+<meta property="og:description" content="Aviation weather explained in plain words: how to read a METAR report and a TAF forecast, the hazards pilots watch for, and how forecasts are used in flight planning.">
+<meta property="og:url" content="https://noryvello.github.io/aviation-weather-learning-hub/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}
+.brand a{text-decoration:none}
+.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px;text-shadow:0 2px 0 rgba(255,255,255,.7)}
+.answer{background:rgba(255,255,255,.78);backdrop-filter:blur(8px);box-shadow:0 12px 26px rgba(30,41,59,.12),inset 0 1px 0 #fff;border:1px solid rgba(255,255,255,.85);border-radius:12px;padding:14px 16px;font-size:16.5px;margin:14px 0}
+h2{font-size:21px;margin:26px 0 8px}
+ol,ul{margin:8px 0 8px 22px}
+li{margin:5px 0}
+.faq{background:rgba(255,255,255,.78);backdrop-filter:blur(8px);box-shadow:0 12px 26px rgba(30,41,59,.12),inset 0 1px 0 #fff;border:1px solid rgba(255,255,255,.85);border-radius:12px;padding:14px 16px;margin:10px 0}
+.faq h3{font-size:16.5px;margin-bottom:4px}
+.note{font-size:14px;color:#64748b}
+.links a{color:#4338ca}
+footer{margin-top:36px;font-size:13.5px;color:#64748b}
+.calc{background:rgba(255,255,255,.78);backdrop-filter:blur(8px);box-shadow:0 12px 26px rgba(30,41,59,.12),inset 0 1px 0 #fff;border:1px solid rgba(255,255,255,.85);border-radius:12px;padding:16px;margin:14px 0}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}
+.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.warn{background:rgba(255,251,235,.9);border:1px solid #fde68a;border-radius:12px;padding:14px 16px;margin:14px 0;font-size:15px}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does METAR stand for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "METAR is a routine weather report for an airport, issued usually every hour. It describes the current weather in a short code: wind, visibility, cloud, temperature and pressure. The name comes from the French for aviation routine weather report."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does TAF stand for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TAF is a forecast for an airport, usually for the next 9, 24 or 30 hours. It uses almost the same code as a METAR, with extra groups called TEMPO for temporary changes and BECMG for gradual changes. Pilots always check the latest TAF before a flight."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does 9999 mean in a METAR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It means visibility of 10 kilometres or more — the best value the code can show. Smaller numbers mean shorter visibility: 5000 is five kilometres and 1500 is one and a half kilometres."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do FEW, SCT, BKN and OVC mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They describe how much of the sky is covered by cloud: FEW means a few clouds, SCT means scattered, BKN means broken and OVC means overcast. The number after them is the height of the cloud base in hundreds of feet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use a weather app instead of a METAR or TAF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For everyday life, yes. For flying, no. Pilots must use official aviation weather sources, which publish METARs, TAFs and warnings on a strict schedule in standard formats. A general weather app does not replace them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do flights divert because of weather?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually because the cloud base or visibility at the destination is below the safe minimum for landing, or because a hazard such as a thunderstorm sits over the airport. The aircraft then flies to its alternate airport, which was chosen during pre-flight planning."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<div class="brand"><a href="../"><span class="n">Nory</span><span class="v">vello</span></a></div>
+<h1>Aviation Weather Learning Hub</h1>
+<p class="answer">Pilots read the weather in a special shorthand called METAR and TAF — short coded reports that pack wind, visibility, cloud and forecasts into a few lines. This guide decodes both formats in plain words, explains the hazards pilots watch for, and shows how forecasts are used before a flight. It is for learning only, never for flight planning.</p>
+<h2>Why weather matters in aviation</h2>
+<p>Weather is the one part of flying that no pilot controls. An aircraft can be built, fuelled and loaded perfectly, but if the weather at the destination is below safe limits, the flight cannot land there. Fog can hide a runway, ice can change the shape of a wing, a thunderstorm can throw an aircraft around, and a strong crosswind can make landing impossible. Every flight, from a training hop to a long-distance service, starts with a weather check.</p>
+<p>Pilots think about weather in three places: the departure airport, the route, and the destination — plus an alternate airport, in case the destination becomes unusable. A flight can be perfect at departure and impossible at arrival, so the destination forecast matters as much as the departure weather. That is why pilots read both a report of current weather and a forecast of what is coming.</p>
+<p>The reports pilots use are coded, because they were designed for radio and teletype when every character cost time. The codes look strange at first — strings of letters and numbers with no spaces wasted — but they follow strict rules, and once you know the rules you can read them almost as fast as plain words. This guide teaches those rules, one piece at a time, using teaching examples that are clearly labelled and not live reports.</p>
+<p>Why learn to read them if you are not a pilot? Because the codes are the language of aviation weather, and understanding them turns a wall of letters into a picture of the sky. A passenger who can read a METAR can understand why a flight is delayed. A student pilot can practise reading before ever sitting in an aircraft. And anyone curious about flying can see how much care goes into a decision that passengers never see: the quiet check of wind, cloud and visibility before every flight.</p>
+<h2>METAR, decoded step by step</h2>
+<p>A METAR is a routine weather report for an airport, usually issued every hour. It describes the weather that is happening now, or very recently. Here is a teaching example — not a real, current report — and we will take it apart piece by piece:</p>
+<p><code>METAR EGLL 121250Z 24012KT 9999 FEW035 SCT050 12/07 Q1013 NOSIG</code></p>
+<p>METAR says what the report is. EGLL is the airport code — in this example, London Heathrow, used here only as a familiar example. 121250Z is the date and time: the 12th day of the month, at 12:50 UTC, the universal time that aviation uses everywhere so that pilots and controllers never have to convert time zones. The letter Z marks UTC, which pilots still call Zulu time.</p>
+<p>24012KT is the wind: from 240 degrees at 12 knots. Wind direction in aviation is where the wind comes from, not where it is going, so a wind of 240 degrees blows from the south-west. KT means knots, the speed unit of aviation and the sea. 9999 is the visibility: 10 kilometres or more, the best value the code can show. If visibility were lower, the number would be smaller — 5000 means five kilometres, 1500 means one and a half.</p>
+<p>FEW035 means a few clouds at 3,500 feet, and SCT050 means scattered clouds at 5,000 feet. Cloud amounts go from FEW (a few) to SCT (scattered) to BKN (broken) to OVC (overcast), and the number is the height of the cloud base in hundreds of feet. 12/07 is the temperature and the dew point: 12 degrees air temperature, 7 degrees dew point. The gap between them tells you how close the air is to forming fog or cloud. Q1013 is the air pressure, 1013 hectopascals, which pilots use to set their altimeters. NOSIG means no significant change is expected in the next two hours.</p>
+<p>Other pieces appear when the weather is worse. Rain is RA, snow is SN, fog is FG, mist is BR, and a thunderstorm is TS. A report might include a runway condition, a wind that changes direction, or a remark about recent weather. The order is always the same, which is what makes the code readable once you know it: type, airport, time, wind, visibility, weather, cloud, temperature, pressure, and any remarks.</p>
+<h2>TAF, decoded step by step</h2>
+<p>A TAF is a forecast, not a report. It predicts the weather at an airport for the next 9, 24 or 30 hours, and it is written in almost the same code as a METAR, with a few extra pieces for change. Here is a teaching example — again, not a real forecast:</p>
+<p><code>TAF EGLL 121100Z 1212/1312 24012KT 9999 FEW035 SCT050 TEMPO 1214/1218 3000 RA BKN020 BECMG 1300/1302 27008KT</code></p>
+<p>TAF says what the report is, EGLL is the airport, and 121100Z is when the forecast was issued: the 12th, at 11:00 UTC. 1212/1312 is the validity period: from 12:00 on the 12th to 12:00 on the 13th. Everything after that is the forecast itself, starting with the expected weather for most of the period: wind from 240 degrees at 12 knots, visibility 10 kilometres or more, a few clouds at 3,500 feet and scattered clouds at 5,000 feet.</p>
+<p>TEMPO 1214/1218 3000 RA BKN020 describes a temporary change: between 14:00 and 18:00 on the 12th, expect visibility down to 3,000 metres in rain, with broken cloud at 2,000 feet. TEMPO means the change will come and go, lasting less than an hour at a time and covering less than half the period. It is a warning, not a certainty: the rain may pass through more than once, or may miss the airport altogether.</p>
+<p>BECMG 1300/1302 27008KT describes a gradual change: between 00:00 and 02:00 on the 13th, the weather becomes wind from 270 degrees at 8 knots. BECMG means the change happens gradually across the period, and the new conditions stay after it. Pilots read TEMPO and BECMG carefully, because a flight planned for the good weather before a TEMPO period may arrive in the middle of it.</p>
+<p>TAFs are updated regularly, and a forecast issued hours ago can be out of date. Pilots always check the latest TAF before departure, and they check it again before landing. A forecast is a prediction, not a promise — and the gap between the two is why pilots also carry an alternate airport in their plan.</p>
+<h2>Hazards pilots watch for</h2>
+<p>Four hazards dominate a pilot's weather thinking. The first is thunderstorms. A thunderstorm is not just heavy rain: it contains strong up and down draughts, hail, lightning and sudden wind changes. Pilots avoid thunderstorms by a wide margin, and a flight may divert tens of kilometres to go around one. No small aircraft flies through a thunderstorm, and even large aircraft avoid the core.</p>
+<p>The second is icing. When an aircraft flies through cloud below freezing, ice can form on the wings and change their shape, reducing lift and increasing drag. Icing is worse in some cloud types than others, and it is one of the reasons pilots check the temperature and the freezing level before a flight. Anti-icing systems help, but avoiding icing conditions is better than flying through them.</p>
+<p>The third is low cloud and fog. Landing needs a clear view of the runway at a certain height, and if the cloud base is below that height or visibility is below the minimum, the aircraft cannot land. Fog is the most common cause of delays and diversions in many countries, because it can appear overnight and sit over an airport for hours. A pilot who cannot see the runway goes to the alternate airport instead.</p>
+<p>The fourth is wind — especially crosswinds and wind shear. A crosswind blows across the runway, and every aircraft has a maximum crosswind for landing. Wind shear is a sudden change in wind speed or direction, often near the ground in a thunderstorm or a frontal passage, and it can rob an aircraft of lift at the worst moment. Pilots check the wind at the surface, at the runway and along the route, and they plan for the worst of it, not the average.</p>
+<h2>How pilots use forecasts in planning</h2>
+<p>A pilot's pre-flight weather check follows the same order every time: departure, route, destination, alternate. At departure, the pilot checks the METAR for current conditions and the TAF for the next few hours. On the route, the pilot checks the upper-air forecasts for wind and temperature at cruising height, and looks for thunderstorms, icing and turbulence along the way. At the destination, the pilot reads the TAF for the expected arrival time, and checks the alternate airport's TAF as well.</p>
+<p>The key question is simple: can I land at the destination, and if not, can I reach the alternate? The answer depends on the forecast cloud base and visibility at arrival time, compared with the minimums for the runway and the aircraft. If the forecast is below minimums, the pilot waits, chooses another time, or does not fly. That decision is made on the ground, calmly, and it is one of the most important skills in flying.</p>
+<p>Fuel planning follows the weather. A flight that may need to divert to an alternate must carry extra fuel for the diversion and for holding in the air while waiting. A flight through headwinds needs more fuel than the same flight with a tailwind. Weather and fuel are planned together, and a pilot who skimps on either is taking a risk that no passenger would accept.</p>
+<p>During the flight, the pilot keeps checking. Air traffic control passes on weather updates, and the pilot watches the sky and the instruments for signs that the forecast is wrong. A forecast is a plan, not a fact, and a good pilot is ready to change the plan: divert early, hold, or turn back. The best weather decision is often the unglamorous one — to wait on the ground rather than to press on into worsening weather.</p>
+<h2>Where pilots get official weather</h2>
+<p>General weather websites and apps are useful for everyday life, but they are not aviation weather sources. Pilots use official aviation weather services, which publish METARs, TAFs, charts and warnings in the standard formats, updated on a strict schedule. In most countries these services are run by the national meteorological service or the aviation authority, and they are free for pilots to use.</p>
+<p>The main sources are the aerodrome reports and forecasts themselves — METAR and TAF — plus significant weather charts that show fronts, thunderstorms and icing areas over a whole region, and upper-air wind and temperature charts for route planning. There are also warnings: SIGMETs for severe weather like thunderstorms and severe icing, and AIRMETs for lower-level hazards. Each has its own format and its own update cycle, and a pilot learns to read them all.</p>
+<p>Flight planning software and electronic flight bags now gather these sources in one place, showing the route, the weather along it, and the alternates on a single screen. But the software is only a display: the pilot must still understand what it shows and check that it is current. An outdated chart is worse than no chart, because it looks authoritative while being wrong.</p>
+<p>For a learner, the best way to start is to read the official sources for your local airport every day, even when you are not flying. Compare the morning TAF with the weather you actually see, and notice how often the forecast is right and how it goes wrong. That habit builds the judgement that no app can replace: a feel for the sky, and a respect for what a forecast can and cannot promise.</p>
+<h2>Common mistakes and honest limits</h2>
+<p>The most common mistake is to read a single METAR and think you understand the weather. A METAR describes one airport at one moment. It says nothing about the route, the destination, or what is coming in the next few hours. A pilot who reads only the departure METAR has checked one quarter of the flight. Always read the TAF as well, and always check the destination and the alternate.</p>
+<p>A second mistake is to treat a forecast as a promise. A TAF predicts, and predictions are sometimes wrong. Fog can form earlier than forecast, a thunderstorm can develop faster, and a wind can shift an hour early. The TEMPO and BECMG groups exist precisely because forecasters know the timing is uncertain. A good pilot plans for the uncertain part, not just the expected part.</p>
+<p>A third mistake is to learn the codes without learning the weather behind them. Knowing that BKN means broken cloud is useful, but knowing what broken cloud at 2,000 feet means for a flight — whether it hides a hill, whether it will lift by noon, whether it is a sign of a front — takes study and experience. The code is the shorthand; the understanding is the skill.</p>
+<p>The honest limit of this guide is that it teaches reading, not flying. Decoding a METAR is a classroom skill. Deciding whether to fly in that weather is a pilot's skill, learned with an instructor, in the air, over many hours. Use this guide to learn the language. If you want to fly, find an instructor, and let the official weather sources and your instructor be your authorities.</p>
+<div class="warn">This page is educational only. Never use it, or any weather information from a general website, to plan a flight: pilots must use official aviation weather sources, and weather on this page is a teaching example, not a live report. If you are learning to fly, your instructor and the official sources are your authorities.</div>
+<h2>Questions people ask</h2>
+<div class="faq"><h3>What does METAR stand for?</h3><p>METAR is a routine weather report for an airport, issued usually every hour. It describes the current weather in a short code: wind, visibility, cloud, temperature and pressure. The name comes from the French for aviation routine weather report.</p></div>
+<div class="faq"><h3>What does TAF stand for?</h3><p>TAF is a forecast for an airport, usually for the next 9, 24 or 30 hours. It uses almost the same code as a METAR, with extra groups called TEMPO for temporary changes and BECMG for gradual changes. Pilots always check the latest TAF before a flight.</p></div>
+<div class="faq"><h3>What does 9999 mean in a METAR?</h3><p>It means visibility of 10 kilometres or more — the best value the code can show. Smaller numbers mean shorter visibility: 5000 is five kilometres and 1500 is one and a half kilometres.</p></div>
+<div class="faq"><h3>What do FEW, SCT, BKN and OVC mean?</h3><p>They describe how much of the sky is covered by cloud: FEW means a few clouds, SCT means scattered, BKN means broken and OVC means overcast. The number after them is the height of the cloud base in hundreds of feet.</p></div>
+<div class="faq"><h3>Can I use a weather app instead of a METAR or TAF?</h3><p>For everyday life, yes. For flying, no. Pilots must use official aviation weather sources, which publish METARs, TAFs and warnings on a strict schedule in standard formats. A general weather app does not replace them.</p></div>
+<div class="faq"><h3>Why do flights divert because of weather?</h3><p>Usually because the cloud base or visibility at the destination is below the safe minimum for landing, or because a hazard such as a thunderstorm sits over the airport. The aircraft then flies to its alternate airport, which was chosen during pre-flight planning.</p></div>
+<h2>More free tools on Noryvello</h2>
+<div class="links"><a href="https://noryvello.github.io/airport-noise-information-portal/">Airport Noise Information Portal</a> · <a href="https://noryvello.github.io/aviation-career-resource-directory/">Aviation Career Resource Directory</a> · <a href="https://noryvello.github.io/aviation-history-archive-platform/">Aviation History Archive Platform</a></div>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script src="../ads-config.js"></script>
+</body>
+</html>

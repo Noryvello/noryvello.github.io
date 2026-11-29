@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historical Map Comparison Platform — Learn to Compare Maps and Read Change | Noryvello</title>
+<meta name="description" content="Learn how to compare historical maps: what changed, why it changed, and how to read borders, names and scale — with worked examples and where to view public-domain maps.">
+<link rel="canonical" href="https://noryvello.github.io/historical-map-comparison-platform/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Historical Map Comparison Platform — Learn to Compare Maps and Read Change">
+<meta property="og:description" content="Learn how to compare historical maps: what changed, why it changed, and how to read borders, names and scale — with worked examples and where to view public-domain maps.">
+<meta property="og:url" content="https://noryvello.github.io/historical-map-comparison-platform/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}
+.brand a{text-decoration:none}
+.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px;text-shadow:0 2px 0 rgba(255,255,255,.7)}
+.answer{background:rgba(255,255,255,.78);backdrop-filter:blur(8px);box-shadow:0 12px 26px rgba(30,41,59,.12),inset 0 1px 0 #fff;border:1px solid rgba(255,255,255,.85);border-radius:12px;padding:14px 16px;font-size:16.5px;margin:14px 0}
+h2{font-size:21px;margin:26px 0 8px}
+ol,ul{margin:8px 0 8px 22px}
+li{margin:5px 0}
+.faq{background:rgba(255,255,255,.78);backdrop-filter:blur(8px);box-shadow:0 12px 26px rgba(30,41,59,.12),inset 0 1px 0 #fff;border:1px solid rgba(255,255,255,.85);border-radius:12px;padding:14px 16px;margin:10px 0}
+.faq h3{font-size:16.5px;margin-bottom:4px}
+.note{font-size:14px;color:#64748b}
+.links a{color:#4338ca}
+footer{margin-top:36px;font-size:13.5px;color:#64748b}
+.calc{background:rgba(255,255,255,.78);backdrop-filter:blur(8px);box-shadow:0 12px 26px rgba(30,41,59,.12),inset 0 1px 0 #fff;border:1px solid rgba(255,255,255,.85);border-radius:12px;padding:16px;margin:14px 0}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}
+.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.warn{background:rgba(255,251,235,.9);border:1px solid #fde68a;border-radius:12px;padding:14px 16px;margin:14px 0;font-size:15px}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best way to start comparing historical maps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pick one place and two maps of it from different years. Note the date, maker and scale of each, then compare borders, place names, roads and railways one feature at a time. Write down each change and ask why it happened before moving on."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do old maps show coastlines in the wrong place?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because they were drawn from the best surveys available at the time, and early surveys could be wrong by miles. Coastlines were measured from ships and from shore, without satellites. A wrong coastline is evidence of the limits of knowledge, not a deliberate error."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I view old maps for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "National libraries and archives publish large free collections online — the British Library, the Library of Congress, and the national libraries of France, Spain and the Netherlands are good starting points. University collections such as the David Rumsey Map Collection are also free to browse."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is map projection, and why does it matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A projection is the method of drawing a round earth on a flat sheet, and every projection distorts something — size, shape, distance or direction. The Mercator projection, for example, makes northern countries look much larger than they are. Always check the projection before comparing sizes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did so many place names change in the twentieth century?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mainly because of independence and politics. As countries became independent, many took back local names in place of colonial ones. Some cities were renamed after revolutions or to match the local language, such as Bombay becoming Mumbai in 1995."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I trust a map I find on the internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check its source first. A map from a national library or archive, with a clear date, maker and catalogue record, is trustworthy. A map on a random website with no source, no date and no maker should be treated as decoration until you can trace it back to a real collection."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+<div class="brand"><a href="../"><span class="n">Nory</span><span class="v">vello</span></a></div>
+<h1>Historical Map Comparison Platform</h1>
+<p class="answer">Old maps are snapshots of how people understood their world at the time they were drawn. This guide shows how to compare maps from different years, what to look for in borders, names and coastlines, and how to avoid the traps that catch beginners.</p>
+<h2>What comparing maps can show you</h2>
+<p>A single map shows you one moment. Two maps of the same place from different years show you change — and change is where history lives. Compare a map of Europe from 1914 with one from 1924 and whole countries have appeared, moved or vanished. Compare a map of a city from 1800 with one from 1900 and you can watch streets, railways and suburbs grow. Maps record decisions: where borders were drawn, which towns mattered enough to name, which roads were built, which places were left blank.</p>
+<p>Maps also record mistakes and beliefs. Early maps of the world show sea monsters where knowledge ran out, and coastlines that bend in the wrong places because no one had sailed them yet. A map drawn by a colonial power may name places in its own language and leave out the people who already lived there. Reading a map means asking not only what it shows, but who drew it, when, and for whom.</p>
+<p>This page is a guide, not a map viewer. There is no interactive map here, because a guide that pretends to show live old maps would be faking it. Instead you will learn the method — how to lay two maps side by side, what to check first, and how to work out what changed and why — and where to find real public-domain maps to practise on.</p>
+<h2>What to look for first: borders, names, scale and symbols</h2>
+<p>Start with the frame of the map: the title, the date, the scale and the name of the maker. The date matters most, because a map without a date is a puzzle with the answer missing. The scale tells you how much detail to expect — a small-scale map of a whole country will show only the biggest towns, while a large-scale town plan can show single houses. The maker tells you the point of view: a military map, a railway map and a tourist map of the same place will each show different things.</p>
+<p>Next, look at the borders. Borders are the most changeable lines on a map, and they are drawn by treaties, wars and votes. Ask when the border was drawn, who drew it, and what it followed — a river, a mountain ridge, a line of latitude, or simply a line on paper. A border that follows a river may move when the river moves. A border drawn straight across a desert may cut through communities that never accepted it.</p>
+<p>Then look at the names. Place names change when rulers change, when languages change, and when people rename their own towns. A town may appear under three different names on maps from three different centuries. Spelling changes too, because spelling was not fixed until recent times. Never assume that a place you cannot find on an old map did not exist — it may be there under a name you do not recognise.</p>
+<p>Finally, study the symbols and the blank spaces. A symbol for a church, a mine, a fort or a market tells you what the mapmaker thought was worth marking. Blank spaces are just as telling: on early maps, empty land often meant land the mapmaker had never seen, not land with nobody in it. The key or legend, usually in a corner, explains the symbols — read it before anything else.</p>
+<h2>Worked example one: the borders of Europe, 1914 and 1924</h2>
+<p>Take a map of Europe dated 1914 and one dated 1924, and the change is dramatic. In 1914, three great empires covered much of the east: the German Empire, the Austro-Hungarian Empire and the Russian Empire, and the Ottoman Empire held land in south-east Europe. Ten years later, all four were gone or broken apart, and a string of new countries stood in their place: Poland, Czechoslovakia, Austria, Hungary, Yugoslavia, Finland, Estonia, Latvia and Lithuania.</p>
+<p>The reason was the First World War and the peace treaties that followed it. The treaties redrew borders on a principle that was new at the time — that peoples should govern themselves in their own states — but the lines were drawn by the winners, and they left millions of people on the wrong side of a new border. Comparing the two maps shows the idea in action, and also its limits: the new borders created as many disputes as they settled, and several of those disputes are still alive today.</p>
+<p>Notice what else changes between the two maps. Railway lines that crossed the old empires now cross international borders. Ports that served one empire now serve another country. Town names change as languages change: a town that was German in 1914 may be Polish in 1924, with the same streets and a different name. The maps do not only show new countries; they show how ordinary life — trade, travel, post — had to be rearranged around new lines.</p>
+<h2>Worked example two: a growing city, London 1700 and 1900</h2>
+<p>City maps show a different kind of change: growth. A map of London from around 1700 shows a compact city along the Thames, with fields and villages beyond it. A map from 1900 shows a huge built-up area stretching for miles in every direction, with railways fanning out like spokes, docks along the river, and suburbs that were once villages — places like Camden, Brixton and Hammersmith — swallowed into the city.</p>
+<p>The driver of the change was the railway, and the maps show it clearly. Each new railway line brought a new suburb, because people could now live further from work. The maps also show the docks growing downstream as ships grew bigger, and the old city centre changing from houses to offices and shops. Reading the two maps together tells the story of industrial London better than a page of statistics.</p>
+<p>City maps also reward close looking at small things. A street that bends for no obvious reason may follow an old field boundary. A church standing alone in a built-up area may mark the centre of a village that the city grew around. A park may be the garden of a great house that was demolished. The map is a record of everything that came before, still visible in the shape of the streets.</p>
+<h2>Worked example three: place names that changed</h2>
+<p>Names are the most human part of a map, and they change for human reasons. The city now called Istanbul was Byzantium, then Constantinople, and each name belongs to a different period of its history. The country now called Thailand was Siam on maps until 1939. The city of Mumbai was Bombay on English maps until 1995, when its name was officially changed to the Marathi form.</p>
+<p>Some name changes follow independence: many African and Asian cities took back local names after colonial rule ended. Some follow politics: St Petersburg became Petrograd, then Leningrad, then St Petersburg again within one century. Some are simple spelling fixes as a language's spelling is standardised. When you compare maps, make a list of the names that changed and ask why each one changed — the answer is usually a story in itself.</p>
+<p>A practical tip: when you cannot find a place on an old map, search for it under its old name, and remember that spelling was flexible. A town might be spelled three ways on three maps from the same decade. Gazetteers — books that list place names with their locations — were invented to solve exactly this problem, and old gazetteers are still useful today.</p>
+<h2>Where to view public-domain maps</h2>
+<p>The best maps for this kind of study are in public collections, and many are now free to view online. National libraries hold the largest collections: the British Library, the Library of Congress in the United States, and the national libraries of France, Spain and the Netherlands all publish thousands of historic maps with free online viewers. University libraries, such as the David Rumsey Map Collection, hold large digitised collections that anyone can browse.</p>
+<p>Archives are the second source. National archives hold the maps made by governments — military surveys, boundary commissions, railway plans and colonial maps — and many now offer free downloads. Local archives hold town plans, estate maps and tithe maps that show individual fields and houses. If you are researching one place, the local archive is often more useful than any national collection.</p>
+<p>When you use an online map, always check the date, the maker and the original size. A small image on a screen hides the fine detail that makes old maps rewarding. Download the largest version available, and if you can, look at the map at full size. Note the source in your own notes, so that you — or anyone checking your work — can find the same map again.</p>
+<h2>Common mistakes when comparing maps</h2>
+<p>The most common mistake is to read a modern border into an old map. A country that exists today may not have existed when the map was drawn, and the lines you expect to see simply are not there. Always check the date first, and ask what the political map looked like at that date, not at yours.</p>
+<p>The second mistake is to trust the shape of a coastline or a border too much. Old maps were drawn from surveys of varying quality, and coastlines could be wrong by miles. A map that shows a coastline in the wrong place is not lying — it is showing the best knowledge of its time. Compare several maps of the same place and date before concluding that something moved.</p>
+<p>The third mistake is to ignore projection. The earth is round and a map is flat, so every world map stretches something. The familiar Mercator projection makes northern countries look far larger than they are — Greenland looks as big as Africa on it, though Africa is about fourteen times larger. When comparing maps, check whether they use the same projection; if they do not, shapes and sizes will differ for reasons that have nothing to do with history.</p>
+<p>The last mistake is to treat a single map as proof. One map is one person's view at one moment. A careful conclusion needs at least two independent maps, and ideally a written record — a treaty, a census, a traveller's account — that says the same thing. Maps are evidence, and like all evidence they are strongest when they agree with other evidence.</p>
+<div class="warn">Old maps contain errors, guesses and the biases of their makers — never treat a single map as proof of a fact. Always check the date, the maker and the scale, and confirm important claims against a second map and a written record. Map projections distort size and shape, so compare like with like.</div>
+<h2>Questions people ask</h2>
+<div class="faq"><h3>What is the best way to start comparing historical maps?</h3><p>Pick one place and two maps of it from different years. Note the date, maker and scale of each, then compare borders, place names, roads and railways one feature at a time. Write down each change and ask why it happened before moving on.</p></div>
+<div class="faq"><h3>Why do old maps show coastlines in the wrong place?</h3><p>Because they were drawn from the best surveys available at the time, and early surveys could be wrong by miles. Coastlines were measured from ships and from shore, without satellites. A wrong coastline is evidence of the limits of knowledge, not a deliberate error.</p></div>
+<div class="faq"><h3>Where can I view old maps for free?</h3><p>National libraries and archives publish large free collections online — the British Library, the Library of Congress, and the national libraries of France, Spain and the Netherlands are good starting points. University collections such as the David Rumsey Map Collection are also free to browse.</p></div>
+<div class="faq"><h3>What is map projection, and why does it matter?</h3><p>A projection is the method of drawing a round earth on a flat sheet, and every projection distorts something — size, shape, distance or direction. The Mercator projection, for example, makes northern countries look much larger than they are. Always check the projection before comparing sizes.</p></div>
+<div class="faq"><h3>Why did so many place names change in the twentieth century?</h3><p>Mainly because of independence and politics. As countries became independent, many took back local names in place of colonial ones. Some cities were renamed after revolutions or to match the local language, such as Bombay becoming Mumbai in 1995.</p></div>
+<div class="faq"><h3>Can I trust a map I find on the internet?</h3><p>Check its source first. A map from a national library or archive, with a clear date, maker and catalogue record, is trustworthy. A map on a random website with no source, no date and no maker should be treated as decoration until you can trace it back to a real collection.</p></div>
+<h2>More free tools on Noryvello</h2>
+<div class="links"><a href="https://noryvello.github.io/archaeological-discovery-database/">Archaeological Discovery Database</a> · <a href="https://noryvello.github.io/ancient-civilization-explorer/">Ancient Civilization Explorer</a> · <a href="https://noryvello.github.io/historic-building-archive/">Historic Building Archive</a></div>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script src="../ads-config.js"></script>
+</body>
+</html>
