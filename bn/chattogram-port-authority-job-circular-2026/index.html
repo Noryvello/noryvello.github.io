@@ -99,11 +99,12 @@ th{width:38%;color:#475569;font-weight:700}
 <div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
 <div id="noryvello-ad-banner-slot"></div>
 </div>
-<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a></footer>
 </div>
 <script>
 const DEADLINE = new Date('2026-12-09T00:00:00+06:00');
 const WORDS = '8 ডিসেম্বর 2026, রাত 12টা';
+const FEEEND = new Date('2026-12-11T00:00:00+06:00');
 function tick(){
   const box = document.getElementById('status');
   const btn = document.getElementById('applyBtn');
@@ -115,6 +116,11 @@ function tick(){
     box.textContent = 'আবেদন চলছে — শেষ তারিখ ' + WORDS + '। আর ' + days + ' দিন বাকি।';
     btn.className = 'apply';
     note.textContent = 'আবেদন করতে উপরের বোতামে ক্লিক করুন — অফিসিয়াল পোর্টাল নতুন ট্যাবে খুলবে।';
+  } else if (now < FEEEND) {
+    box.className = 'status open';
+    box.textContent = 'আবেদনের সময় শেষ — তবে যারা আবেদন জমা দিয়েছেন, তারা 10 ডিসেম্বর 2026 পর্যন্ত পোর্টালের Pay Now অপশনে ফি জমা দিতে পারবেন। ফি না দিলে আবেদন সম্পূর্ণ হয় না।';
+    btn.className = 'apply';
+    note.textContent = 'ফি জমা দিতে পোর্টালে গিয়ে Pay Now অপশন ব্যবহার করুন — শেষ মুহূর্ত পর্যন্ত অপেক্ষা করবেন না।';
   } else {
     box.className = 'status closed';
     box.textContent = 'আবেদনের সময় শেষ — ' + WORDS + ' পার হয়ে গেছে।';
