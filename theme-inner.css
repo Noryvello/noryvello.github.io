@@ -105,3 +105,57 @@ kbd{background:var(--panel2) !important;color:#7bf0bb !important;border-color:rg
 .checklist-item.checked span{color:var(--muted2) !important}
 input[type="checkbox"],input[type="radio"]{accent-color:var(--green);background:transparent !important}
 input[type="range"]{accent-color:var(--green)}
+
+/* --- Custom-surface fix 2026-12-16 (piano visual FAIL + audit) ---
+   Interactive widgets that carry their own light panel / fixed colours:
+   panel goes dark with light text, OR fixed light surface keeps dark text. */
+.piano-shell,.game-wrap,.detail,.ev,.member,.bird,.combo,.draft,.target,.thumb-prev,.checklist label,.tick label{
+  background:linear-gradient(160deg,rgba(17,69,42,.55),rgba(11,28,18,.92) 60%) !important;
+  border:1px solid rgba(52,232,154,.28) !important;
+  color:var(--text) !important;box-shadow:0 18px 40px rgba(0,0,0,.35) !important;
+  backdrop-filter:none !important;
+}
+.controls,.controls label,.now,.game-score,.game-status{color:var(--text) !important}
+.target strong{color:var(--green) !important}
+.target span{color:var(--muted) !important}
+.choice{background:rgba(11,28,18,.92) !important;color:var(--text) !important;border:2px solid rgba(52,232,154,.45) !important}
+.choice:hover{border-color:var(--green) !important}
+.or{color:var(--muted) !important}
+/* Piano: white keys stay white with DARK labels, black keys stay dark with LIGHT labels */
+.piano .white{background:#ffffff !important;border-color:#64748b !important}
+.piano .white.active{background:#bbf7d0 !important}
+.piano .white .key-label{color:#1e293b !important;font-weight:700}
+.piano .white .key-letter{color:#475569 !important}
+.piano .black{background:#111827 !important}
+.piano .black.active{background:#166534 !important}
+.piano .black .key-label{color:#f8fafc !important;font-weight:700}
+.piano .black .key-letter{color:#cbd5e1 !important}
+@media (max-width:560px){
+  .piano .key-label{font-size:10px;line-height:1.15;white-space:nowrap;overflow:hidden}
+  .piano .key-letter{font-size:9px}
+  .piano .black .key-label{font-size:9px;bottom:5px}
+  .piano .black .key-letter{display:none}
+}
+/* Periodic table: pastel category cells keep their colours, text forced dark */
+.pt-grid .cell,.cell{color:#1e293b !important}
+.pt-grid .cell .n,.cell .n{color:#475569 !important}
+.cell.blank{background:transparent !important;border:0 !important}
+/* Retro games: canvas/overlay already dark; pads keep colours with readable labels */
+.game-canvas{border-color:rgba(52,232,154,.45) !important}
+.game-overlay{color:#e8f7ef !important}
+.game-btn,.game-btn-wide{background:linear-gradient(180deg,#46f2a6,#22cf82) !important;color:#04160c !important;font-weight:800}
+.pad{color:#ffffff !important}
+.pad-yellow{color:#1e293b !important}
+/* Guitar chord diagram */
+.dcell{border-color:rgba(52,232,154,.35) !important;color:var(--text) !important}
+.dot,.diagram .bar{background:var(--green) !important;color:#04160c !important}
+/* Apply / CTA links (BPSC + bn job pages): same strong treatment as buttons */
+a.apply,.apply,a.cta,.cta,.download-btn,.action-btn,a.btn{
+  background:linear-gradient(180deg,#46f2a6,#22cf82) !important;
+  color:#04160c !important;border:1px solid rgba(52,232,154,.6) !important;font-weight:800;
+}
+.apply.closed{background:#334155 !important;color:#f8fafc !important;border-color:#64748b !important}
+/* Standalone status pills: pastel bg keeps dark text */
+.ok,.good{background:#dcfce7 !important;color:#14532d !important}
+.bad{background:#fee2e2 !important;color:#7f1d1d !important}
+.mid{background:#fef3c7 !important;color:#78350f !important}
