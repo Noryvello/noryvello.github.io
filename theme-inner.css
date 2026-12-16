@@ -1,0 +1,107 @@
+/* Noryvello Greenline inner-page theme — matches home page palette.
+   Loaded AFTER each page's own <style> so these rules win on equal specificity.
+   Palette copied from live theme.css :root (home page). */
+:root{
+  --bg:#060f0a; --bg2:#08160e; --panel:#0b1c12; --panel2:#0d2417;
+  --line:rgba(255,255,255,.09); --text:#f2f5f1; --muted:#b9c9bd; --muted2:#9fb3a6;
+  --green:#34e89a; --green2:#1fd67f; --amber:#ffb020;
+}
+html{background:var(--bg)}
+body{
+  background:
+    radial-gradient(760px 520px at 85% -120px, rgba(28,120,70,.45), transparent 65%),
+    radial-gradient(700px 520px at -10% 110%, rgba(20,90,55,.30), transparent 65%),
+    linear-gradient(160deg,#060f0a,#08160e 55%,#060f0a) fixed !important;
+  color:var(--text) !important;
+  font-family:"Manrope","Segoe UI",system-ui,Arial,sans-serif;
+}
+::selection{background:rgba(52,232,154,.35);color:#fff}
+a{color:var(--green)}
+a:hover{color:#7bf0bb}
+h1,h2,h3,h4,h5,h6{color:#fff;text-shadow:none !important}
+p,li,td,th,label,summary{color:inherit}
+.brand{
+  display:inline-block;padding:9px 16px;border-radius:999px;
+  background:rgba(10,26,17,.85);border:1px solid rgba(52,232,154,.35);
+}
+.brand a{color:#fff !important;text-decoration:none}
+.brand .n{color:#fff !important}
+.brand .v{color:var(--green) !important}
+.answer,.faq,.calc,.card,.panel,.box,.tool,.result,.output,details,blockquote{
+  background:linear-gradient(160deg,rgba(17,69,42,.55),rgba(11,28,18,.92) 60%) !important;
+  border:1px solid rgba(52,232,154,.25) !important;
+  box-shadow:0 18px 40px rgba(0,0,0,.35) !important;
+  color:var(--text) !important;
+  backdrop-filter:none !important;
+}
+.note,footer,.hint,.steps,.small,.muted,.subtitle,.meta{color:var(--muted) !important}
+.links a{color:var(--green) !important}
+.warn,.warning,.alert{
+  background:rgba(255,176,32,.12) !important;
+  border:1px solid rgba(255,176,32,.55) !important;
+  color:#ffe7b8 !important;
+}
+code,pre{background:var(--panel2) !important;color:#7bf0bb !important}
+pre{border:1px solid var(--line)}
+input,select,textarea{
+  background:#08160e !important;color:var(--text) !important;
+  border:1px solid rgba(52,232,154,.40) !important;
+  color-scheme:dark;
+}
+input::placeholder,textarea::placeholder{color:#8fae9c !important;opacity:1}
+input:focus,select:focus,textarea:focus{
+  outline:2px solid var(--green) !important;outline-offset:1px;
+  border-color:var(--green) !important;
+}
+button,.btn,.copy-btn,.clear-btn,input[type="submit"],input[type="button"]{
+  background:linear-gradient(180deg,#46f2a6,#22cf82) !important;
+  color:#04160c !important;border:1px solid rgba(52,232,154,.6) !important;
+  font-weight:800;cursor:pointer;
+}
+button.secondary,.btn.secondary,.clear-btn,button.ghost,.btn-ghost{
+  background:rgba(255,255,255,.04) !important;color:var(--green) !important;
+  border:1px solid rgba(52,232,154,.55) !important;
+}
+table{border-color:var(--line) !important}
+th{background:var(--panel2) !important;color:#fff !important;border-color:var(--line) !important}
+td{border-color:var(--line) !important;color:var(--text)}
+tr:nth-child(even) td{background:rgba(255,255,255,.03)}
+hr{border-color:var(--line) !important}
+.calc .bk,.bk{border-color:rgba(52,232,154,.30) !important;background:rgba(8,22,14,.6)}
+.calc .out,.out{color:#fff}
+#noryvello-ad-banner-slot,.adsbygoogle{background:transparent !important}
+footer a{color:var(--green)}
+.hero{background:linear-gradient(150deg,#11452a,#0a2717 58%,#081b10) !important;border:1px solid rgba(52,232,154,.35);color:#fff !important;box-shadow:0 24px 50px rgba(0,0,0,.35) !important}
+.hero .tag{color:#d7e4da !important}
+.chip{background:rgba(255,255,255,.06) !important;border-color:rgba(52,232,154,.35) !important;color:#d7e4da !important}
+.cats{background:rgba(6,15,10,.88) !important}
+.cats a{color:#d7e4da !important;background:rgba(255,255,255,.05) !important;border-color:rgba(52,232,154,.30) !important}
+.cats a:hover{background:var(--green) !important;color:#04160c !important}
+.card h3 a{color:#fff !important}
+.card p,.secdesc{color:var(--muted) !important}
+section.toolsec h2 .cnt{background:rgba(52,232,154,.15) !important;color:var(--green) !important}
+#noResults{background:var(--panel) !important;border-color:rgba(52,232,154,.30) !important;color:var(--text) !important}
+.mistake,.check,.stat-box,.result-panel,.results,.checklist-item,.name-pill,.sheet,.cardline,.planweek,.feedback,.offbox,.letter,.prompt,.pair,.calc .item,.calc .checkrow,.calc .opt,.sub-row,.msglist .msg{
+  background:rgba(11,28,18,.88) !important;border-color:rgba(52,232,154,.28) !important;color:var(--text) !important;
+}
+.byline,.stat-label,.dnum,.minlab,.key-label,.legend,.cell .n,.target span,.phase,.msg,.copymsg,.answerline,.calc .notes,.game-status{color:var(--muted) !important}
+.hub a,.tab,.pacer button{color:var(--green) !important}
+.btn-secondary,.btn-reset,#clear-ticks,.calc button.secondary{
+  background:rgba(255,255,255,.04) !important;color:var(--green) !important;
+  border:1px solid rgba(52,232,154,.55) !important;
+}
+.calc button.danger,button.danger{background:rgba(220,38,38,.18) !important;color:#ffb4a2 !important;border:1px solid rgba(248,113,113,.6) !important}
+table{background:rgba(11,28,18,.65) !important;color:var(--text)}
+.progress-bar-wrap,.calc .bar-wrap{background:rgba(255,255,255,.10) !important}
+.progress-bar,.calc .bar{background:var(--green) !important}
+.calc .opt.correct{background:rgba(52,232,154,.18) !important;color:#c8ffe4 !important}
+.calc .opt.wrong,.feedback.bad{background:rgba(220,38,38,.16) !important;color:#ffd7d0 !important}
+.tag.bad,.status.closed{background:rgba(220,38,38,.18) !important;color:#ffb4a2 !important}
+.tag.mid{background:rgba(255,176,32,.16) !important;color:#ffe7b8 !important}
+.status.open{background:rgba(52,232,154,.16) !important;color:#c8ffe4 !important}
+kbd{background:var(--panel2) !important;color:#7bf0bb !important;border-color:rgba(52,232,154,.35) !important}
+.pair .gift{color:var(--green) !important}
+.pair .hidden{color:var(--muted2) !important}
+.checklist-item.checked span{color:var(--muted2) !important}
+input[type="checkbox"],input[type="radio"]{accent-color:var(--green);background:transparent !important}
+input[type="range"]{accent-color:var(--green)}
