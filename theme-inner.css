@@ -159,3 +159,35 @@ a.apply,.apply,a.cta,.cta,.download-btn,.action-btn,a.btn{
 .ok,.good{background:#dcfce7 !important;color:#14532d !important}
 .bad{background:#fee2e2 !important;color:#7f1d1d !important}
 .mid{background:#fef3c7 !important;color:#78350f !important}
+
+/* --- Fix v3 2026-12-16: cache-bust + specificity ---
+   Re-check rendered the CACHED pre-fix CSS (link had no version query);
+   sample/rollout links now carry ?v=20261216c. Rules below also raise
+   specificity (body prefix) and fix Simon pads, which are <button>s and
+   lost their colours to the generic green button rule above. */
+body .piano-shell,body .detail,body .game-wrap{
+  background:linear-gradient(160deg,rgba(17,69,42,.55),rgba(11,28,18,.92) 60%) !important;
+  color:var(--text) !important;
+}
+body .piano-shell .controls,body .piano-shell .controls label,body .piano-shell .now{color:var(--text) !important}
+body .piano .white{background:#ffffff !important}
+body .piano .white .key-label{color:#1e293b !important}
+body .piano .white .key-letter{color:#475569 !important}
+body .piano .black{background:#111827 !important}
+body .piano .black .key-label{color:#f8fafc !important}
+body .piano .black .key-letter{color:#cbd5e1 !important}
+body .pt-grid .cell,body .cell[class*="cat-"]{color:#1e293b !important}
+body .pt-grid .cell .s,body .cell .s{color:#1e293b !important}
+body .pt-grid .cell .n,body .cell .n{color:#475569 !important}
+body .detail,body .detail p,body .detail .dname{color:var(--text) !important}
+body .legend{color:var(--muted) !important}
+body button.pad{border:3px solid #1e293b !important;font-weight:800}
+body button.pad-green{background:#16a34a !important;color:#ffffff !important}
+body button.pad-red{background:#dc2626 !important;color:#ffffff !important}
+body button.pad-yellow{background:#eab308 !important;color:#1e293b !important}
+body button.pad-blue{background:#2563eb !important;color:#ffffff !important}
+body button.pad.lit{opacity:1 !important;box-shadow:0 0 24px 6px rgba(255,255,255,.85) !important}
+body a.apply,body .apply,body a.cta,body .cta{
+  background:linear-gradient(180deg,#46f2a6,#22cf82) !important;color:#04160c !important;
+}
+body .apply.closed{background:#334155 !important;color:#f8fafc !important}
