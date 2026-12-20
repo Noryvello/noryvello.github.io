@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cake Baking Time Calculator — By Pan Size and Cake Type | Noryvello</title>
+<meta name="description" content="How long to bake a cake by pan size and type: sponge, butter and chocolate cake times at 175°C, the skewer test, and why opening the oven door early sinks a cake.">
+<link rel="canonical" href="https://noryvello.github.io/cake-baking-time-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cake Baking Time Calculator — By Pan Size and Cake Type">
+<meta property="og:description" content="How long to bake a cake by pan size and type: sponge, butter and chocolate cake times at 175°C, the skewer test, and why opening the oven door early sinks a cake.">
+<meta property="og:url" content="https://noryvello.github.io/cake-baking-time-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does an 8-inch cake take to bake?", "acceptedAnswer": {"@type": "Answer", "text": "About 30\u201335 minutes at 175\u00b0C (350\u00b0F) for a butter or vanilla cake, a few minutes less for sponge and a few more for chocolate. Start the skewer test at 25 minutes so you catch it the moment it is done."}}, {"@type": "Question", "name": "Why did my cake sink in the middle?", "acceptedAnswer": {"@type": "Answer", "text": "Usually one of three things: the oven door was opened too early, the cake was underbaked in the centre, or there was too much raising agent. Bake until a skewer comes out clean, and resist opening the door before the cake looks set and golden."}}, {"@type": "Question", "name": "Can I bake at a lower temperature for longer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 dropping by 10\u201315\u00b0C and adding 10\u201315 minutes gives a flatter top and moister crumb, which many bakers prefer for layer cakes. Just confirm doneness with a skewer rather than trusting the clock."}}, {"@type": "Question", "name": "How do I know if a cake is overbaked?", "acceptedAnswer": {"@type": "Answer", "text": "The edges pull well away from the tin, the top is dark and firm, and a skewer comes out completely dry with the crumb feeling springy-hard. A slightly overbaked cake can be rescued with a syrup soak or extra frosting."}}, {"@type": "Question", "name": "Does altitude change baking time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Above about 1,000 metres, cakes rise faster and can collapse; bakers typically raise the temperature slightly, reduce sugar and raising agent a little, and check earlier. At sea level, use the times here as written."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Cake Baking Time Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Most cakes bake at 175°C (350°F). A standard 20 cm (8 inch) round butter or sponge cake needs about 30–35 minutes; a 23 cm (9 inch) round takes 35–40 minutes; cupcakes are done in 18–22 minutes; and a loaf cake needs 50–60 minutes because the batter is deep. Chocolate cakes sit at the longer end of each range. The reliable test is a skewer pushed into the centre: it should come out clean or with a few moist crumbs, never wet batter. Start checking five minutes before the earliest time, because ovens vary more than recipes admit.</div>
+<div class="calc">
+<label for="pan">Pan / tin</label>
+<select id="pan"><option value="cup">Cupcakes / muffins (12)</option><option value="r20" selected>Round 20 cm (8 inch)</option><option value="r23">Round 23 cm (9 inch)</option><option value="sq20">Square 20 cm (8 inch)</option><option value="loaf">Loaf tin 23×13 cm (9×5 inch)</option><option value="bundt">Bundt / ring tin</option></select>
+<label for="type">Cake type</label>
+<select id="type"><option value="sponge">Sponge / chiffon</option><option value="butter" selected>Butter / vanilla</option><option value="choc">Chocolate</option><option value="fruit">Fruit / dense</option></select>
+<button type="button" onclick="calc()">Calculate</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+</div>
+<div class="warn"><strong>Do not open the door early:</strong> in the first two-thirds of baking, the cake structure is still setting. A rush of cool air can sink the centre permanently. Look through the glass, and only open the oven when the cake looks risen and golden.</div>
+<h2>Why pan size changes everything</h2><p>Cake batter bakes from the outside in, so what decides the time is how far heat must travel to reach the centre — in other words, the depth of the batter. The same mixture spread thin in a wide tin bakes quickly and evenly; poured deep into a loaf tin, the centre lags far behind the edges, which is why loaf cakes need close to an hour while cupcakes from identical batter are done in twenty minutes.</p><p>Swapping tins is fine as long as you adjust. Moving batter from a 20 cm round to a 23 cm round makes it shallower, so start checking about five minutes earlier. Going the other way, or into a deep tin, add time and consider dropping the temperature by 10°C so the outside does not over-brown while the middle catches up. Fill tins no more than two-thirds full — an overfilled tin overflows and bakes unevenly no matter what the clock says.</p><h2>Temperature: the quiet variable</h2><p>175°C (350°F) is the standard for a reason: hot enough to set the structure and brown the top, gentle enough for the centre to cook through. Dense fruit cakes prefer 160°C (320°F) for longer, because their sugar-rich batter burns easily. Fan ovens run hotter in effect, so reduce the temperature by about 20°C (or follow your oven manual) when using the fan setting.</p><p>The uncomfortable truth is that many home ovens are off by 10–20°C from what the dial claims. If your cakes consistently finish far outside the times here, an inexpensive oven thermometer tells you the truth in one bake, and every recipe you own becomes more reliable afterwards. Preheat fully — putting batter into a still-heating oven stretches the time and can leave a pale, dense layer at the bottom.</p><h2>Knowing when it is done</h2><p>Three signs together beat any single test. First, the skewer: pushed into the centre, it should emerge clean or with a few moist crumbs clinging — wet, shiny batter means it needs more time. Second, touch: the top springs back when pressed lightly with a fingertip instead of leaving a dent. Third, the edges: a finished cake shrinks very slightly away from the sides of the tin.</p><p>If the top is browning too fast while the centre is still wet, lay a sheet of foil loosely over the tin and keep baking — the foil slows browning without stopping the cooking. Once out, leave the cake in its tin for about ten minutes. Turning it out immediately risks it breaking, because the crumb is still fragile; leaving it in the tin until cold can make the base soggy from trapped steam.</p>
+<h2>Cake baking times at 175°C (350°F)</h2>
+<div class="tbl"><table><tr><th>Pan</th><th>Sponge</th><th>Butter / vanilla</th><th>Chocolate</th></tr><tr><td>Cupcakes (12)</td><td>15–19 min</td><td>18–22 min</td><td>21–25 min</td></tr><tr><td>Round 20 cm (8 inch)</td><td>27–32 min</td><td>30–35 min</td><td>33–38 min</td></tr><tr><td>Round 23 cm (9 inch)</td><td>32–37 min</td><td>35–40 min</td><td>38–43 min</td></tr><tr><td>Loaf 23×13 cm</td><td>47–57 min</td><td>50–60 min</td><td>53–63 min</td></tr><tr><td>Bundt / ring</td><td>42–52 min</td><td>45–55 min</td><td>48–58 min</td></tr></table></div>
+<p>Times assume a preheated conventional oven and batter at room temperature. For a fan oven, reduce the temperature by about 20°C and check a few minutes early. Dense fruit cakes bake at 160°C (320°F) and need roughly 15 minutes beyond the butter-cake time.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How long does an 8-inch cake take to bake?</h3><p>About 30–35 minutes at 175°C (350°F) for a butter or vanilla cake, a few minutes less for sponge and a few more for chocolate. Start the skewer test at 25 minutes so you catch it the moment it is done.</p></div><div class="faq"><h3>Why did my cake sink in the middle?</h3><p>Usually one of three things: the oven door was opened too early, the cake was underbaked in the centre, or there was too much raising agent. Bake until a skewer comes out clean, and resist opening the door before the cake looks set and golden.</p></div><div class="faq"><h3>Can I bake at a lower temperature for longer?</h3><p>Yes — dropping by 10–15°C and adding 10–15 minutes gives a flatter top and moister crumb, which many bakers prefer for layer cakes. Just confirm doneness with a skewer rather than trusting the clock.</p></div><div class="faq"><h3>How do I know if a cake is overbaked?</h3><p>The edges pull well away from the tin, the top is dark and firm, and a skewer comes out completely dry with the crumb feeling springy-hard. A slightly overbaked cake can be rescued with a syrup soak or extra frosting.</p></div><div class="faq"><h3>Does altitude change baking time?</h3><p>Yes. Above about 1,000 metres, cakes rise faster and can collapse; bakers typically raise the temperature slightly, reduce sugar and raising agent a little, and check earlier. At sea level, use the times here as written.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../cookie-baking-time-calculator/">Cookie Baking Time Calculator</a> · <a href="../bread-baking-time-calculator/">Bread Baking Time Calculator</a> · <a href="../cake-servings-calculator/">Cake Servings Calculator</a> · <a href="../pizza-baking-time-calculator/">Pizza Baking Time Calculator</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function calc(){var p=document.getElementById('pan').value,t=document.getElementById('type').value,out=document.getElementById('out'),steps=document.getElementById('steps');
+var base={cup:[18,22],r20:[30,35],r23:[35,40],sq20:[35,40],loaf:[50,60],bundt:[45,55]}[p];
+var add={sponge:-3,butter:0,choc:3,fruit:15}[t];
+out.textContent='Bake about '+(base[0]+add)+'–'+(base[1]+add)+' minutes at '+(t==='fruit'?'160°C (320°F)':'175°C (350°F)')+'.';
+steps.textContent='Start checking 5 minutes before the earliest time with a skewer in the centre — clean or a few moist crumbs means done. The top should spring back when pressed lightly, and the edges pull slightly away from the tin. Cool in the tin 10 minutes before turning out.';}
+calc();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

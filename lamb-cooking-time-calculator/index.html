@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lamb Cooking Time Calculator — Roast Leg, Shoulder and Chops | Noryvello</title>
+<meta name="description" content="How long to cook lamb: roast leg and shoulder times by weight, lamb chop times per side, target internal temperatures, and why shoulder needs low and slow while leg stays pink.">
+<link rel="canonical" href="https://noryvello.github.io/lamb-cooking-time-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lamb Cooking Time Calculator — Roast Leg, Shoulder and Chops">
+<meta property="og:description" content="How long to cook lamb: roast leg and shoulder times by weight, lamb chop times per side, target internal temperatures, and why shoulder needs low and slow while leg stays pink.">
+<meta property="og:url" content="https://noryvello.github.io/lamb-cooking-time-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does a 2 kg leg of lamb take to roast?", "acceptedAnswer": {"@type": "Answer", "text": "At 180\u00b0C (350\u00b0F), about 1 hour 40 minutes for medium (25 minutes per 500 g), or about 1 hour 20 minutes for medium-rare. Rest it 15\u201320 minutes under foil before carving, and check for 63\u00b0C (145\u00b0F) in the thickest part for medium."}}, {"@type": "Question", "name": "Why is my lamb shoulder tough?", "acceptedAnswer": {"@type": "Answer", "text": "It has not cooked long enough. Shoulder needs hours at low temperature for its connective tissue to melt. If it resists a fork, cover it again and give it another 30\u201345 minutes \u2014 it almost always comes right with more time."}}, {"@type": "Question", "name": "Should lamb be pink in the middle?", "acceptedAnswer": {"@type": "Answer", "text": "Leg and chops are at their juiciest pink, around 57\u201363\u00b0C (135\u2013145\u00b0F). Shoulder is the exception: it is cooked far beyond pink until it pulls apart. Minced lamb, like all mince, should be cooked through with no pink remaining."}}, {"@type": "Question", "name": "How long do lamb chops take in a pan?", "acceptedAnswer": {"@type": "Answer", "text": "About 3\u20134 minutes per side for medium-rare and 4\u20135 minutes per side for medium over medium-high heat, plus a minute standing on the fat edge to crisp it. Rest 3\u20135 minutes before serving."}}, {"@type": "Question", "name": "Can I roast lamb from frozen?", "acceptedAnswer": {"@type": "Answer", "text": "It is not recommended for a leg \u2014 the outside overcooks before the centre thaws. Thaw in the fridge, allowing about 24 hours per 2 kg, then roast as normal. Shoulder tolerates a slow start better, but thawing first still gives the best result."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Lamb Cooking Time Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> A bone-in leg of lamb roasts at 180°C (350°F) for about 25 minutes per 500 g for medium — so a 2 kg leg needs roughly 1 hour 40 minutes, plus a 15–20 minute rest. Shoulder is the opposite: it is full of connective tissue and wants low, slow cooking, around 3½–4 hours at 160°C (320°F) until it pulls apart. Lamb chops are quick — about 3–4 minutes per side for medium-rare, 4–5 for medium. Leg is at its best still pink in the middle at 60–63°C (140–145°F); shoulder is done when a fork twists the meat apart with no resistance.</div>
+<div class="calc">
+<label for="cut">Cut of lamb</label>
+<select id="cut"><option value="leg" selected>Leg — roast, served pink</option><option value="shoulder">Shoulder — slow roast, pulled</option><option value="chops">Chops — pan or grill</option></select>
+<label for="weight">Weight (kg) — for roasts</label>
+<input id="weight" type="number" value="2" min="0.5" max="4" step="0.1">
+<label for="done">Doneness — for leg and chops</label>
+<select id="done"><option value="mr">Medium-rare</option><option value="med" selected>Medium</option><option value="well">Well done</option></select>
+<button type="button" onclick="calc()">Calculate</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+</div>
+<div class="warn"><strong>Leg and shoulder are opposites:</strong> leg is lean and dries out if overcooked, so keep it pink; shoulder is fatty and tough until its connective tissue melts, so cook it long and slow. Using leg timing on a shoulder gives chewy meat, and shoulder timing on a leg gives grey, dry slices.</div>
+<h2>Roasting a leg of lamb</h2><p>The leg is the classic celebration roast: lean, tender, and best served still blushing pink in the centre. At 180°C (350°F), allow about 20 minutes per 500 g for medium-rare, 25 minutes per 500 g for medium, and 30 minutes per 500 g for well done. A typical 2 kg bone-in leg therefore takes around 1 hour 20 minutes to 1 hour 40 minutes. Boneless legs cook a little faster and more evenly, but the bone adds flavour and helps the meat hold its shape for carving.</p><p>Seasoning can be as simple as salt, pepper, garlic and rosemary pushed into small slits in the fat. Bring the joint out of the fridge 30–45 minutes before roasting so it cooks evenly, and rest it a full 15–20 minutes afterwards. During the rest the centre temperature climbs about 5°C, so take the leg out when the thermometer reads roughly 5°C below your target — for medium, pull at about 58°C and let it coast to 63°C.</p><h2>Shoulder: low, slow and forgiving</h2><p>Shoulder comes from a hard-working part of the animal, so it is rich in fat and connective tissue. Cooked quickly it is tough; cooked slowly, that connective tissue melts into gelatin and the meat becomes silky and pull-apart tender. The method is simple: season well, cover tightly, and roast at 160°C (320°F) for roughly 3½–4 hours for a 1.8–2.2 kg shoulder, uncovering for the last half hour to brown the outside.</p><p>Shoulder is the most forgiving roast there is. An extra half hour rarely hurts it, and it reheats beautifully, which makes it ideal for feeding a crowd without clock-watching. Judge doneness by tenderness, not temperature: slide in a fork and twist — if the meat gives way with almost no resistance, it is ready. Serve it pulled into chunks rather than sliced, with the pan juices spooned over.</p><h2>Chops and cutlets in minutes</h2><p>Lamb chops and cutlets are weeknight-fast. Over medium-high heat, allow 3–4 minutes per side for medium-rare and 4–5 minutes per side for medium, depending on thickness. The strip of fat along the edge is worth a minute of its own: stand the chops fat-side down with tongs so the fat renders and crisps instead of staying white and chewy.</p><p>Because chops are small, carryover cooking is modest but real — rest them 3–5 minutes and they will rise a couple of degrees while the juices settle. A squeeze of lemon, a spoon of mint sauce or a herb crust all suit lamb, but plain salt and a good sear is honestly enough when the meat itself is the point.</p>
+<h2>Lamb cooking times at a glance</h2>
+<div class="tbl"><table><tr><th>Cut</th><th>Method</th><th>Time</th><th>Target</th></tr><tr><td>Leg, bone-in</td><td>Roast 180°C (350°F)</td><td>25 min per 500 g (medium)</td><td>63°C (145°F), pink centre</td></tr><tr><td>Leg, boneless</td><td>Roast 180°C (350°F)</td><td>20–22 min per 500 g (medium)</td><td>63°C (145°F)</td></tr><tr><td>Shoulder</td><td>Slow roast 160°C (320°F), covered</td><td>3½–4 hours for ~2 kg</td><td>Pulls apart with a fork</td></tr><tr><td>Chops / cutlets</td><td>Pan or grill, medium-high</td><td>3–5 min per side</td><td>57–63°C (135–145°F)</td></tr></table></div>
+<p>Roast times assume the joint starts near room temperature, not fridge-cold. Add roughly 10 minutes if it goes into the oven straight from the fridge, and always confirm with a thermometer in the thickest part, away from bone.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How long does a 2 kg leg of lamb take to roast?</h3><p>At 180°C (350°F), about 1 hour 40 minutes for medium (25 minutes per 500 g), or about 1 hour 20 minutes for medium-rare. Rest it 15–20 minutes under foil before carving, and check for 63°C (145°F) in the thickest part for medium.</p></div><div class="faq"><h3>Why is my lamb shoulder tough?</h3><p>It has not cooked long enough. Shoulder needs hours at low temperature for its connective tissue to melt. If it resists a fork, cover it again and give it another 30–45 minutes — it almost always comes right with more time.</p></div><div class="faq"><h3>Should lamb be pink in the middle?</h3><p>Leg and chops are at their juiciest pink, around 57–63°C (135–145°F). Shoulder is the exception: it is cooked far beyond pink until it pulls apart. Minced lamb, like all mince, should be cooked through with no pink remaining.</p></div><div class="faq"><h3>How long do lamb chops take in a pan?</h3><p>About 3–4 minutes per side for medium-rare and 4–5 minutes per side for medium over medium-high heat, plus a minute standing on the fat edge to crisp it. Rest 3–5 minutes before serving.</p></div><div class="faq"><h3>Can I roast lamb from frozen?</h3><p>It is not recommended for a leg — the outside overcooks before the centre thaws. Thaw in the fridge, allowing about 24 hours per 2 kg, then roast as normal. Shoulder tolerates a slow start better, but thawing first still gives the best result.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../steak-cooking-time-calculator/">Steak Cooking Time Calculator</a> · <a href="../beef-cooking-time-calculator/">Beef Cooking Time Calculator</a> · <a href="../meat-temperature-guide/">Meat Temperature Guide</a> · <a href="../turkey-roasting-time-calculator/">Turkey Roasting Time Calculator</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function calc(){var c=document.getElementById('cut').value,w=parseFloat(document.getElementById('weight').value)||2,d=document.getElementById('done').value,out=document.getElementById('out'),steps=document.getElementById('steps');
+if(c==='chops'){var t={mr:'3–4',med:'4–5',well:'5–6'}[d];out.textContent='Cook chops about '+t+' minutes per side over medium-high heat.';steps.textContent='Stand chops fat-side down first for a minute to render and crisp the fat cap, then cook the flat sides. Rest 3–5 minutes. Centre temperature: medium-rare 57°C (135°F), medium 63°C (145°F).';return;}
+if(c==='shoulder'){var hrs=2.5+w*0.6;out.textContent='Slow-roast about '+hrs.toFixed(1)+' hours at 160°C (320°F), covered.';steps.textContent='Cover tightly with foil or a lid so it braises in its own juices, then uncover for the last 30 minutes to brown. It is ready when a fork twists the meat apart easily — temperature alone does not tell you, tenderness does. Rest 20 minutes before pulling.';return;}
+var per={mr:20,med:25,well:30}[d];var mins=Math.round(w*2*per/5)*5;var h=Math.floor(mins/60),mm=mins%60;
+out.textContent='Roast about '+(h?h+' h ':'')+(mm?mm+' min':'')+' at 180°C (350°F).';
+steps.textContent='That is '+per+' minutes per 500 g for '+d.replace('mr','medium-rare').replace('med','medium').replace('well','well done')+'. Check the thickest part away from the bone: medium-rare 57–60°C (135–140°F), medium 63°C (145°F). Rest 15–20 minutes under foil — the temperature rises about 5°C and the juices settle before carving.';}
+calc();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

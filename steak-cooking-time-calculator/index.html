@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steak Cooking Time Calculator — Pan and Grill Times by Thickness | Noryvello</title>
+<meta name="description" content="How long to cook steak by thickness and doneness: pan-fry and grill times per side, internal temperatures for rare to well done, resting time and carryover cooking explained.">
+<link rel="canonical" href="https://noryvello.github.io/steak-cooking-time-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Steak Cooking Time Calculator — Pan and Grill Times by Thickness">
+<meta property="og:description" content="How long to cook steak by thickness and doneness: pan-fry and grill times per side, internal temperatures for rare to well done, resting time and carryover cooking explained.">
+<meta property="og:url" content="https://noryvello.github.io/steak-cooking-time-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long do I cook a 1-inch steak for medium-rare?", "acceptedAnswer": {"@type": "Answer", "text": "About 2\u00bd\u20133 minutes per side over high heat in a pan or on a grill, then a 5\u201310 minute rest. The centre should read 54\u201357\u00b0C (130\u2013135\u00b0F) after resting; pull it off at about 52\u00b0C and let carryover cooking finish the job."}}, {"@type": "Question", "name": "Should I flip a steak once or many times?", "acceptedAnswer": {"@type": "Answer", "text": "Either works. Flipping once gives the cleanest crust and grill marks. Flipping every 30 seconds cooks slightly faster and more evenly, which helps thick steaks. What matters is not pressing the steak down, which squeezes out juice."}}, {"@type": "Question", "name": "Why did my steak turn grey instead of brown?", "acceptedAnswer": {"@type": "Answer", "text": "The surface was wet or the pan was not hot enough, so the meat steamed in its own juices. Pat the steak completely dry, preheat the pan until it just smokes, and do not crowd the pan with several steaks at once."}}, {"@type": "Question", "name": "How long should steak rest before slicing?", "acceptedAnswer": {"@type": "Answer", "text": "Five minutes for a thin steak, up to ten for a thick one, loosely covered with foil. Resting lets the temperature even out and the juices settle, so they stay in the slices instead of running onto the board."}}, {"@type": "Question", "name": "Can I cook a steak from frozen?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but not with these timings. Sear the frozen steak hard for about 90 seconds per side, then finish it in a 135\u00b0C (275\u00b0F) oven until it reaches your target temperature. Expect roughly 15\u201325 minutes in the oven depending on thickness."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Steak Cooking Time Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> A steak about 2.5 cm (1 inch) thick needs roughly 2 minutes per side for rare, 2½–3 minutes per side for medium-rare, 3–4 minutes per side for medium, and 5–6 minutes per side for well done over high heat in a pan or on a grill. Thickness matters more than weight: a thin 1.5 cm steak cooks in about two-thirds of that time, while a thick 4 cm steak needs roughly half as long again and benefits from a gentler finish. Always rest the steak 5–10 minutes before slicing, because the temperature keeps rising a few degrees off the heat and the juices settle back into the meat.</div>
+<div class="calc">
+<label for="thick">Steak thickness</label>
+<select id="thick"><option value="1.5">Thin — 1.5 cm (about ½ inch)</option><option value="2.5" selected>Standard — 2.5 cm (1 inch)</option><option value="4">Thick — 4 cm (1½ inch)</option></select>
+<label for="done">How do you like it?</label>
+<select id="done"><option value="rare">Rare — cool red centre</option><option value="mr" selected>Medium-rare — warm red centre</option><option value="med">Medium — warm pink centre</option><option value="mw">Medium-well — slight pink</option><option value="well">Well done — no pink</option></select>
+<label for="method">Cooking method</label>
+<select id="method"><option value="pan">Hot pan / skillet</option><option value="grill">Grill / barbecue</option></select>
+<button type="button" onclick="calc()">Calculate</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+</div>
+<div class="warn"><strong>Start dry and hot:</strong> a wet steak steams instead of searing. Pat it dry with paper towel, salt it, and let the pan or grill get properly hot before the meat goes down — the crust is where most of the flavour lives.</div>
+<h2>Why thickness decides the time</h2><p>Two steaks can weigh exactly the same and need very different cooking times. A wide, thin steak exposes a large surface to the heat and its centre is never far from the pan, so it races past medium-rare in minutes. A narrow, thick steak of the same weight keeps its centre far from the surface, so the outside can char while the middle is still cold. That is why every reliable steak chart is organised by thickness first and doneness second, and why this calculator asks for thickness before anything else.</p><p>As a rule of thumb, each extra centimetre of thickness adds roughly a third to the time per side at the same heat. Very thick steaks — 4 cm and beyond — are hard to finish over fierce heat alone, because the crust burns before the centre warms. The fix used by steak houses is a two-stage cook: sear hard for colour, then finish in a moderate oven or on the cooler side of the grill until the centre reaches temperature.</p><h2>Doneness is a temperature, not a colour</h2><p>Colour is a rough guide at best. The same medium-rare steak can look redder or browner depending on the cut, the ageing, and even the light in your kitchen. Temperature is exact. Rare is 49–52°C (120–125°F) in the centre, medium-rare 54–57°C (130–135°F), medium 60–63°C (140–145°F), medium-well 66–68°C (150–155°F), and well done 71°C (160°F) or more. An inexpensive instant-read thermometer, pushed sideways into the thickest part, removes all the guesswork that timing alone cannot.</p><p>Remember carryover cooking: after the steak leaves the heat, the hotter outer layers keep pushing warmth into the centre, raising it by about 3°C (5°F) during the rest. So the smart move is to pull the steak slightly early — a medium-rare steak comes off at about 52°C and coasts up to 55°C while it rests. If you wait until the thermometer already reads your target, the rested steak will be one step more cooked than you wanted.</p><h2>Resting, slicing and serving</h2><p>Resting is not optional garnish; it is half the cooking. Straight off the heat, the juices in a steak are thin, hot and pushed toward the centre by the contracted outer fibres. Slice immediately and they flood the board. Give the steak 5 minutes for a thin cut and up to 10 for a thick one, loosely tented with foil, and the fibres relax and reabsorb that moisture, so each slice stays juicy. The steak will not go cold in that time — it stays properly warm under the foil.</p><p>Slice against the grain, especially for cuts like flank, skirt and bavette where the muscle fibres run in long obvious lines. Cutting across those lines shortens the fibres in every bite and makes the same meat feel noticeably more tender. A final sprinkle of flaky salt after slicing, rather than before resting, keeps the seasoning bright on the cut surfaces.</p>
+<h2>Steak times per side at high heat</h2>
+<div class="tbl"><table><tr><th>Thickness</th><th>Rare</th><th>Medium-rare</th><th>Medium</th><th>Well done</th></tr><tr><td>1.5 cm (½ inch)</td><td>1–1½ min</td><td>1½–2 min</td><td>2–2½ min</td><td>3–4 min</td></tr><tr><td>2.5 cm (1 inch)</td><td>2–2½ min</td><td>2½–3 min</td><td>3–4 min</td><td>5–6 min</td></tr><tr><td>4 cm (1½ inch)</td><td>3–3½ min</td><td>4–4½ min</td><td>4½–6 min</td><td>7–9 min</td></tr></table></div>
+<p>Times are per side over high heat for a steak taken out of the fridge about 30 minutes before cooking. A fridge-cold steak needs roughly a minute extra per side; a steak cooked straight from frozen needs a different method entirely and is not covered here.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How long do I cook a 1-inch steak for medium-rare?</h3><p>About 2½–3 minutes per side over high heat in a pan or on a grill, then a 5–10 minute rest. The centre should read 54–57°C (130–135°F) after resting; pull it off at about 52°C and let carryover cooking finish the job.</p></div><div class="faq"><h3>Should I flip a steak once or many times?</h3><p>Either works. Flipping once gives the cleanest crust and grill marks. Flipping every 30 seconds cooks slightly faster and more evenly, which helps thick steaks. What matters is not pressing the steak down, which squeezes out juice.</p></div><div class="faq"><h3>Why did my steak turn grey instead of brown?</h3><p>The surface was wet or the pan was not hot enough, so the meat steamed in its own juices. Pat the steak completely dry, preheat the pan until it just smokes, and do not crowd the pan with several steaks at once.</p></div><div class="faq"><h3>How long should steak rest before slicing?</h3><p>Five minutes for a thin steak, up to ten for a thick one, loosely covered with foil. Resting lets the temperature even out and the juices settle, so they stay in the slices instead of running onto the board.</p></div><div class="faq"><h3>Can I cook a steak from frozen?</h3><p>Yes, but not with these timings. Sear the frozen steak hard for about 90 seconds per side, then finish it in a 135°C (275°F) oven until it reaches your target temperature. Expect roughly 15–25 minutes in the oven depending on thickness.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../beef-cooking-time-calculator/">Beef Cooking Time Calculator</a> · <a href="../lamb-cooking-time-calculator/">Lamb Cooking Time Calculator</a> · <a href="../meat-temperature-guide/">Meat Temperature Guide</a> · <a href="../turkey-roasting-time-calculator/">Turkey Roasting Time Calculator</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function calc(){var t=parseFloat(document.getElementById('thick').value),d=document.getElementById('done').value,m=document.getElementById('method').value,out=document.getElementById('out'),steps=document.getElementById('steps');
+var base={rare:[2,2.5],mr:[2.5,3],med:[3,4],mw:[4,5],well:[5,6]}[d];
+var f=t===1.5?0.65:(t===4?1.5:1);
+var lo=Math.round(base[0]*f*2)/2,hi=Math.round(base[1]*f*2)/2;
+var temp={rare:'49–52°C (120–125°F)',mr:'54–57°C (130–135°F)',med:'60–63°C (140–145°F)',mw:'66–68°C (150–155°F)',well:'71°C+ (160°F+)'}[d];
+out.textContent='Cook about '+lo+'–'+hi+' minutes per side.';
+steps.textContent='Target centre temperature: '+temp+' — pull the steak off about 3°C (5°F) early, it rises while resting. Rest 5–10 minutes loosely covered before slicing. '+(m==='pan'?'Use a heavy pan until it just starts to smoke, pat the steak dry, and do not move it during the first minute so a crust can form.':'Preheat the grill fully, oil the grates lightly, and flip only once for clean grill marks.');}
+calc();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>
