@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quinoa Cooking Time Calculator — Water Ratio, Stovetop and Rice Cooker | Noryvello</title>
+<meta name="description" content="Quinoa cooking time and water ratio for white, red and black quinoa: stovetop, rice cooker and pressure cooker, plus rinsing, resting and fluffing tips.">
+<link rel="canonical" href="https://noryvello.github.io/quinoa-cooking-time-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Quinoa Cooking Time Calculator — Water Ratio, Stovetop and Rice Cooker">
+<meta property="og:description" content="Quinoa cooking time and water ratio for white, red and black quinoa: stovetop, rice cooker and pressure cooker, plus rinsing, resting and fluffing tips.">
+<meta property="og:url" content="https://noryvello.github.io/quinoa-cooking-time-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the quinoa to water ratio?", "acceptedAnswer": {"@type": "Answer", "text": "One part quinoa to 1\u00be parts water gives fluffy separate grains. Two parts water often makes it wet, especially white quinoa."}}, {"@type": "Question", "name": "How long does quinoa take to cook?", "acceptedAnswer": {"@type": "Answer", "text": "About 15 minutes simmering for white quinoa, 18 for red and 20 for black, plus a 5-minute rest off the heat before fluffing."}}, {"@type": "Question", "name": "Do you have to rinse quinoa?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, unless the packet says pre-rinsed. Rinsing removes saponin, a bitter soapy coating. Thirty seconds in a fine sieve is enough."}}, {"@type": "Question", "name": "How much cooked quinoa does 1 cup dry make?", "acceptedAnswer": {"@type": "Answer", "text": "About 3 cups cooked, roughly 3\u20134 side servings."}}, {"@type": "Question", "name": "Why is my quinoa mushy?", "acceptedAnswer": {"@type": "Answer", "text": "Too much water or too long cooking. Use 1\u00be parts water, keep the heat at the lowest simmer, and rest it covered before fluffing with a fork."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Quinoa Cooking Time Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Quinoa cooks in about 15 minutes on the stovetop: rinse 1 cup of quinoa, add 1¾ cups of water, bring to the boil, then simmer covered on the lowest heat for 15 minutes and rest off the heat for 5 minutes before fluffing. White quinoa is the quickest and fluffiest; red and black quinoa hold their shape more and may need 18–20 minutes. One cup of dry quinoa makes about 3 cups cooked. It is done when the little spiral germ has unfurled and the grains are tender with a slight bite.</div>
+<div class="calc">
+<label for="cups">Dry quinoa (cups)</label>
+<input id="cups" type="number" step="0.5" min="0.5" max="6" value="1">
+<label for="type">Type</label>
+<select id="type"><option value="white">White quinoa</option><option value="red">Red quinoa</option><option value="black">Black quinoa</option><option value="tri">Tricolour mix</option></select>
+<label for="method">Method</label>
+<select id="method"><option value="stove">Stovetop</option><option value="rice">Rice cooker</option><option value="pressure">Pressure cooker</option></select>
+<button type="button" onclick="calc()">Calculate</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+</div>
+<div class="warn"><strong>Always rinse quinoa</strong> unless the packet says pre-rinsed. The natural saponin coating tastes bitter and soapy, and 30 seconds under running water in a fine sieve removes it.</div>
+<h2>The ratio that works</h2><p>Quinoa needs less water than most recipes claim. The reliable ratio is <strong>1 part quinoa to 1¾ parts water</strong> for fluffy, separate grains; a full 2 parts often leaves it wet and porridge-like, especially white quinoa. Some water also clings to the grains after rinsing, which is another reason to hold back slightly. If you like it very soft for porridge or baby food, use the full 2 parts and cook a few minutes longer.</p><p>Toasting the rinsed, drained quinoa in the dry pan for two or three minutes before adding water deepens its nutty flavour and helps the grains stay separate. It is optional but noticeable. Salt the cooking water, or use stock instead of water, because quinoa absorbs whatever it cooks in — plain water gives a plain result that needs generous seasoning afterwards.</p><h2>White, red, black and tricolour</h2><p><strong>White quinoa</strong> is the mildest, quickest and fluffiest, and the easiest to overcook into mush, so watch the 15-minute mark. <strong>Red quinoa</strong> has a firmer coat, holds its shape in salads, and needs about 18 minutes. <strong>Black quinoa</strong> is the firmest and earthiest, closer to 20 minutes, and keeps a pleasant crunch. <strong>Tricolour</strong> mixes all three, so it cooks to the average — about 17 minutes — with the white grains soft and the black ones still firm, which many people enjoy for texture.</p><p>Whichever colour you choose, the doneness sign is the same: the germ ring spirals out from each grain like a tiny tail, and a tasted grain is tender with no hard, chalky centre. If the water is gone but the grains are still firm, add a splash of hot water and give it three more minutes; if the grains are done but water remains, drain it off and rest with the lid ajar.</p><h2>Rice cooker, pressure cooker, and storing</h2><p>A <strong>rice cooker</strong> handles quinoa beautifully on the white-rice setting with the same 1 to 1¾ ratio; let it sit on warm for five minutes after it clicks off, then fluff. In a <strong>pressure cooker</strong>, one minute at high pressure followed by a 10-minute natural release gives excellent texture and is the fastest route for big batches.</p><p>Cooked quinoa keeps five to seven days in the fridge and freezes well for up to two months, which makes it ideal for weekly meal prep. Reheat with a splash of water, covered, in the microwave or a pan. Cold cooked quinoa also works straight into salads — dress it while slightly warm so it absorbs the flavours.</p>
+<h2>Quinoa times and ratios</h2>
+<div class="tbl"><table><tr><th>Type</th><th>Water per 1 cup</th><th>Stovetop simmer</th><th>Texture</th></tr><tr><td>White</td><td>1¾ cups</td><td>15 min + 5 rest</td><td>Light, fluffy, mild</td></tr><tr><td>Red</td><td>1¾ cups</td><td>18 min + 5 rest</td><td>Firm, holds shape</td></tr><tr><td>Black</td><td>1¾ cups</td><td>20 min + 5 rest</td><td>Firmest, earthy</td></tr><tr><td>Tricolour</td><td>1¾ cups</td><td>17 min + 5 rest</td><td>Mixed, crunchy-soft</td></tr></table></div>
+<p>One cup dry quinoa (about 170 g) yields roughly 3 cups cooked, enough for 3–4 servings as a side.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>What is the quinoa to water ratio?</h3><p>One part quinoa to 1¾ parts water gives fluffy separate grains. Two parts water often makes it wet, especially white quinoa.</p></div><div class="faq"><h3>How long does quinoa take to cook?</h3><p>About 15 minutes simmering for white quinoa, 18 for red and 20 for black, plus a 5-minute rest off the heat before fluffing.</p></div><div class="faq"><h3>Do you have to rinse quinoa?</h3><p>Yes, unless the packet says pre-rinsed. Rinsing removes saponin, a bitter soapy coating. Thirty seconds in a fine sieve is enough.</p></div><div class="faq"><h3>How much cooked quinoa does 1 cup dry make?</h3><p>About 3 cups cooked, roughly 3–4 side servings.</p></div><div class="faq"><h3>Why is my quinoa mushy?</h3><p>Too much water or too long cooking. Use 1¾ parts water, keep the heat at the lowest simmer, and rest it covered before fluffing with a fork.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../lentil-cooking-time-calculator/">Lentil Cooking Time Calculator</a> · <a href="../bean-and-lentil-cooking-guide/">Bean and Lentil Cooking Guide</a> · <a href="../vegetable-steaming-time-calculator/">Vegetable Steaming Time Calculator</a> · <a href="../corn-boiling-time-calculator/">Corn Boiling Time Calculator</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function calc(){var cups=parseFloat(document.getElementById('cups').value)||0,t=document.getElementById('type').value,m=document.getElementById('method').value,out=document.getElementById('out'),steps=document.getElementById('steps');
+if(cups<=0){out.textContent='Enter how many cups of dry quinoa.';steps.textContent='';return;}
+var water=(cups*1.75).toFixed(2).replace(/0+$/,'').replace(/\.$/,'');
+var time={white:'15 minutes',red:'18 minutes',black:'20 minutes',tri:'17 minutes'}[t];
+if(m==='pressure'){out.textContent='Use '+water+' cups water. Pressure cook 1 minute at high pressure, then natural release 10 minutes.';}
+else if(m==='rice'){out.textContent='Use '+water+' cups water. Cook on the white-rice setting (about 20–25 minutes), then rest 5 minutes.';}
+else{out.textContent='Use '+water+' cups water. Simmer covered '+time+', then rest 5 minutes off the heat.';}
+steps.textContent='Rinse the quinoa in a fine sieve for 30 seconds first to wash off bitter saponin. '+cups+' cup(s) dry makes about '+(cups*3)+' cups cooked. Fluff with a fork after resting; the spiral germ should be visible and the grains tender.';}
+calc();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

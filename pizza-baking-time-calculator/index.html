@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pizza Baking Time Calculator — Oven Temperature, Stone and Thickness | Noryvello</title>
+<meta name="description" content="How long to bake pizza by oven temperature and crust thickness: home oven, pizza stone, steel and air fryer times, plus preheating and doneness signs.">
+<link rel="canonical" href="https://noryvello.github.io/pizza-baking-time-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pizza Baking Time Calculator — Oven Temperature, Stone and Thickness">
+<meta property="og:description" content="How long to bake pizza by oven temperature and crust thickness: home oven, pizza stone, steel and air fryer times, plus preheating and doneness signs.">
+<meta property="og:url" content="https://noryvello.github.io/pizza-baking-time-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does pizza take at 250\u00b0C?", "acceptedAnswer": {"@type": "Answer", "text": "About 7\u201310 minutes for a standard crust on a preheated stone or steel, 5\u20138 for thin crust and 12\u201315 for thick or deep pan."}}, {"@type": "Question", "name": "What temperature is best for homemade pizza?", "acceptedAnswer": {"@type": "Answer", "text": "As hot as your oven goes \u2014 250\u00b0C (480\u00b0F) or higher \u2014 with a long preheat. Thick deep-pan pizzas do better slightly cooler so the centre cooks through."}}, {"@type": "Question", "name": "Why is my pizza base soggy?", "acceptedAnswer": {"@type": "Answer", "text": "Usually an under-preheated oven, a cold tray, or wet toppings. Preheat stone and oven 30\u201345 minutes, drain mozzarella, and use a thin layer of sauce."}}, {"@type": "Question", "name": "How long does frozen pizza take?", "acceptedAnswer": {"@type": "Answer", "text": "Typically 12\u201318 minutes at 220\u00b0C (425\u00b0F), following the packet. A preheated tray or stone gives a crisper base."}}, {"@type": "Question", "name": "How do I reheat leftover pizza?", "acceptedAnswer": {"@type": "Answer", "text": "In a dry hot pan on the stove with a lid for 3\u20134 minutes. The base re-crisps while the cheese melts, unlike a microwave."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Pizza Baking Time Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> A standard pizza in a home oven at 250°C (480°F) on a preheated stone or steel takes about 7–10 minutes. At 220°C (425°F) on a tray, allow 12–15 minutes; thin crusts finish a few minutes sooner and thick or deep-pan pizzas need longer. The pizza is done when the crust edge is deep golden, the cheese is fully melted with light brown spots, and the base is crisp enough to hold its shape when lifted. Preheat the oven and stone for at least 30–45 minutes — that stored heat is what crisps the base.</div>
+<div class="calc">
+<label for="temp">Oven temperature</label>
+<select id="temp"><option value="220">220°C / 425°F</option><option value="250" selected>250°C / 480°F</option><option value="275">275°C / 525°F (very hot home oven)</option><option value="200">200°C / 400°F</option></select>
+<label for="crust">Crust style</label>
+<select id="crust"><option value="thin">Thin crust</option><option value="std" selected>Standard / hand-stretched</option><option value="thick">Thick / deep pan</option></select>
+<label for="surface">Baking surface</label>
+<select id="surface"><option value="stone">Preheated stone or steel</option><option value="tray">Baking tray / sheet pan</option><option value="air">Air fryer (200°C)</option></select>
+<button type="button" onclick="calc()">Calculate</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+</div>
+<div class="warn"><strong>Preheat properly:</strong> a pizza put into a half-heated oven steams instead of baking, giving a pale, soggy base. Give the oven and stone a full 30–45 minutes, and launch the pizza quickly so heat does not escape.</div>
+<h2>Temperature is the whole game</h2><p>Professional pizza ovens run at 430°C (800°F) or more and cook a pizza in 60–90 seconds. A home oven cannot match that, so time stretches out as temperature falls: roughly 5–8 minutes in a very hot 275°C oven, 7–10 minutes at 250°C, and 12–15 minutes at 220°C. Hotter is almost always better for pizza — the crust puffs and crisps before the toppings dry out — so use the highest temperature your oven reliably reaches, unless you are baking a thick deep-pan pizza that needs gentler heat to cook through.</p><p>The surface matters as much as the dial. A preheated stone or steel pumps stored heat into the base, crisping it the way a pizzeria deck does. A thin tray insulates the base, so add a couple of minutes and consider finishing the pizza directly on the oven rack for the last minute. Steel heats faster and crisps harder than stone; both need a long preheat.</p><h2>Crust thickness and toppings</h2><p>Thin crusts cook fastest and crisp most; standard hand-stretched bases are the middle ground; thick and deep-pan pizzas need several extra minutes at a slightly lower temperature so the centre cooks before the cheese burns. If the top is browning too fast on a thick pizza, cover it loosely with foil for the middle stretch of baking.</p><p>Wet toppings are the enemy of a crisp base. Drain mozzarella, pat vegetables dry, and go lighter on sauce than instinct suggests — a thin layer is plenty. Very wet pizzas benefit from a two-stage bake: sauce-only base for half the time, then cheese and toppings to finish. Frozen pizza follows the packet, usually 12–18 minutes at 220°C, and improves on a preheated tray or stone.</p><h2>Knowing when it is done</h2><p>Judge by three signs together: the rim is deep golden with a few darker blisters, the cheese is fully melted and just starting to spot brown, and the underside — lift an edge with a spatula — is golden and rigid rather than pale and floppy. If the top is done but the base is pale, slide the pizza onto the hot stone or rack for one more minute; if the base is crisp but the cheese is pale, a brief minute under a hot grill fixes it.</p><p>Rest the pizza two or three minutes before slicing so the cheese sets and does not slide off. Leftovers reheat best in a dry hot pan on the stove, lid on, which re-crisps the base while the cheese melts — far better than a microwave.</p>
+<h2>Pizza baking times by temperature</h2>
+<div class="tbl"><table><tr><th>Oven temperature</th><th>Thin crust</th><th>Standard</th><th>Thick / deep pan</th></tr><tr><td>200°C / 400°F</td><td>12–16 min</td><td>14–18 min</td><td>19–23 min</td></tr><tr><td>220°C / 425°F</td><td>9–12 min</td><td>11–14 min</td><td>16–19 min</td></tr><tr><td>250°C / 480°F</td><td>5–8 min</td><td>7–10 min</td><td>12–15 min</td></tr><tr><td>275°C / 525°F</td><td>3–6 min</td><td>5–8 min</td><td>10–13 min</td></tr></table></div>
+<p>Times assume a preheated stone or steel; add about 2 minutes on a cold tray. Air fryer at 200°C: roughly 6–10 minutes depending on thickness.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How long does pizza take at 250°C?</h3><p>About 7–10 minutes for a standard crust on a preheated stone or steel, 5–8 for thin crust and 12–15 for thick or deep pan.</p></div><div class="faq"><h3>What temperature is best for homemade pizza?</h3><p>As hot as your oven goes — 250°C (480°F) or higher — with a long preheat. Thick deep-pan pizzas do better slightly cooler so the centre cooks through.</p></div><div class="faq"><h3>Why is my pizza base soggy?</h3><p>Usually an under-preheated oven, a cold tray, or wet toppings. Preheat stone and oven 30–45 minutes, drain mozzarella, and use a thin layer of sauce.</p></div><div class="faq"><h3>How long does frozen pizza take?</h3><p>Typically 12–18 minutes at 220°C (425°F), following the packet. A preheated tray or stone gives a crisper base.</p></div><div class="faq"><h3>How do I reheat leftover pizza?</h3><p>In a dry hot pan on the stove with a lid for 3–4 minutes. The base re-crisps while the cheese melts, unlike a microwave.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../pizza-dough-calculator/">Pizza Dough Calculator</a> · <a href="../bread-baking-time-calculator/">Bread Baking Time Calculator</a> · <a href="../pizza-order-calculator/">Pizza Order Calculator</a> · <a href="../potato-boiling-time-calculator/">Potato Boiling Time Calculator</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function calc(){var temp=parseInt(document.getElementById('temp').value),c=document.getElementById('crust').value,s=document.getElementById('surface').value,out=document.getElementById('out'),steps=document.getElementById('steps');
+if(s==='air'){var air={thin:'6–8 minutes',std:'8–10 minutes',thick:'10–13 minutes'}[c];out.textContent='Air fry at 200°C for about '+air+'.';steps.textContent='Preheat the air fryer 3 minutes. Bake the base with sauce for half the time first if toppings are wet, then add cheese — this keeps the centre crisp.';return;}
+var base={200:[14,18],220:[11,14],250:[7,10],275:[5,8]}[temp];
+var adj={thin:-2,std:0,thick:5}[c]+(s==='tray'?2:0);
+var lo=Math.max(3,base[0]+adj),hi=Math.max(4,base[1]+adj);
+out.textContent='Bake about '+lo+'–'+hi+' minutes at '+temp+'°C.';
+steps.textContent='Preheat the oven'+(s==='stone'?' and stone/steel':'')+' for at least 30–45 minutes. Check from the earliest time: crust deep golden, cheese melted with light brown spots, base crisp when lifted with a spatula.';}
+calc();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salmon Cooking Time Calculator — Bake, Pan-Fry, Grill and Air Fryer | Noryvello</title>
+<meta name="description" content="Salmon cooking time by thickness and method: oven baking, pan-frying, grilling and air fryer, plus internal temperatures for medium and well done.">
+<link rel="canonical" href="https://noryvello.github.io/salmon-cooking-time-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Salmon Cooking Time Calculator — Bake, Pan-Fry, Grill and Air Fryer">
+<meta property="og:description" content="Salmon cooking time by thickness and method: oven baking, pan-frying, grilling and air fryer, plus internal temperatures for medium and well done.">
+<meta property="og:url" content="https://noryvello.github.io/salmon-cooking-time-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does salmon take in the oven at 200\u00b0C?", "acceptedAnswer": {"@type": "Answer", "text": "About 10\u201312 minutes per 2.5 cm (1 inch) of thickness. A typical 3 cm fillet takes 12\u201314 minutes for medium; check with the flake test at the earliest time."}}, {"@type": "Question", "name": "What internal temperature should salmon reach?", "acceptedAnswer": {"@type": "Answer", "text": "Around 52\u201355\u00b0C (125\u2013130\u00b0F) gives a moist medium centre. The commonly cited food-safety figure is 63\u00b0C (145\u00b0F), which is fully opaque and firmer."}}, {"@type": "Question", "name": "Why does white stuff come out of my salmon?", "acceptedAnswer": {"@type": "Answer", "text": "That is albumin, a protein pushed out when the fish cooks hot and fast. Lower temperatures and not overcooking reduce it. It is harmless and can be wiped away."}}, {"@type": "Question", "name": "Can I cook salmon from frozen?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Bake from frozen and add about 8\u201310 minutes. Thawing first gives a more even result, especially for pan-frying crispy skin."}}, {"@type": "Question", "name": "Should salmon rest after cooking?", "acceptedAnswer": {"@type": "Answer", "text": "A short 2\u20133 minute rest lets the juices settle and finishes the centre gently. Longer resting just cools it down."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Salmon Cooking Time Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Salmon fillets bake at 200°C (400°F) for about 10–12 minutes per 2.5 cm (1 inch) of thickness. In a hot pan, a typical fillet needs 4–5 minutes skin-side down and 1–2 minutes more after flipping. On a grill or in an air fryer at 200°C, allow roughly 8–10 minutes for an average fillet. Salmon is at its best when it flakes easily but is still slightly translucent in the very centre — around 52–55°C (125–130°F) for medium, or 63°C (145°F) if you prefer it fully cooked through.</div>
+<div class="calc">
+<label for="method">Cooking method</label>
+<select id="method"><option value="bake">Bake (200°C / 400°F)</option><option value="pan">Pan-fry (skin on)</option><option value="grill">Grill</option><option value="air">Air fryer (200°C / 400°F)</option></select>
+<label for="cm">Thickness at the thickest part (cm)</label>
+<input id="cm" type="number" step="0.5" min="1" max="8" value="3">
+<label for="done">How do you like it?</label>
+<select id="done"><option value="med">Medium — moist, slightly translucent centre</option><option value="well">Well done — flakes fully, opaque throughout</option></select>
+<button type="button" onclick="calc()">Calculate</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+</div>
+<div class="warn"><strong>Thickness, not weight, sets the time.</strong> A long thin tail piece and a thick centre cut of the same weight cook very differently. Measure at the thickest part and check early — salmon dries out fast once it passes its point.</div>
+<h2>The thickness rule</h2><p>Fish cooks from the outside in, so the distance heat must travel — the thickness — decides everything. The old rule of thumb is about 10 minutes per 2.5 cm (1 inch) at a moderately hot temperature, and it holds up well for baking, grilling and air frying. A slim 2 cm fillet may be done in 8 minutes; a chunky 4 cm centre cut needs closer to 16. This calculator simply scales that rule to your fillet and method, then leaves the final judgement to the flake test: press the thickest part gently with a fork, and if the layers separate easily, it is ready.</p><p>Temperature preference matters too. Many cooks and restaurants serve salmon medium, with a moist, slightly translucent centre around 52–55°C (125–130°F). Food-safety guidance commonly cites 63°C (145°F), at which point the fish is opaque and flakes fully but is noticeably drier. Choose the style you enjoy; the calculator adds time for well done.</p><h2>Method by method</h2><p><strong>Baking</strong> at 200°C (400°F) is the most forgiving method and the best for several fillets at once. Line the tray, oil the skin or the paper, and season well. A lower oven, around 150°C (300°F), cooks more slowly and evenly with almost no white albumin leaking out — allow roughly double the time.</p><p><strong>Pan-frying</strong> is about the skin. Pat it completely dry, salt it, and lay the fillet skin-side down in a hot pan with a thin film of oil. Press gently for the first ten seconds so it does not curl, then leave it alone. The skin crisps and releases by itself when ready; forcing it early tears it. Flip only for the final minute or two.</p><p><strong>Grilling</strong> suits skin-on fillets cooked mostly skin-side down with the lid closed, which protects the flesh from direct flame. <strong>Air frying</strong> at 200°C gives a similar result to baking with a slightly crisper top, and needs no flipping for average fillets.</p><h2>Frozen salmon, skin, and leftovers</h2><p>Frozen fillets can be baked from frozen — add roughly 8–10 minutes and season after the first few minutes when the surface has thawed enough for salt to stick. Thawing overnight in the fridge, or in cold water in its sealed packet for about 30 minutes, still gives the most even result.</p><p>Leave the skin on during cooking even if you do not eat it: it insulates the flesh and holds the fillet together. It slips off easily afterwards. Leftover cooked salmon keeps 3–4 days refrigerated and is often better cold — flaked over salads or rice — than reheated, which dries it out. If you must reheat, use a low oven, covered, just until warm.</p>
+<h2>Salmon times by thickness (medium)</h2>
+<div class="tbl"><table><tr><th>Thickness</th><th>Bake 200°C</th><th>Grill / Air fryer 200°C</th><th>Pan-fry skin-side</th></tr><tr><td>2 cm</td><td>8–10 min</td><td>6–8 min</td><td>about 3 min + 1 min flip</td></tr><tr><td>3 cm</td><td>12–14 min</td><td>10–12 min</td><td>about 5 min + 1 min flip</td></tr><tr><td>4 cm</td><td>16–19 min</td><td>13–16 min</td><td>about 6 min + 2 min flip</td></tr><tr><td>5 cm</td><td>20–24 min</td><td>16–20 min</td><td>about 8 min + 2 min flip</td></tr></table></div>
+<p>Add roughly 15% for well done. Whole sides of salmon follow the same thickness rule — measure the thickest part of the side, not the tail.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How long does salmon take in the oven at 200°C?</h3><p>About 10–12 minutes per 2.5 cm (1 inch) of thickness. A typical 3 cm fillet takes 12–14 minutes for medium; check with the flake test at the earliest time.</p></div><div class="faq"><h3>What internal temperature should salmon reach?</h3><p>Around 52–55°C (125–130°F) gives a moist medium centre. The commonly cited food-safety figure is 63°C (145°F), which is fully opaque and firmer.</p></div><div class="faq"><h3>Why does white stuff come out of my salmon?</h3><p>That is albumin, a protein pushed out when the fish cooks hot and fast. Lower temperatures and not overcooking reduce it. It is harmless and can be wiped away.</p></div><div class="faq"><h3>Can I cook salmon from frozen?</h3><p>Yes. Bake from frozen and add about 8–10 minutes. Thawing first gives a more even result, especially for pan-frying crispy skin.</p></div><div class="faq"><h3>Should salmon rest after cooking?</h3><p>A short 2–3 minute rest lets the juices settle and finishes the centre gently. Longer resting just cools it down.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../shrimp-cooking-time-calculator/">Shrimp Cooking Time Calculator</a> · <a href="../beef-cooking-time-calculator/">Beef Cooking Time Calculator</a> · <a href="../bread-baking-time-calculator/">Bread Baking Time Calculator</a> · <a href="../turkey-roasting-time-calculator/">Turkey Roasting Time Calculator</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function calc(){var m=document.getElementById('method').value,cm=parseFloat(document.getElementById('cm').value)||0,d=document.getElementById('done').value,out=document.getElementById('out'),steps=document.getElementById('steps');
+if(cm<=0){out.textContent='Enter the fillet thickness in cm.';steps.textContent='';return;}
+var per={bake:[4,4.8],grill:[3.2,4],air:[3.2,4]}[m];var extra=d==='well'?1.15:1;
+if(m==='pan'){var skin=Math.round(cm*1.6*extra),flip=d==='well'?2:1;out.textContent='Pan-fry about '+skin+' min skin-side down, then '+flip+' min after flipping.';
+steps.textContent='Start skin-side down in a hot, oiled pan and do not move the fillet until the skin releases easily. Most of the cooking happens on the skin side; the flip only finishes the top.';}
+else{var lo=Math.round(per[0]*cm*extra),hi=Math.round(per[1]*cm*extra);out.textContent='Cook about '+lo+'–'+hi+' minutes.';
+steps.textContent='Working: roughly '+per[0]+'–'+per[1]+' minutes per cm of thickness'+(d==='well'?', plus extra for well done':'')+'. Check at the earliest time — the flesh should flake under gentle pressure. Rest 2–3 minutes before serving.';}}
+calc();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

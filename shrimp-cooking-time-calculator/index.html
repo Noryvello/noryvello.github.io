@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shrimp Cooking Time Calculator — Boil, Pan-Fry, Grill and Bake | Noryvello</title>
+<meta name="description" content="How long to cook shrimp by size and method: boiling, pan-frying, grilling and baking times, the C-shape doneness test, and safe internal temperature.">
+<link rel="canonical" href="https://noryvello.github.io/shrimp-cooking-time-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Shrimp Cooking Time Calculator — Boil, Pan-Fry, Grill and Bake">
+<meta property="og:description" content="How long to cook shrimp by size and method: boiling, pan-frying, grilling and baking times, the C-shape doneness test, and safe internal temperature.">
+<meta property="og:url" content="https://noryvello.github.io/shrimp-cooking-time-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I know shrimp are done without a thermometer?", "acceptedAnswer": {"@type": "Answer", "text": "They turn pink and opaque all the way through and curl into a loose C shape. If the centre is still grey and translucent, give them 20\u201330 seconds more. A tight O curl means they have gone too far."}}, {"@type": "Question", "name": "Can I cook shrimp straight from frozen?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 add about a minute to the times above. Thawing first in cold water for 10\u201315 minutes still gives a more even texture, especially for pan-frying and grilling."}}, {"@type": "Question", "name": "Why are my shrimp rubbery?", "acceptedAnswer": {"@type": "Answer", "text": "Almost always overcooking. Shrimp need minutes, not tens of minutes, and they keep cooking after leaving the heat. Pull them the moment they turn pink and opaque."}}, {"@type": "Question", "name": "What is the safe internal temperature for shrimp?", "acceptedAnswer": {"@type": "Answer", "text": "63\u00b0C (145\u00b0F) is the widely used food-safety minimum for seafood. In practice, colour and shape are the reliable home test for pieces this small."}}, {"@type": "Question", "name": "How long do cooked shrimp keep in the fridge?", "acceptedAnswer": {"@type": "Answer", "text": "About 3\u20134 days in a sealed container. Reheat gently and briefly, or eat them cold in salads \u2014 aggressive reheating makes them rubbery again."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Shrimp Cooking Time Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Medium shrimp (31–40 per pound) need only about 2–3 minutes in boiling water, 2 minutes per side in a hot pan, or 2–3 minutes per side on a grill. Large shrimp take roughly a minute longer, small shrimp a minute less. Shrimp are done the moment they turn pink and opaque and curl into a loose C shape; a tight O shape means they are already overcooked and rubbery. The safe internal temperature is 63°C (145°F), but colour and shape are the practical test because a thermometer is hard to use on something this small.</div>
+<div class="calc">
+<label for="method">Cooking method</label>
+<select id="method"><option value="boil">Boiling water</option><option value="pan">Pan-fry / sauté</option><option value="grill">Grill</option><option value="bake">Bake (200°C / 400°F)</option></select>
+<label for="size">Shrimp size</label>
+<select id="size"><option value="s">Small (51–60 per lb)</option><option value="m" selected>Medium (31–40 per lb)</option><option value="l">Large (21–25 per lb)</option><option value="xl">Jumbo (16–20 per lb)</option></select>
+<label for="state">Fresh or frozen?</label>
+<select id="state"><option value="fresh">Thawed / fresh</option><option value="frozen">Straight from frozen</option></select>
+<button type="button" onclick="calc()">Calculate</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+</div>
+<div class="warn"><strong>Do not walk away:</strong> shrimp go from perfect to rubbery in under a minute. Stay at the stove, and pull them the moment they turn pink and opaque — they finish cooking in their own heat.</div>
+<h2>Why shrimp cook so fast</h2><p>Shrimp flesh is thin, lean and full of water, so heat reaches the centre in seconds rather than minutes. That is why every shrimp recipe warns against overcooking: the proteins tighten quickly, squeeze out moisture, and turn a sweet, snappy prawn into a rubbery curl. The single most useful skill is reading the shape. A raw shrimp is fairly straight; as it cooks it curls. A loose <strong>C shape</strong> means just done. A tight <strong>O shape</strong> means overdone. Colour tells the same story — grey and translucent is raw, pink and opaque is ready.</p><p>Size matters more than weight. A kilogram of small shrimp and a kilogram of jumbo shrimp cook at completely different speeds because each individual piece is a different thickness. That is why this calculator asks for the count per pound printed on most packets: the lower the count, the bigger each shrimp, and the longer it needs.</p><h2>Method by method</h2><p><strong>Boiling</strong> is the classic for shrimp cocktail and salads. Salt the water well, bring it to a rolling boil, add the shrimp, and start timing when the water returns to a simmer. Drain immediately and, for cold dishes, drop them into iced water to stop the cooking dead.</p><p><strong>Pan-frying</strong> gives the best flavour because the surface browns. Dry the shrimp, heat oil or butter until shimmering, lay them in a single layer without crowding, and leave them alone for the first minute so a crust forms. Flip once. Garlic and chilli go in for the last 30 seconds so they do not burn.</p><p><strong>Grilling</strong> works best on skewers so the shrimp do not fall through the grate; a light oil coating stops sticking. <strong>Baking</strong> at 200°C (400°F) is the hands-off option for a crowd — spread them on a tray in one layer and check early, because oven hot spots cook the edges faster.</p><h2>Shell on or off, and thawing</h2><p>Cooking shrimp in the shell protects the flesh and keeps more flavour, at the cost of messy eating; peeled shrimp absorb marinades and sauces better. Either way the times above hold, with shell-on shrimp needing perhaps 30 seconds more. If your shrimp are frozen, thaw them in a bowl of cold water for 10–15 minutes, changing the water once. Never thaw at room temperature for hours, and never refreeze raw shrimp that have already thawed.</p><p>For curries and soups, add shrimp at the very end. The sauce is already hot, so two or three minutes of gentle simmering is plenty — adding them early with the vegetables is the most common reason home shrimp curry turns rubbery.</p>
+<h2>Shrimp cooking times at a glance</h2>
+<div class="tbl"><table><tr><th>Size</th><th>Boiling</th><th>Pan-fry (per side)</th><th>Grill (per side)</th><th>Baking 200°C</th></tr><tr><td>Small (51–60/lb)</td><td>1–2 min</td><td>1–1.5 min</td><td>1–1.5 min</td><td>5–7 min</td></tr><tr><td>Medium (31–40/lb)</td><td>2–3 min</td><td>1.5–2 min</td><td>2–2.5 min</td><td>7–9 min</td></tr><tr><td>Large (21–25/lb)</td><td>3–4 min</td><td>2–2.5 min</td><td>2.5–3 min</td><td>9–11 min</td></tr><tr><td>Jumbo (16–20/lb)</td><td>4–5 min</td><td>2.5–3 min</td><td>3–4 min</td><td>11–13 min</td></tr></table></div>
+<p>Times are for thawed shrimp; add about a minute from frozen. Always judge by the pink colour and loose C shape rather than the clock alone.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How do I know shrimp are done without a thermometer?</h3><p>They turn pink and opaque all the way through and curl into a loose C shape. If the centre is still grey and translucent, give them 20–30 seconds more. A tight O curl means they have gone too far.</p></div><div class="faq"><h3>Can I cook shrimp straight from frozen?</h3><p>Yes — add about a minute to the times above. Thawing first in cold water for 10–15 minutes still gives a more even texture, especially for pan-frying and grilling.</p></div><div class="faq"><h3>Why are my shrimp rubbery?</h3><p>Almost always overcooking. Shrimp need minutes, not tens of minutes, and they keep cooking after leaving the heat. Pull them the moment they turn pink and opaque.</p></div><div class="faq"><h3>What is the safe internal temperature for shrimp?</h3><p>63°C (145°F) is the widely used food-safety minimum for seafood. In practice, colour and shape are the reliable home test for pieces this small.</p></div><div class="faq"><h3>How long do cooked shrimp keep in the fridge?</h3><p>About 3–4 days in a sealed container. Reheat gently and briefly, or eat them cold in salads — aggressive reheating makes them rubbery again.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../salmon-cooking-time-calculator/">Salmon Cooking Time Calculator</a> · <a href="../beef-cooking-time-calculator/">Beef Cooking Time Calculator</a> · <a href="../vegetable-steaming-time-calculator/">Vegetable Steaming Time Calculator</a> · <a href="../turkey-roasting-time-calculator/">Turkey Roasting Time Calculator</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function calc(){var m=document.getElementById('method').value,s=document.getElementById('size').value,st=document.getElementById('state').value,out=document.getElementById('out'),steps=document.getElementById('steps');
+var base={boil:{s:[1,2],m:[2,3],l:[3,4],xl:[4,5]},pan:{s:[1,1.5],m:[1.5,2],l:[2,2.5],xl:[2.5,3]},grill:{s:[1,1.5],m:[2,2.5],l:[2.5,3],xl:[3,4]},bake:{s:[5,7],m:[7,9],l:[9,11],xl:[11,13]}}[m][s];
+var add=st==='frozen'?1:0;var lo=base[0]+add,hi=base[1]+add;
+var per=(m==='pan'||m==='grill')?' per side':' total';
+out.textContent='Cook about '+lo+'–'+hi+' minutes'+per+'.';
+steps.textContent='Watch from the earliest time: shrimp are ready when pink, opaque and curled into a loose C. Take them off the heat immediately — carryover heat keeps cooking them in the pan or pot. '+(st==='frozen'?'Frozen shrimp need about a minute extra; thawing first in cold water for 10–15 minutes gives a more even result.':'Pat thawed shrimp dry before pan-frying or grilling so they sear instead of steam.');}
+calc();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>
