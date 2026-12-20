@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bread Baking Time Calculator — Loaves, Rolls, Baguette and Buns | Noryvello</title>
+<meta name="description" content="How long to bake bread by type and weight: a 450 g loaf takes 30–35 minutes at 220°C, rolls 15–20, baguette 20–25. Internal temperature, crust colour and cooling guidance.">
+<link rel="canonical" href="https://noryvello.github.io/bread-baking-time-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bread Baking Time Calculator — Loaves, Rolls, Baguette and Buns">
+<meta property="og:description" content="How long to bake bread by type and weight: a 450 g loaf takes 30–35 minutes at 220°C, rolls 15–20, baguette 20–25. Internal temperature, crust colour and cooling guidance.">
+<meta property="og:url" content="https://noryvello.github.io/bread-baking-time-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does a 450 g loaf take to bake?", "acceptedAnswer": {"@type": "Answer", "text": "About 30\u201335 minutes at 220\u00b0C (425\u00b0F), until deep golden and 93\u201396\u00b0C in the centre, then at least an hour of cooling before slicing."}}, {"@type": "Question", "name": "What temperature should bread reach inside?", "acceptedAnswer": {"@type": "Answer", "text": "Lean breads are done at 93\u201396\u00b0C (200\u2013205\u00b0F) in the centre; enriched doughs with milk, egg or butter finish at about 88\u201393\u00b0C."}}, {"@type": "Question", "name": "Why is my bread gummy inside?", "acceptedAnswer": {"@type": "Answer", "text": "Usually it was sliced before cooling finished, or it was slightly underbaked. Cool a loaf for at least an hour and check the centre temperature next time."}}, {"@type": "Question", "name": "Can I bake rolls and a loaf together?", "acceptedAnswer": {"@type": "Answer", "text": "Only if they share a temperature and you remove the rolls earlier. Rolls finish in 15\u201320 minutes while a loaf needs 30\u201335, so set a timer for the rolls."}}, {"@type": "Question", "name": "Is the calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 free, no sign-up, and it runs in your browser on any phone or computer."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Bread Baking Time Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> A standard 450 g loaf bakes in 30–35 minutes at 220°C (425°F), dinner rolls in 15–20 minutes, a baguette in 20–25 minutes and burger buns in 12–15 minutes. Bread is done when the crust is deep golden and the centre reaches 93–96°C (200–205°F); enriched sweet doughs finish nearer 88–93°C. Always cool at least an hour before slicing or the crumb turns gummy.</div>
+<div class="calc">
+<label for="type">Bread type</label>
+<select id="type"><option value="loaf">Sandwich / tin loaf</option><option value="rolls">Dinner rolls</option><option value="baguette">Baguette / French stick</option><option value="buns">Burger / soft buns</option><option value="enriched">Enriched loaf (milk, egg, butter)</option></select>
+<label for="grams">Dough weight per piece (grams)</label>
+<input id="grams" type="number" step="10" min="20" value="450">
+<button type="button" onclick="calc()">Calculate</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+</div>
+<div class="warn"><strong>Cooling is part of baking:</strong> the crumb is still setting as steam escapes. Slicing a loaf within the first hour compresses the soft interior into a gummy layer that no toasting fully fixes. Rolls and buns need only 15–20 minutes; a large loaf wants a full hour or more on a rack.</div>
+<h2>How to use this calculator</h2><p>Choose the bread type and enter the dough weight of one piece — one loaf, one roll, one baguette. If you are baking several rolls, enter the weight of a single roll, not the whole tray; twelve 60 g rolls bake in the same time as six, provided they are not crowded. The calculator scales time gently with weight, because baking time grows with thickness rather than mass: doubling a loaf does not double its time, but it does need noticeably longer for heat to reach the centre.</p><p>Each type carries its own oven temperature. Lean doughs such as baguettes like a fiercely hot oven for crust, while enriched doughs containing milk, egg, butter or sugar brown quickly and bake at a lower temperature so the outside does not scorch before the centre sets. If your recipe states a different temperature, follow the recipe and use this calculator as a checking window — start looking at the earliest time, not the latest.</p><h2>Knowing when bread is actually done</h2><p>Colour is the first signal but not the only one. A finished loaf is a deep, even golden brown, darker than most beginners expect; pale bread is usually underbaked bread with a doughy centre. The tap test helps: turn the loaf out and knock on its base — a hollow, drum-like sound means the interior has set, while a dull thud suggests more time. The surest check is a thermometer pushed into the centre: lean breads finish at 93–96°C, enriched breads at 88–93°C because their fats and sugars set the crumb earlier.</p><p>If the crust is browning too fast while the centre lags, tent the loaf loosely with foil for the last third of baking. If the centre is done but the crust is pale, give it five more minutes and check your oven temperature with a thermometer next time — many home ovens run 10–20°C away from their dial.</p><h2>Steam, crust and oven setup</h2><p>Crusty breads benefit from steam in the first ten minutes: it keeps the surface supple so the loaf can expand, then sets into a crisp, glossy crust. A heavy lidded pot achieves this automatically, which is why pot-baked loaves look professional from a home oven. Without a pot, put a tray of boiling water on the oven floor as the bread goes in and remove it halfway. Soft sandwich loaves and buns want the opposite — no steam, moderate heat, and sometimes a brush of milk or butter for a tender crust.</p><p>Preheat fully. Bread put into a still-heating oven spreads instead of rising and bakes unevenly. Give the oven at least 20–30 minutes, longer if a baking stone or steel is inside, and load the bread quickly so the stored heat is not lost.</p><h2>Common mistakes</h2><ul><li><strong>Slicing too soon.</strong> The gummy crumb that follows is the single most common home-bread complaint.</li><li><strong>Baking by colour alone in a hot oven.</strong> Dark crust, raw centre — check temperature.</li><li><strong>Crowding rolls.</strong> Touching rolls steam each other and stay pale on the sides; leave a finger-width gap unless you want pull-apart softness.</li><li><strong>Under-proofing to save time.</strong> Dense, tight crumb and a loaf that bursts at the side usually mean the dough needed longer before the oven, not longer in it.</li></ul>
+<h2>Bread baking times at a glance</h2>
+<div class="tbl"><table><tr><th>Bread</th><th>Typical piece</th><th>Oven</th><th>Time</th></tr><tr><td>Tin / sandwich loaf</td><td>450 g</td><td>220°C</td><td>30–35 min</td></tr><tr><td>Large loaf</td><td>900 g</td><td>220°C</td><td>40–50 min</td></tr><tr><td>Dinner rolls</td><td>60 g each</td><td>200°C</td><td>15–20 min</td></tr><tr><td>Baguette</td><td>250 g</td><td>240°C</td><td>20–25 min</td></tr><tr><td>Burger buns</td><td>80 g each</td><td>190°C</td><td>12–15 min</td></tr><tr><td>Enriched loaf</td><td>450 g</td><td>180°C</td><td>28–33 min</td></tr></table></div>
+<p>Times assume a fully preheated oven and dough at room temperature. Cold dough from the fridge, a glass or ceramic tin, or a fan oven running hot can each shift the result by several minutes.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How long does a 450 g loaf take to bake?</h3><p>About 30–35 minutes at 220°C (425°F), until deep golden and 93–96°C in the centre, then at least an hour of cooling before slicing.</p></div><div class="faq"><h3>What temperature should bread reach inside?</h3><p>Lean breads are done at 93–96°C (200–205°F) in the centre; enriched doughs with milk, egg or butter finish at about 88–93°C.</p></div><div class="faq"><h3>Why is my bread gummy inside?</h3><p>Usually it was sliced before cooling finished, or it was slightly underbaked. Cool a loaf for at least an hour and check the centre temperature next time.</p></div><div class="faq"><h3>Can I bake rolls and a loaf together?</h3><p>Only if they share a temperature and you remove the rolls earlier. Rolls finish in 15–20 minutes while a loaf needs 30–35, so set a timer for the rolls.</p></div><div class="faq"><h3>Is the calculator free?</h3><p>Yes — free, no sign-up, and it runs in your browser on any phone or computer.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../bread-baking-troubleshooting-finder/">Bread Baking Troubleshooting Finder</a> · <a href="../baking-substitution-finder/">Baking Substitution Finder</a> · <a href="../egg-cooking-time-guide/">Egg Cooking Time Guide</a> · <a href="../turkey-roasting-time-calculator/">Turkey Roasting Time Calculator</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+var DATA={loaf:[450,30,35,220],rolls:[60,15,20,200],baguette:[250,20,25,240],buns:[80,12,15,190],enriched:[450,28,33,180]};
+function calc(){var t=document.getElementById('type').value,g=parseFloat(document.getElementById('grams').value)||0,out=document.getElementById('out'),st=document.getElementById('steps');
+if(g<=0){out.textContent='Enter a weight above zero.';st.textContent='';return;}
+var d=DATA[t],f=Math.pow(g/d[0],0.4),lo=Math.round(d[1]*f),hi=Math.round(d[2]*f);
+out.textContent='Bake about '+lo+'–'+hi+' minutes at '+d[3]+'°C.';
+st.textContent='Working: base '+d[1]+'–'+d[2]+' min for '+d[0]+' g, scaled gently for your '+g+' g piece (time grows slower than weight). Done at 93–96°C in the centre (88–93°C for enriched dough), deep golden crust, hollow sound when tapped underneath.';}
+calc();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

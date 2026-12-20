@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lentil Cooking Time Calculator — Red, Green, Brown and Dal | Noryvello</title>
+<meta name="description" content="How long to cook lentils and dal: red lentils 15–20 minutes, green and brown 35–45, moong and chana dal times, water ratios, soaking and pressure-cooker shortcuts.">
+<link rel="canonical" href="https://noryvello.github.io/lentil-cooking-time-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lentil Cooking Time Calculator — Red, Green, Brown and Dal">
+<meta property="og:description" content="How long to cook lentils and dal: red lentils 15–20 minutes, green and brown 35–45, moong and chana dal times, water ratios, soaking and pressure-cooker shortcuts.">
+<meta property="og:url" content="https://noryvello.github.io/lentil-cooking-time-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do lentils need soaking before cooking?", "acceptedAnswer": {"@type": "Answer", "text": "No \u2014 unlike dried beans, lentils cook well without soaking. Chana dal and urad dal soften a little more evenly after 30\u201360 minutes in water, but it is optional."}}, {"@type": "Question", "name": "How much water for 1 cup of lentils?", "acceptedAnswer": {"@type": "Answer", "text": "About 3 cups for a soupy dal or 2\u00bd cups for a thicker result. One cup dry makes roughly 2\u00bd cups cooked."}}, {"@type": "Question", "name": "Why are my lentils still hard?", "acceptedAnswer": {"@type": "Answer", "text": "The usual causes are very old lentils, hard water, or acid (tomato, lemon, vinegar) added before they softened. Keep simmering with extra water; next time add acidic ingredients at the end."}}, {"@type": "Question", "name": "Can I cook lentils in a pressure cooker?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 red lentils need only 5\u20137 minutes at high pressure, green or brown 10\u201312 minutes, chana dal 14\u201318 minutes, each followed by about 10 minutes of natural release."}}, {"@type": "Question", "name": "Is the calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 free, no sign-up, and it runs in your browser on any phone or computer."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Lentil Cooking Time Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Red lentils (masoor dal) cook in 15–20 minutes with no soaking. Green and brown lentils take 35–45 minutes, black beluga lentils 20–25 minutes, moong dal 20–30 minutes and chana dal 45–60 minutes. Use about 3 cups of water per cup of lentils for a soupy dal, or 2½ cups for a thicker result, and salt toward the end for the softest texture.</div>
+<div class="calc">
+<label for="type">Lentil type</label>
+<select id="type"><option value="red">Red lentils / masoor dal (split, skinless)</option><option value="green">Green or brown lentils (whole)</option><option value="beluga">Black beluga lentils</option><option value="moong">Moong dal (split yellow)</option><option value="chana">Chana dal (split chickpea)</option><option value="urad">Urad dal (split black gram)</option></select>
+<label for="cups">Dry lentils (cups)</label>
+<input id="cups" type="number" step="0.25" min="0.25" value="1">
+<label for="method">Method</label>
+<select id="method"><option value="pot">Pot on stove</option><option value="pressure">Pressure cooker</option></select>
+<button type="button" onclick="calc()">Calculate</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+</div>
+<div class="warn"><strong>Note:</strong> old lentils that have sat in the cupboard for a year or more can take far longer and sometimes never soften fully. If a batch is still hard after double the time, the lentils — not your cooking — are the problem. Acidic ingredients (tomato, lemon, vinegar) also slow softening, so add them after the lentils are tender.</div>
+<h2>How to use this calculator</h2><p>Pick your lentil type, enter how many cups you are cooking, and choose pot or pressure cooker. The time barely changes with quantity — a double batch in a bigger pot takes only a few minutes longer to come back to the boil — so the calculator focuses on the things that do change: water amount and yield. One cup of dry lentils gives roughly two and a half cups cooked, which serves about four people as a side dish or two to three as a main with rice.</p><p>The single biggest factor is whether the lentil still has its skin. Split, skinless lentils such as red masoor and moong dal fall apart into a creamy puree quickly, which is exactly what you want for dal and soups. Whole lentils with skins — green, brown, black beluga — hold their shape and suit salads and side dishes where you want separate, firm grains. Choosing the wrong type for the dish is the most common lentil disappointment: red lentils will never make a salad, and green lentils will never melt into a smooth dal.</p><h2>Soaking: usually unnecessary</h2><p>Unlike dried beans, lentils do not need soaking. Their small size lets water in quickly, and soaking split lentils actually makes them mushier. The exceptions are chana dal and urad dal, which benefit from 30–60 minutes in water to cook more evenly, and whole green lentils if you want to shave about ten minutes off the stove time. What does matter is rinsing: tip the lentils into a sieve, run water through while rubbing them with your fingers, and pick out any stones or shrivelled grains. In the first minutes of boiling a grey foam rises — skim it off for a cleaner flavour and to stop the pot boiling over.</p><h2>Water ratio and texture</h2><p>Three cups of water per cup of lentils gives a pourable, soupy dal; two and a half cups gives a thicker spoon-standing result. You can always add hot water at the end, but you cannot easily take it away, so start with less if you are unsure. Keep the pot at a gentle simmer rather than a rolling boil, especially for whole lentils you want intact — violent boiling splits skins and turns the cooking liquid cloudy. A lid left ajar speeds things slightly and reduces evaporation; a fully closed lid on red lentils invites a starchy boil-over.</p><p>Salt timing is widely debated, but the practical rule is simple: salting early seasons the lentils through and only slightly slows softening, while salting at the end gives the softest texture fastest. For dal that will be tempered with spiced oil at the end, salt when the lentils are nearly done and let the tarka carry the final flavour.</p><h2>Storing and reheating</h2><p>Cooked lentils keep three to four days in the fridge and freeze well for up to three months; they thicken as they sit, so loosen with a splash of water when reheating. Whole lentils for salads are best dressed while still warm so they absorb the dressing. Dry lentils keep a year or more in a sealed jar away from light, but the older they are, the longer they take — buy from a shop with fast turnover and write the purchase month on the jar.</p>
+<h2>Lentil cooking times at a glance</h2>
+<div class="tbl"><table><tr><th>Lentil</th><th>Pot (simmer)</th><th>Pressure cooker</th><th>Best for</th></tr><tr><td>Red / masoor dal</td><td>15–20 min</td><td>5–7 min</td><td>Dal, soups, purees</td></tr><tr><td>Moong dal</td><td>20–30 min</td><td>6–8 min</td><td>Khichuri, light dal</td></tr><tr><td>Black beluga</td><td>20–25 min</td><td>7–9 min</td><td>Salads, side dishes</td></tr><tr><td>Green / brown whole</td><td>35–45 min</td><td>10–12 min</td><td>Salads, stews</td></tr><tr><td>Urad dal</td><td>40–55 min</td><td>12–15 min</td><td>Dal makhani style dishes</td></tr><tr><td>Chana dal</td><td>45–60 min</td><td>14–18 min</td><td>Thick dal, fillings</td></tr></table></div>
+<p>Pressure times start when full pressure is reached and assume a 10-minute natural release. At high altitude, add roughly 5% more time per 300 metres above sea level for pot cooking.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>Do lentils need soaking before cooking?</h3><p>No — unlike dried beans, lentils cook well without soaking. Chana dal and urad dal soften a little more evenly after 30–60 minutes in water, but it is optional.</p></div><div class="faq"><h3>How much water for 1 cup of lentils?</h3><p>About 3 cups for a soupy dal or 2½ cups for a thicker result. One cup dry makes roughly 2½ cups cooked.</p></div><div class="faq"><h3>Why are my lentils still hard?</h3><p>The usual causes are very old lentils, hard water, or acid (tomato, lemon, vinegar) added before they softened. Keep simmering with extra water; next time add acidic ingredients at the end.</p></div><div class="faq"><h3>Can I cook lentils in a pressure cooker?</h3><p>Yes — red lentils need only 5–7 minutes at high pressure, green or brown 10–12 minutes, chana dal 14–18 minutes, each followed by about 10 minutes of natural release.</p></div><div class="faq"><h3>Is the calculator free?</h3><p>Yes — free, no sign-up, and it runs in your browser on any phone or computer.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../bean-and-lentil-cooking-guide/">Bean and Lentil Cooking Guide</a> · <a href="../potato-cooking-guide/">Potato Cooking Guide</a> · <a href="../egg-cooking-time-guide/">Egg Cooking Time Guide</a> · <a href="../turkey-roasting-time-calculator/">Turkey Roasting Time Calculator</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+var DATA={red:[15,20,5,7],green:[35,45,10,12],beluga:[20,25,7,9],moong:[20,30,6,8],chana:[45,60,14,18],urad:[40,55,12,15]};
+function calc(){var t=document.getElementById('type').value,c=parseFloat(document.getElementById('cups').value)||0,m=document.getElementById('method').value,out=document.getElementById('out'),st=document.getElementById('steps');
+if(c<=0){out.textContent='Enter an amount above zero.';st.textContent='';return;}
+var d=DATA[t],lo=m==='pressure'?d[2]:d[0],hi=m==='pressure'?d[3]:d[1];
+out.textContent='Cook '+lo+'–'+hi+' minutes'+(m==='pressure'?' at high pressure, then 10 min natural release':' at a gentle simmer')+'.';
+st.textContent='Water: about '+(2.5*c)+' cups for thick dal, '+(3*c)+' cups for soupy. Yield: roughly '+(2.5*c)+' cups cooked. Rinse first, skim foam in the first minutes, and salt near the end.';}
+calc();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

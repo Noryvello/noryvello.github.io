@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potato Boiling Time Calculator — Whole, Chunks, Baby and Sweet Potato | Noryvello</title>
+<meta name="description" content="How long to boil potatoes: whole medium potatoes 20–25 minutes, chunks 10–15, baby potatoes 12–15, sweet potato times, plus salting, starting water and doneness tests.">
+<link rel="canonical" href="https://noryvello.github.io/potato-boiling-time-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Potato Boiling Time Calculator — Whole, Chunks, Baby and Sweet Potato">
+<meta property="og:description" content="How long to boil potatoes: whole medium potatoes 20–25 minutes, chunks 10–15, baby potatoes 12–15, sweet potato times, plus salting, starting water and doneness tests.">
+<meta property="og:url" content="https://noryvello.github.io/potato-boiling-time-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long do whole potatoes take to boil?", "acceptedAnswer": {"@type": "Answer", "text": "Medium whole potatoes take 20\u201325 minutes from when the water reaches a simmer, starting from cold salted water. Large ones can need 30 minutes or more."}}, {"@type": "Question", "name": "Should potatoes start in cold or boiling water?", "acceptedAnswer": {"@type": "Answer", "text": "Cold. Starting in cold water and heating together cooks the centre and outside evenly; boiling water gives a mushy outside and hard centre."}}, {"@type": "Question", "name": "How do I know boiled potatoes are done?", "acceptedAnswer": {"@type": "Answer", "text": "A knife pushed into the centre of the largest piece should slide in with almost no resistance for mash, or slight resistance for salad."}}, {"@type": "Question", "name": "How long to parboil potatoes before roasting?", "acceptedAnswer": {"@type": "Answer", "text": "About 5\u20138 minutes for 3 cm chunks \u2014 soft outside, firm centre \u2014 then drain, rough the edges, and roast in hot fat."}}, {"@type": "Question", "name": "Is the calculator free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 free, no sign-up, and it runs in your browser on any phone or computer."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Potato Boiling Time Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Whole medium potatoes take 20–25 minutes to boil, 3 cm chunks take 10–15 minutes, and baby potatoes take 12–15 minutes, counting from when the water returns to a simmer. Start potatoes in cold salted water so the outside does not turn mushy before the centre cooks, and test with a knife — it should slide in with almost no resistance.</div>
+<div class="calc">
+<label for="type">Potato form</label>
+<select id="type"><option value="whole">Whole medium potatoes</option><option value="chunks">Chunks (about 3 cm)</option><option value="baby">Baby / new potatoes</option><option value="sweetwhole">Sweet potato, whole</option><option value="sweetchunks">Sweet potato chunks</option></select>
+<label for="kg">Weight (kg)</label>
+<input id="kg" type="number" step="0.25" min="0.25" value="1">
+<label for="use">Use</label>
+<select id="use"><option value="mash">Mash (very soft)</option><option value="salad">Salad (firm, holds shape)</option><option value="roast">Parboil before roasting</option></select>
+<button type="button" onclick="calc()">Calculate</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+</div>
+<div class="warn"><strong>Tip:</strong> potatoes for salad should be waxy varieties and stopped while still firm; floury varieties are best for mash. If you are not sure which you have, boil one test piece — floury potatoes start to fray at the edges, waxy ones stay smooth and intact.</div>
+<h2>How to use this calculator</h2><p>Choose the form of your potatoes, enter the weight, and say what they are for. Weight matters less than piece size: a kilo of small chunks cooks in the same time as half a kilo of the same chunks, as long as the pot is big enough and the water returns to a simmer quickly. What the weight does change is the pot and water you need — potatoes should be covered by about 2 cm of water and not packed so tightly that the water cannot circulate.</p><p>The use setting adjusts the target. Mash wants potatoes cooked until they are on the edge of falling apart, because any firm core becomes a lump. Salad wants them just tender and still holding their edges, so the calculator trims a few minutes. Parboiling before roasting is a partial cook — roughly half the full time — that softens the outside so it can be roughed up for a crisp crust while the centre finishes in the oven.</p><h2>Why start in cold water</h2><p>Dropping potatoes into already-boiling water cooks the outside fast while the centre lags behind, giving a mushy shell around a hard core. Starting in cold water and bringing everything up together cooks the potato evenly from skin to centre. The same logic applies to other dense root vegetables. Salt the water generously — about a tablespoon per litre — because potatoes absorb seasoning as they cook and are hard to season properly afterwards. The salt does not meaningfully change the cooking time at kitchen concentrations.</p><p>Keep the water at a gentle simmer, not a violent rolling boil. Hard boiling bashes the pieces against each other, breaks their edges, and clouds the water with starch. A lid speeds the return to simmering and saves energy; once simmering, leave it ajar so the pot does not boil over.</p><h2>Testing doneness properly</h2><p>The knife test is the reliable check: push a small knife or skewer into the centre of the largest piece. For mash it should slide in and out with almost no resistance and the potato should threaten to split. For salad there should be slight resistance and the piece should stay whole when lifted. For parboiling, the outer few millimetres are soft while the centre is still firm. Timing ranges in the calculator tell you when to start testing, not when to stop thinking.</p><p>Once drained, let potatoes steam-dry in the hot pot for a minute or two. For mash this drives off surface water so the result is fluffy rather than gluey, especially if you add warm milk and butter. For salad, dress potatoes while they are still warm — they absorb vinaigrette far better than cold ones do.</p><h2>Sweet potatoes behave differently</h2><p>Sweet potatoes are softer and sweeter, with less starch to hold them together, so chunks can go from firm to collapsing in a couple of minutes. Check early and drain the moment a knife slides in easily. Whole sweet potatoes take 30–40 minutes depending on thickness, and their skins slip off easily after boiling, which makes them convenient for mash and fillings. Because they are naturally moist, sweet potato mash needs less added liquid than regular potato mash.</p>
+<h2>Potato boiling times at a glance</h2>
+<div class="tbl"><table><tr><th>Form</th><th>Time from simmer</th><th>Notes</th></tr><tr><td>Whole medium potatoes</td><td>20–25 min</td><td>Start in cold salted water</td></tr><tr><td>Chunks, about 3 cm</td><td>10–15 min</td><td>Even size = even cooking</td></tr><tr><td>Baby / new potatoes</td><td>12–15 min</td><td>Skins on, waxy texture</td></tr><tr><td>Sweet potato chunks</td><td>12–15 min</td><td>Check early, collapses fast</td></tr><tr><td>Sweet potato, whole</td><td>30–40 min</td><td>Skin slips off after cooking</td></tr><tr><td>Parboil before roasting</td><td>5–8 min for chunks</td><td>Rough edges, then hot fat and oven</td></tr></table></div>
+<p>Times assume pieces of similar size in a pot that returns to a simmer within a few minutes. Very large whole potatoes can need 30 minutes or more — the knife test decides.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How long do whole potatoes take to boil?</h3><p>Medium whole potatoes take 20–25 minutes from when the water reaches a simmer, starting from cold salted water. Large ones can need 30 minutes or more.</p></div><div class="faq"><h3>Should potatoes start in cold or boiling water?</h3><p>Cold. Starting in cold water and heating together cooks the centre and outside evenly; boiling water gives a mushy outside and hard centre.</p></div><div class="faq"><h3>How do I know boiled potatoes are done?</h3><p>A knife pushed into the centre of the largest piece should slide in with almost no resistance for mash, or slight resistance for salad.</p></div><div class="faq"><h3>How long to parboil potatoes before roasting?</h3><p>About 5–8 minutes for 3 cm chunks — soft outside, firm centre — then drain, rough the edges, and roast in hot fat.</p></div><div class="faq"><h3>Is the calculator free?</h3><p>Yes — free, no sign-up, and it runs in your browser on any phone or computer.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../potato-cooking-guide/">Potato Cooking Guide</a> · <a href="../vegetable-roasting-time-guide/">Vegetable Roasting Time Guide</a> · <a href="../egg-cooking-time-guide/">Egg Cooking Time Guide</a> · <a href="../bean-and-lentil-cooking-guide/">Bean and Lentil Cooking Guide</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+var DATA={whole:[20,25],chunks:[10,15],baby:[12,15],sweetwhole:[30,40],sweetchunks:[12,15]};
+function calc(){var t=document.getElementById('type').value,kg=parseFloat(document.getElementById('kg').value)||0,u=document.getElementById('use').value,out=document.getElementById('out'),st=document.getElementById('steps');
+if(kg<=0){out.textContent='Enter a weight above zero.';st.textContent='';return;}
+var d=DATA[t],lo=d[0],hi=d[1];
+if(u==='salad'){lo=Math.max(5,lo-3);hi=Math.max(lo+2,hi-3);}
+if(u==='roast'){lo=Math.max(4,Math.round(lo*0.45));hi=Math.max(lo+2,Math.round(hi*0.5));}
+out.textContent='Boil about '+lo+'–'+hi+' minutes from when the water simmers.';
+st.textContent='Use a pot big enough for the potatoes to sit in one or two layers, cover with cold salted water by about 2 cm, and start timing when the water reaches a gentle simmer. Test the largest piece with a knife.';}
+calc();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>
