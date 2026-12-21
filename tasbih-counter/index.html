@@ -4,16 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#060f0a">
-<link rel="manifest" href="/manifest.webmanifest">
+<link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Noryvello">
-<meta name="theme-color" content="#05080a">
+<meta name="apple-mobile-web-app-title" content="Tasbih">
 <meta name="color-scheme" content="dark">
-<title>Online Tasbih Counter — Free Digital Dhikr Counter | Noryvello</title>
+<title>Online Tasbih Counter — Free Digital Dhikr Counter &amp; Masnun Dua | Noryvello</title>
 <meta name="description" content="Free online tasbih counter for dhikr: tap to count SubhanAllah, Alhamdulillah and Allahu Akbar with 33, 99 or 100 targets, rounds, vibration and auto-save. No app, no sign-up.">
 <link rel="canonical" href="https://noryvello.github.io/tasbih-counter/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -37,86 +36,135 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an online tasbih counter?","acceptedAnswer":{"@type":"Answer","text":"An online tasbih counter is a digital counter in your web browser that helps you count dhikr (remembrance of Allah), such as SubhanAllah, Alhamdulillah and Allahu Akbar, without carrying physical prayer beads. Tap the big circle for each repetition."}},{"@type":"Question","name":"How many times should I say SubhanAllah, Alhamdulillah and Allahu Akbar after salah?","acceptedAnswer":{"@type":"Answer","text":"A well-known practice after each obligatory prayer is SubhanAllah 33 times, Alhamdulillah 33 times and Allahu Akbar 33 times, then completing one hundred with La ilaha illallah wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa huwa ala kulli shay'in qadir (Sahih Muslim 595)."}},{"@type":"Question","name":"Is this tasbih counter free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is completely free, needs no app download and no sign-up, and works on mobile and desktop browsers anywhere in the world."}},{"@type":"Question","name":"Does the counter save my count?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your current count, rounds, chosen dhikr and daily total are saved automatically in your own browser, so you can close the page and continue later on the same device."}},{"@type":"Question","name":"Can I count 100 times or more?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose a target of 33, 99, 100, 500 or 1000, or keep counting without a target. When you reach the target, the counter completes a round and starts again while keeping your total."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://noryvello.github.io/"},{"@type":"ListItem","position":2,"name":"Online Tasbih Counter","item":"https://noryvello.github.io/tasbih-counter/"}]}</script>
 <style>
-:root{--bg:#05080a;--panel:#0b120e;--panel2:#0d1712;--line:rgba(255,255,255,.09);--text:#f2f5f1;--muted:#9db0a4;--green:#2fe38a;--green2:#5cf2a6;--amber:#ffb020}
+:root{--bg:#05080a;--panel:#0b120e;--panel2:#0d1712;--line:rgba(255,255,255,.1);--text:#f2f5f1;--muted:#a9bcae;--green:#2fe38a;--green2:#5cf2a6;--amber:#ffb020}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(900px 600px at 88% -10%,rgba(24,120,66,.35),transparent 60%),radial-gradient(700px 500px at 10% 40%,rgba(16,84,46,.18),transparent 65%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:var(--green2)}main{max-width:820px;margin:0 auto;padding:20px 16px 48px}
-nav.crumb{font-size:14px;color:var(--muted);margin:6px 0 14px}nav.crumb a{color:var(--muted)}
-h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:8px 0 10px}
-.lede{color:var(--muted);font-size:17px;margin:0 0 18px}
+body{margin:0;background:radial-gradient(900px 600px at 88% -10%,rgba(24,120,66,.35),transparent 60%),radial-gradient(700px 500px at 10% 40%,rgba(16,84,46,.18),transparent 65%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;line-height:1.65;font-size:18px;-webkit-font-smoothing:antialiased}
+a{color:var(--green2)}main{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+nav.crumb{font-size:15px;color:var(--muted);margin:6px 0 14px}nav.crumb a{color:var(--muted)}
+h1{font-size:clamp(32px,7vw,46px);line-height:1.15;margin:8px 0 10px}
+.lede{color:#dbe6dd;font-size:19px;margin:0 0 18px}
+h2.big{font-size:clamp(25px,5.5vw,32px);margin:30px 0 6px}
+.sub{color:var(--muted);font-size:17px;margin:0 0 16px}
 .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:24px;padding:20px 16px 22px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
-.presets{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px}
-.chip{appearance:none;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);border-radius:999px;padding:9px 15px;font-size:15px;font-weight:600;cursor:pointer;min-height:42px}
-.chip[aria-pressed="true"]{background:var(--green);color:#04150b;border-color:var(--green)}
-.arabic{text-align:center;font-size:clamp(34px,9vw,52px);line-height:1.5;margin:2px 0 0;font-family:"Traditional Arabic","Amiri","Scheherazade New",serif}
-.dname{text-align:center;font-size:22px;font-weight:800;margin:0}
-.dmean{text-align:center;color:var(--muted);margin:2px 0 16px;font-size:15px}
+.install{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;border:1px solid rgba(47,227,138,.45);background:rgba(47,227,138,.07);border-radius:20px;padding:16px 18px;margin:0 0 8px}
+.install b{font-size:20px;display:block}.install span{color:var(--muted);font-size:16px}
+#installBtn{appearance:none;border:0;cursor:pointer;background:linear-gradient(180deg,#46f2a6,#22cf82);color:#04160c;font-weight:800;font-size:19px;padding:15px 26px;border-radius:999px;min-height:56px}
+.dgrid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:640px){.dgrid{grid-template-columns:1fr 1fr}}
+.dcard{appearance:none;text-align:left;cursor:pointer;width:100%;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:18px;color:var(--text);font-family:inherit;min-height:120px}
+.dcard:active{transform:scale(.99)}
+.dcard[aria-pressed="true"]{border-color:var(--green);box-shadow:0 0 0 2px rgba(47,227,138,.5)}
+.dcard .ar{display:block;font-size:34px;line-height:1.6;font-family:"Traditional Arabic","Amiri","Scheherazade New",serif;color:#fff}
+.dcard .bn{display:block;font-size:21px;font-weight:800;margin-top:4px}
+.dcard .en{display:block;font-size:16px;color:var(--green2);font-weight:700}
+.dcard .mn{display:block;font-size:16px;color:var(--muted);margin-top:2px}
+.dcard .rc{display:inline-block;margin-top:10px;background:rgba(255,176,32,.14);color:var(--amber);border:1px solid rgba(255,176,32,.4);border-radius:999px;padding:4px 14px;font-size:15px;font-weight:800}
+.arabic{text-align:center;font-size:clamp(36px,9vw,54px);line-height:1.55;margin:2px 0 0;font-family:"Traditional Arabic","Amiri","Scheherazade New",serif}
+.dname{text-align:center;font-size:24px;font-weight:800;margin:0}
+.dmean{text-align:center;color:var(--muted);margin:2px 0 16px;font-size:17px}
 .tapwrap{display:flex;justify-content:center;margin:6px 0 14px}
-#tap{appearance:none;border:0;cursor:pointer;width:min(72vw,300px);height:min(72vw,300px);border-radius:50%;background:radial-gradient(circle at 35% 30%,#123c26,#07130c 72%);color:var(--text);box-shadow:0 0 0 3px rgba(47,227,138,.55),0 0 44px rgba(47,227,138,.28),inset 0 0 60px rgba(47,227,138,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none}
+#tap{appearance:none;border:0;cursor:pointer;width:min(76vw,320px);height:min(76vw,320px);border-radius:50%;background:radial-gradient(circle at 35% 30%,#123c26,#07130c 72%);color:var(--text);box-shadow:0 0 0 3px rgba(47,227,138,.55),0 0 44px rgba(47,227,138,.28),inset 0 0 60px rgba(47,227,138,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;font-family:inherit}
 #tap:active{transform:scale(.975)}
-#count{font-size:clamp(64px,18vw,96px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
-#tap .hint{color:var(--muted);font-size:14px;letter-spacing:.12em;text-transform:uppercase}
-.bar{height:10px;background:rgba(255,255,255,.08);border-radius:99px;overflow:hidden;margin:4px 2px 14px}
+#count{font-size:clamp(68px,19vw,100px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+#tap .hint{color:var(--muted);font-size:16px}
+.bar{height:12px;background:rgba(255,255,255,.08);border-radius:99px;overflow:hidden;margin:4px 2px 14px}
 #fill{height:100%;width:0;background:linear-gradient(90deg,#1d9e5f,var(--green2));border-radius:99px;transition:width .15s ease}
 .stats{display:flex;justify-content:space-around;text-align:center;gap:8px;margin-bottom:16px}
-.stats b{display:block;font-size:22px}.stats span{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
-.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
-.row label{color:var(--muted);font-size:14px;font-weight:600}
-select{background:#0a140e;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px;min-height:44px}
-.btn{appearance:none;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text);border-radius:999px;padding:11px 18px;font-size:15px;font-weight:700;cursor:pointer;min-height:46px;text-decoration:none;display:inline-flex;align-items:center}
+.stats b{display:block;font-size:26px}.stats span{color:var(--muted);font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+.row label{color:var(--muted);font-size:17px;font-weight:700}
+select{background:#0a140e;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:18px;min-height:52px;font-family:inherit}
+.btn{appearance:none;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text);border-radius:999px;padding:13px 20px;font-size:17px;font-weight:700;cursor:pointer;min-height:52px;text-decoration:none;display:inline-flex;align-items:center;font-family:inherit}
 .btn.primary{background:var(--green);color:#04150b;border-color:var(--green)}
 .btn[aria-pressed="true"]{border-color:var(--green);color:var(--green2)}
-#msg{text-align:center;min-height:26px;color:var(--amber);font-weight:700;margin:10px 0 0}
-.share{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 4px}
-section.prose{background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:20px;padding:8px 22px 14px;margin-top:22px}
+#msg{text-align:center;min-height:30px;color:var(--amber);font-weight:700;font-size:18px;margin:10px 0 0}
+.share{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 4px}
+.dua{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin:0 0 12px}
+.dua h3{font-size:22px;margin:0 0 6px}.dua h3 span{color:var(--muted);font-size:16px;font-weight:600}
+.dar{font-size:clamp(26px,6.5vw,36px);line-height:1.7;margin:6px 0;font-family:"Traditional Arabic","Amiri","Scheherazade New",serif;text-align:right}
+.dtr{font-size:18px;font-weight:700;color:var(--green2);margin:4px 0}
+.dmean2{font-size:17px;color:#dbe6dd;margin:4px 0}.dmean2.en{color:var(--muted);font-size:16px}
+.dsrc{font-size:14px;color:var(--amber);margin:6px 0 0;font-weight:700}
+section.prose{background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:20px;padding:8px 22px 14px;margin-top:22px;font-size:17px}
 section.prose h2{font-size:24px;margin:18px 0 8px}section.prose p,section.prose li{color:#dbe6dd}
 .grid{display:grid;grid-template-columns:1fr;gap:10px;margin:14px 0}
 @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
 .grid a{display:block;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--text)}
-.grid a b{color:var(--green2)}.grid a span{display:block;color:var(--muted);font-size:14px;margin-top:2px}
-footer{color:var(--muted);font-size:14px;text-align:center;margin-top:30px}
+.grid a b{color:var(--green2)}.grid a span{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+footer{color:var(--muted);font-size:15px;text-align:center;margin-top:30px}
 footer a{color:var(--muted)}
+/* theme-inner.css paints every button bright green — restore card/tap look */
+body button.dcard{background:linear-gradient(180deg,var(--panel2),var(--panel))!important;color:var(--text)!important;border:1px solid var(--line)!important;font-weight:400}
+body button.dcard[aria-pressed="true"]{border-color:var(--green)!important;box-shadow:0 0 0 2px rgba(47,227,138,.5)}
+body button#tap{background:radial-gradient(circle at 35% 30%,#123c26,#07130c 72%)!important;color:var(--text)!important;border:0!important}
 </style>
 <link rel="stylesheet" href="../theme-inner.css?v=20261216c">
 </head>
 <body>
 <main>
-<nav class="crumb" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="../discover/">Discover</a> › Online Tasbih Counter</nav>
-<h1>Online Tasbih Counter</h1>
-<p class="lede">A free digital tasbih for dhikr — tap the circle and count <strong>SubhanAllah</strong>, <strong>Alhamdulillah</strong> and <strong>Allahu Akbar</strong> with 33, 99 or 100 targets. No app to install, no sign-up, works on any phone or computer, anywhere in the world.</p>
 
-<div class="card" aria-label="Tasbih counter tool">
-  <div class="presets" id="presets" role="group" aria-label="Choose dhikr"></div>
+<nav class="crumb" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="../discover/">Discover</a> › Online Tasbih Counter</nav>
+<h1>তসবি · Online Tasbih Counter</h1>
+<p class="lede">বড় লেখা, সহজ ব্যবহার — জিকির বেছে নিন, বড় গোল বোতামে চাপ দিন, গুনুন। <strong>SubhanAllah, Alhamdulillah, Allahu Akbar</strong> সহ সব জিকির, আর সময় অনুযায়ী সাজানো মাসনুন দোয়া। ফ্রি, সাইন-আপ নেই, সারা বিশ্বে চলবে।</p>
+
+<div class="install" id="installBox">
+  <div><b>ফোনে অ্যাপ হিসেবে রাখুন</b><span>Install this tasbih as an app — home screen থেকে এক চাপে খুলবে, ইন্টারনেট ছাড়াও চলবে।</span></div>
+  <button id="installBtn" type="button">অ্যাপ ইনস্টল করুন</button>
+</div>
+<p class="sub" id="installHint">বোতামে কাজ না হলে: Chrome-এর ⋮ মেনু → “Install app” / “Add to Home screen”। iPhone-এ: Share → “Add to Home Screen”।</p>
+
+<h2 class="big">জিকিরের লিস্ট · Choose your dhikr</h2>
+<p class="sub">যেটা পড়তে চান, সেটায় চাপ দিন — নিচে কাউন্টার তৈরি হয়ে যাবে।</p>
+<div class="dgrid" id="dhikrList" role="group" aria-label="Choose dhikr"></div>
+<noscript><p>SubhanAllah · Alhamdulillah · Allahu Akbar · Astaghfirullah · La ilaha illallah — কাউন্টার চালাতে JavaScript চালু করুন।</p></noscript>
+
+<h2 class="big" id="counterTitle">কাউন্টার · Counter</h2>
+<p class="sub">প্রতিবার পড়ে বড় গোল বোতামে একবার চাপ দিন।</p>
+<div class="card" id="counter" aria-label="Tasbih counter tool">
   <p class="arabic" id="arabic" lang="ar" dir="rtl">سُبْحَانَ ٱللَّٰهِ</p>
-  <p class="dname" id="dname">SubhanAllah</p>
-  <p class="dmean" id="dmean">Glory be to Allah</p>
-  <div class="tapwrap"><button id="tap" type="button" aria-label="Count one"><span id="count">0</span><span class="hint">Tap to count</span></button></div>
+  <p class="dname" id="dname">সুবহানাল্লাহ · SubhanAllah</p>
+  <p class="dmean" id="dmean">আল্লাহ পবিত্র · Glory be to Allah</p>
+  <div class="tapwrap"><button id="tap" type="button" aria-label="Count one"><span id="count">0</span><span class="hint">চাপ দিন · Tap to count</span></button></div>
   <div class="bar" aria-hidden="true"><div id="fill"></div></div>
   <div class="stats">
-    <div><b id="round">0</b><span>Rounds</span></div>
-    <div><b id="total">0</b><span>Total</span></div>
-    <div><b id="today">0</b><span>Today</span></div>
+    <div><b id="round">0</b><span>রাউন্ড · Rounds</span></div>
+    <div><b id="total">0</b><span>মোট · Total</span></div>
+    <div><b id="today">0</b><span>আজ · Today</span></div>
   </div>
   <div class="row">
-    <label for="target">Target</label>
+    <label for="target">লক্ষ্য · Target</label>
     <select id="target">
       <option value="33">33</option><option value="99">99</option><option value="100">100</option>
-      <option value="500">500</option><option value="1000">1000</option><option value="0">No target</option>
+      <option value="500">500</option><option value="1000">1000</option><option value="0">লক্ষ্য নেই · No target</option>
     </select>
-    <button class="btn" id="undo" type="button">Undo</button>
-    <button class="btn" id="reset" type="button">Reset</button>
-    <button class="btn" id="vib" type="button" aria-pressed="true">Vibration</button>
-    <button class="btn" id="snd" type="button" aria-pressed="false">Sound</button>
+    <button class="btn secondary" id="undo" type="button">↩ একটা কমান</button>
+    <button class="btn secondary" id="reset" type="button">আবার শুরু</button>
+    <button class="btn secondary" id="vib" type="button" aria-pressed="true">কাঁপুনি · Vibration</button>
+    <button class="btn secondary" id="snd" type="button" aria-pressed="false">শব্দ · Sound</button>
   </div>
   <p id="msg" aria-live="polite"></p>
   <div class="share">
-    <button class="btn primary" id="shareBtn" type="button">Share this tasbih</button>
+    <button class="btn primary" id="shareBtn" type="button">শেয়ার করুন · Share</button>
     <a class="btn" href="https://wa.me/?text=Free%20online%20tasbih%20counter%20for%20dhikr%3A%20https%3A%2F%2Fnoryvello.github.io%2Ftasbih-counter%2F" target="_blank" rel="noopener">WhatsApp</a>
     <a class="btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fnoryvello.github.io%2Ftasbih-counter%2F" target="_blank" rel="noopener">Facebook</a>
-    <button class="btn" id="copyBtn" type="button">Copy link</button>
+    <button class="btn secondary" id="copyBtn" type="button">লিংক কপি</button>
   </div>
 </div>
 
+<h2 class="big">মাসনুন দোয়া · Daily Masnun Dua</h2>
+<p class="sub">কখন কোন দোয়া পড়তে হয় — সময় অনুযায়ী সাজানো। আরবি, উচ্চারণ, অর্থ আর হাদিসের সূত্রসহ।</p>
+<article class="dua"><h3>ঘুম থেকে উঠে <span>· On waking up</span></h3><p class="dar" lang="ar" dir="rtl">الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ</p><p class="dtr">আলহামদুলিল্লাহিল্লাযী আহইয়ানা বা'দা মা আমাতানা ওয়া ইলাইহিন নুশূর</p><p class="dmean2">সব প্রশংসা আল্লাহর, যিনি আমাদের মৃত্যুর (ঘুমের) পর জীবন দিলেন; তাঁর কাছেই ফিরে যেতে হবে।</p><p class="dmean2 en">Praise be to Allah who gave us life after death (sleep); to Him is the return.</p><p class="dsrc">Sahih al-Bukhari 6324</p></article>
+<article class="dua"><h3>সকালে ও সন্ধ্যায় <span>· Morning & evening (3 times)</span></h3><p class="dar" lang="ar" dir="rtl">بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ</p><p class="dtr">বিসমিল্লাহিল্লাযী লা ইয়াদুররু মা'আসমিহী শাইউন ফিল আরদি ওয়ালা ফিস সামা-ই ওয়া হুয়াস সামী'উল আলীম</p><p class="dmean2">আল্লাহর নামে, যাঁর নামের সাথে আসমান-জমিনের কিছুই ক্ষতি করতে পারে না; তিনি সর্বশ্রোতা, সর্বজ্ঞ। ৩ বার পড়লে কোনো কিছু ক্ষতি করতে পারবে না।</p><p class="dmean2 en">In the name of Allah, with whose name nothing on earth or in heaven can cause harm. Say it 3 times.</p><p class="dsrc">Abu Dawud 5088; Tirmidhi 3388</p></article>
+<article class="dua"><h3>খাওয়ার আগে <span>· Before eating</span></h3><p class="dar" lang="ar" dir="rtl">بِسْمِ اللَّهِ</p><p class="dtr">বিসমিল্লাহ</p><p class="dmean2">আল্লাহর নামে (শুরু করছি)। শুরুতে ভুলে গেলে বলবেন: বিসমিল্লাহি ফী আওয়ালিহী ওয়া আখিরিহী।</p><p class="dmean2 en">In the name of Allah. If you forget at the start, say: Bismillahi fi awwalihi wa akhirihi.</p><p class="dsrc">Abu Dawud 3767; Tirmidhi 1858</p></article>
+<article class="dua"><h3>খাওয়ার পরে <span>· After eating</span></h3><p class="dar" lang="ar" dir="rtl">الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ</p><p class="dtr">আলহামদুলিল্লাহিল্লাযী আত'আমানী হাযা ওয়া রাযাকানীহি মিন গাইরি হাওলিম মিন্নী ওয়ালা কুওয়াহ</p><p class="dmean2">সব প্রশংসা আল্লাহর, যিনি আমাকে এ খাবার খাওয়ালেন ও রিযিক দিলেন, আমার কোনো শক্তি ছাড়াই।</p><p class="dmean2 en">Praise be to Allah who fed me this and provided it without any power from me.</p><p class="dsrc">Abu Dawud 4023; Tirmidhi 3458</p></article>
+<article class="dua"><h3>বাথরুমে ঢোকার আগে <span>· Before entering the toilet</span></h3><p class="dar" lang="ar" dir="rtl">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ</p><p class="dtr">আল্লাহুম্মা ইন্নী আ'ঊযু বিকা মিনাল খুবুসি ওয়াল খাবা-ইস</p><p class="dmean2">হে আল্লাহ, আমি আপনার কাছে নোংরা ও মন্দ থেকে আশ্রয় চাই।</p><p class="dmean2 en">O Allah, I seek refuge with You from all evil and impurity.</p><p class="dsrc">Sahih al-Bukhari 142; Sahih Muslim 375</p></article>
+<article class="dua"><h3>বাথরুম থেকে বের হয়ে <span>· After leaving the toilet</span></h3><p class="dar" lang="ar" dir="rtl">غُفْرَانَكَ</p><p class="dtr">গুফরানাক</p><p class="dmean2">(হে আল্লাহ) আপনার ক্ষমা চাই।</p><p class="dmean2 en">I seek Your forgiveness.</p><p class="dsrc">Abu Dawud 30; Tirmidhi 7</p></article>
+<article class="dua"><h3>ঘর থেকে বের হওয়ার সময় <span>· When leaving home</span></h3><p class="dar" lang="ar" dir="rtl">بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ</p><p class="dtr">বিসমিল্লাহ, তাওয়াক্কালতু আলাল্লাহ, ওয়ালা হাওলা ওয়ালা কুওয়াতা ইল্লা বিল্লাহ</p><p class="dmean2">আল্লাহর নামে, আল্লাহর উপর ভরসা করলাম; আল্লাহ ছাড়া কোনো শক্তি নেই।</p><p class="dmean2 en">In Allah's name, I trust in Allah; there is no power except with Allah.</p><p class="dsrc">Abu Dawud 5095; Tirmidhi 3426</p></article>
+<article class="dua"><h3>মসজিদে ঢোকার সময় <span>· Entering the mosque</span></h3><p class="dar" lang="ar" dir="rtl">اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ</p><p class="dtr">আল্লাহুম্মাফতাহ লী আবওয়াবা রহমাতিক</p><p class="dmean2">হে আল্লাহ, আমার জন্য আপনার রহমতের দরজাগুলো খুলে দিন।</p><p class="dmean2 en">O Allah, open for me the doors of Your mercy.</p><p class="dsrc">Sahih Muslim 713</p></article>
+<article class="dua"><h3>মসজিদ থেকে বের হওয়ার সময় <span>· Leaving the mosque</span></h3><p class="dar" lang="ar" dir="rtl">اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ</p><p class="dtr">আল্লাহুম্মা ইন্নী আসআলুকা মিন ফাদলিক</p><p class="dmean2">হে আল্লাহ, আমি আপনার অনুগ্রহ চাই।</p><p class="dmean2 en">O Allah, I ask You for Your bounty.</p><p class="dsrc">Sahih Muslim 713</p></article>
+<article class="dua"><h3>দুশ্চিন্তা ও কষ্টের সময় <span>· In worry and hardship</span></h3><p class="dar" lang="ar" dir="rtl">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ</p><p class="dtr">আল্লাহুম্মা ইন্নী আ'ঊযু বিকা মিনাল হাম্মি ওয়াল হাযান, ওয়াল আজযি ওয়াল কাসাল, ওয়াল বুখলি ওয়াল জুবন, ওয়া দালা'ইদ দাইনি ওয়া গালাবাতির রিজাল</p><p class="dmean2">হে আল্লাহ, আমি আপনার কাছে দুশ্চিন্তা-দুঃখ, অক্ষমতা-অলসতা, কৃপণতা-ভীরুতা, ঋণের বোঝা ও মানুষের জুলুম থেকে আশ্রয় চাই।</p><p class="dmean2 en">O Allah, I seek refuge with You from anxiety and sorrow, weakness and laziness, miserliness and cowardice, heavy debt and being overpowered by men.</p><p class="dsrc">Sahih al-Bukhari 6369</p></article>
+<article class="dua"><h3>বৃষ্টি দেখলে <span>· When it rains</span></h3><p class="dar" lang="ar" dir="rtl">اللَّهُمَّ صَيِّبًا نَافِعًا</p><p class="dtr">আল্লাহুম্মা সাইয়্যিবান নাফি'আ</p><p class="dmean2">হে আল্লাহ, উপকারী বৃষ্টি দিন।</p><p class="dmean2 en">O Allah, make it beneficial rain.</p><p class="dsrc">Sahih al-Bukhari 1032</p></article>
+<article class="dua"><h3>ঘুমানোর আগে <span>· Before sleeping</span></h3><p class="dar" lang="ar" dir="rtl">بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا</p><p class="dtr">বিসমিকাল্লাহুম্মা আমূতু ওয়া আহইয়া</p><p class="dmean2">হে আল্লাহ, আপনার নামেই আমি মরি (ঘুমাই) ও বাঁচি।</p><p class="dmean2 en">In Your name, O Allah, I die (sleep) and I live.</p><p class="dsrc">Sahih al-Bukhari 6324</p></article>
 <section class="prose">
 <h2>How to use this tasbih counter</h2>
 <ol>
@@ -144,12 +192,12 @@ footer a{color:var(--muted)}
 <p><strong>Tasbih Fatimah</strong> before sleep — SubhanAllah 33, Alhamdulillah 33, Allahu Akbar 34 — was taught by the Prophet ﷺ to Fatimah and Ali (may Allah be pleased with them) as something better than a servant (Sahih al-Bukhari 3113; Sahih Muslim 2727). Set the target to 33 for the first two and count one extra for Allahu Akbar, or simply watch the number.</p>
 
 <h2>Why count dhikr on your phone?</h2>
-<p>A physical tasbih (misbaha) is beautiful, but it is not always in your pocket — on the bus, at work, in a waiting room, or travelling. This page turns the phone you already carry into a quiet counter: one big tap target you can use without looking, a gentle vibration at your target so you never lose count, rounds and a daily total to build a habit, and automatic saving so an interrupted session is never lost. Bookmark this page or add it to your home screen and it opens like an app — free, with no account and no ads in the counter.</p>
+<p>A physical tasbih (misbaha) is beautiful, but it is not always in your pocket — on the bus, at work, in a waiting room, or travelling. This page turns the phone you already carry into a quiet counter: one big tap target you can use without looking, a gentle vibration at your target so you never lose count, rounds and a daily total to build a habit, and automatic saving so an interrupted session is never lost. Install this page as an app from the button at the top and it opens from your home screen like a real tasbih app — free, with no account.</p>
 <p>Allah says: <em>“So remember Me; I will remember you”</em> (Qur'an 2:152), and <em>“Verily, in the remembrance of Allah do hearts find rest”</em> (Qur'an 13:28). A counter is only a tool — what matters is a present heart. Count slowly, understand the words, and let each tap be a moment of remembrance rather than a race to a number.</p>
 
 <h2>Questions people ask</h2>
 <p><strong>Is it really free?</strong> Yes — free forever, no sign-up, no download. It works in any modern browser on Android, iPhone, tablet and desktop, in every country.</p>
-<p><strong>Does it work without internet?</strong> After the page has loaded once, most browsers keep it available for a while, and your saved count stays on the device. For daily use, add it to your home screen.</p>
+<p><strong>Does it work without internet?</strong> After the page has loaded once, most browsers keep it available for a while, and your saved count stays on the device. For daily use, install it as an app from the button at the top of this page — it then works offline too.</p>
 <p><strong>Will I lose my count if I close the tab?</strong> No. Count, rounds, target, chosen dhikr and today's total are saved in your browser automatically after every tap.</p>
 <p><strong>Can I share it with family?</strong> Please do — use the Share, WhatsApp or Facebook buttons above. Sharing a tool for dhikr is a small sadaqah that keeps counting for you too, in shaa Allah.</p>
 
@@ -173,42 +221,63 @@ footer a{color:var(--muted)}
 <p>© 2026 Noryvello — free tools, no sign-up, for everyone.</p>
 </footer>
 </main>
+
 <script>
 (function(){
 "use strict";
+
 var DHIKR=[
- {id:"subhanallah",name:"SubhanAllah",ar:"سُبْحَانَ ٱللَّٰهِ",mean:"Glory be to Allah"},
- {id:"alhamdulillah",name:"Alhamdulillah",ar:"ٱلْحَمْدُ لِلَّٰهِ",mean:"All praise belongs to Allah"},
- {id:"allahu-akbar",name:"Allahu Akbar",ar:"ٱللَّٰهُ أَكْبَرُ",mean:"Allah is the Greatest"},
- {id:"astaghfirullah",name:"Astaghfirullah",ar:"أَسْتَغْفِرُ ٱللَّٰهَ",mean:"I seek Allah's forgiveness"},
- {id:"la-ilaha-illallah",name:"La ilaha illallah",ar:"لَا إِلَٰهَ إِلَّا ٱللَّٰهُ",mean:"There is no god but Allah"},
- {id:"subhanallahi-wa-bihamdihi",name:"SubhanAllahi wa bihamdihi",ar:"سُبْحَانَ ٱللَّٰهِ وَبِحَمْدِهِ",mean:"Glory be to Allah and praise Him"}
+ {id:"subhanallah",name:"SubhanAllah",bn:"সুবহানাল্লাহ",ar:"سُبْحَانَ ٱللَّٰهِ",mean:"Glory be to Allah",meanBn:"আল্লাহ পবিত্র, সব দোষ থেকে মুক্ত",rec:"33",target:33},
+ {id:"alhamdulillah",name:"Alhamdulillah",bn:"আলহামদুলিল্লাহ",ar:"ٱلْحَمْدُ لِلَّٰهِ",mean:"All praise belongs to Allah",meanBn:"সব প্রশংসা আল্লাহর জন্য",rec:"33",target:33},
+ {id:"allahu-akbar",name:"Allahu Akbar",bn:"আল্লাহু আকবার",ar:"ٱللَّٰهُ أَكْبَرُ",mean:"Allah is the Greatest",meanBn:"আল্লাহ সবচেয়ে বড়",rec:"33 / 34",target:33},
+ {id:"astaghfirullah",name:"Astaghfirullah",bn:"আস্তাগফিরুল্লাহ",ar:"أَسْتَغْفِرُ ٱللَّٰهَ",mean:"I seek Allah's forgiveness",meanBn:"আল্লাহর কাছে ক্ষমা চাই",rec:"100",target:100},
+ {id:"la-ilaha-illallah",name:"La ilaha illallah",bn:"লা ইলাহা ইল্লাল্লাহ",ar:"لَا إِلَٰهَ إِلَّا ٱللَّٰهُ",mean:"There is no god but Allah",meanBn:"আল্লাহ ছাড়া কোনো উপাস্য নেই",rec:"যত বেশি পারা যায়",target:100},
+ {id:"subhanallahi-wa-bihamdihi",name:"SubhanAllahi wa bihamdihi",bn:"সুবহানাল্লাহি ওয়া বিহামদিহি",ar:"سُبْحَانَ ٱللَّٰهِ وَبِحَمْدِهِ",mean:"Glory be to Allah and praise Him",meanBn:"আল্লাহ পবিত্র এবং তাঁরই প্রশংসা",rec:"100",target:100},
+ {id:"subhanallahil-azim",name:"SubhanAllahi wa bihamdihi, SubhanAllahil Azim",bn:"সুবহানাল্লাহি ওয়া বিহামদিহি, সুবহানাল্লাহিল আজীম",ar:"سُبْحَانَ ٱللَّٰهِ وَبِحَمْدِهِ، سُبْحَانَ ٱللَّٰهِ ٱلْعَظِيمِ",mean:"Light on the tongue, heavy on the scale",meanBn:"জিহ্বায় হালকা, মীযানে ভারী, রহমানের কাছে প্রিয়",rec:"যত বেশি পারা যায়",target:100},
+ {id:"la-hawla",name:"La hawla wa la quwwata illa billah",bn:"লা হাওলা ওয়ালা কুওয়াতা ইল্লা বিল্লাহ",ar:"لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِٱللَّٰهِ",mean:"No might or power except with Allah — a treasure of Paradise",meanBn:"আল্লাহ ছাড়া কোনো শক্তি নেই — জান্নাতের ভাণ্ডার",rec:"যত বেশি পারা যায়",target:100},
+ {id:"hasbunallah",name:"Hasbunallahu wa ni'mal wakeel",bn:"হাসবুনাল্লাহু ওয়া নি'মাল ওয়াকীল",ar:"حَسْبُنَا ٱللَّٰهُ وَنِعْمَ ٱلْوَكِيلُ",mean:"Allah is enough for us, the best Disposer of affairs",meanBn:"আল্লাহই আমাদের জন্য যথেষ্ট",rec:"কষ্টের সময়",target:100},
+ {id:"durud",name:"Allahumma salli ala Muhammad",bn:"আল্লাহুম্মা সাল্লি আলা মুহাম্মাদ",ar:"ٱللَّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ",mean:"O Allah, send blessings upon Muhammad ﷺ",meanBn:"হে আল্লাহ, মুহাম্মাদ ﷺ-এর উপর রহমত বর্ষণ করুন",rec:"10 / 100",target:100},
+ {id:"la-ilaha-illa-anta",name:"La ilaha illa anta, subhanaka, inni kuntu minaz-zalimin",bn:"লা ইলাহা ইল্লা আনতা, সুবহানাকা, ইন্নী কুনতু মিনায-যালিমীন",ar:"لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ ٱلظَّالِمِينَ",mean:"Dua of Yunus (a.s.) in distress",meanBn:"বিপদে ইউনুস (আ.)-এর দোয়া",rec:"বিপদের সময়",target:100},
+ {id:"raditu",name:"Raditu billahi Rabba, wa bil-Islami dina, wa bi-Muhammadin nabiyya",bn:"রাদীতু বিল্লাহি রব্বা, ওয়া বিল-ইসলামি দীনা, ওয়া বি-মুহাম্মাদিন নাবিয়্যা",ar:"رَضِيتُ بِٱللَّٰهِ رَبًّا، وَبِٱلْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ نَبِيًّا",mean:"I am pleased with Allah as Lord, Islam as religion, Muhammad ﷺ as Prophet",meanBn:"আল্লাহকে রব, ইসলামকে ধর্ম, মুহাম্মাদ ﷺ-কে নবী হিসেবে পেয়ে সন্তুষ্ট",rec:"সকাল-সন্ধ্যা 3",target:33}
 ];
+
 var KEY="tb-tasbih-v2", todayKey=new Date().toISOString().slice(0,10);
 var S={dhikr:"subhanallah",target:33,count:0,rounds:0,total:0,vib:true,snd:false,day:todayKey,today:0};
 try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);for(var k in S){if(p[k]!==undefined)S[k]=p[k];}}}catch(e){}
 if(S.day!==todayKey){S.day=todayKey;S.today=0;}
 var $=function(id){return document.getElementById(id);};
-var presets=$("presets");
+var list=$("dhikrList");
 DHIKR.forEach(function(d){
- var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=d.name;b.dataset.id=d.id;
+ var b=document.createElement("button");b.type="button";b.className="dcard";b.dataset.id=d.id;
  b.setAttribute("aria-pressed",d.id===S.dhikr?"true":"false");
- b.onclick=function(){S.dhikr=d.id;S.count=0;S.rounds=0;save();draw();msg("");};
- presets.appendChild(b);
+ b.innerHTML='<span class="ar" lang="ar" dir="rtl"></span><span class="bn"></span><span class="en"></span><span class="mn"></span><span class="rc"></span>';
+ b.children[0].textContent=d.ar;
+ b.children[1].textContent=d.bn;
+ b.children[2].textContent=d.name;
+ b.children[3].textContent=d.meanBn+" · "+d.mean;
+ b.children[4].textContent="পড়ুন: "+d.rec+" বার";
+ b.onclick=function(){
+   if(S.dhikr!==d.id){S.dhikr=d.id;S.count=0;S.rounds=0;S.target=d.target;}
+   save();draw();msg("");
+   $("counterTitle").scrollIntoView({behavior:"smooth",block:"start"});
+ };
+ list.appendChild(b);
 });
 function cur(){for(var i=0;i<DHIKR.length;i++)if(DHIKR[i].id===S.dhikr)return DHIKR[i];return DHIKR[0];}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
 function msg(t){$("msg").textContent=t;}
 function draw(){
  var d=cur();
- $("arabic").textContent=d.ar;$("dname").textContent=d.name;$("dmean").textContent=d.mean;
+ $("arabic").textContent=d.ar;
+ $("dname").textContent=d.bn+" · "+d.name;
+ $("dmean").textContent=d.meanBn+" · "+d.mean;
  $("count").textContent=S.count;$("round").textContent=S.rounds;
  $("total").textContent=S.total;$("today").textContent=S.today;
  $("target").value=String(S.target);
  $("fill").style.width=S.target>0?Math.min(100,S.count/S.target*100)+"%":"0%";
  $("vib").setAttribute("aria-pressed",S.vib?"true":"false");
  $("snd").setAttribute("aria-pressed",S.snd?"true":"false");
- var chips=presets.children;for(var i=0;i<chips.length;i++)chips[i].setAttribute("aria-pressed",chips[i].dataset.id===S.dhikr?"true":"false");
+ var cards=list.children;for(var i=0;i<cards.length;i++)cards[i].setAttribute("aria-pressed",cards[i].dataset.id===S.dhikr?"true":"false");
 }
 var AC=null;
 function click(long){
@@ -217,7 +286,7 @@ function click(long){
 }
 function tap(){
  S.count++;S.total++;S.today++;
- if(S.target>0&&S.count>=S.target){S.rounds++;S.count=0;click(true);msg("Round "+S.rounds+" complete — "+cur().name+" × "+S.target+". Alhamdulillah!");}
+ if(S.target>0&&S.count>=S.target){S.rounds++;S.count=0;click(true);msg("আলহামদুলিল্লাহ! রাউন্ড "+S.rounds+" শেষ — "+cur().bn+" × "+S.target);}
  else{click(false);if(S.count===1)msg("");}
  save();draw();
 }
@@ -226,23 +295,23 @@ document.addEventListener("keydown",function(e){
  if(e.code==="Space"&&!/INPUT|SELECT|TEXTAREA|BUTTON/.test(document.activeElement.tagName)){e.preventDefault();tap();}
 });
 $("undo").onclick=function(){if(S.count>0){S.count--;S.total=Math.max(0,S.total-1);S.today=Math.max(0,S.today-1);save();draw();}};
-$("reset").onclick=function(){S.count=0;S.rounds=0;save();draw();msg("Counter reset.");};
+$("reset").onclick=function(){S.count=0;S.rounds=0;save();draw();msg("আবার শুরু হলো।");};
 $("target").onchange=function(){S.target=parseInt(this.value,10)||0;save();draw();};
 $("vib").onclick=function(){S.vib=!S.vib;save();draw();if(S.vib&&navigator.vibrate)navigator.vibrate(30);};
 $("snd").onclick=function(){S.snd=!S.snd;save();draw();if(S.snd)click(false);};
 $("copyBtn").onclick=function(){
- var done=function(){msg("Link copied — share the khayr!");};
+ var done=function(){msg("লিংক কপি হয়েছে — শেয়ার করুন!");};
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(location.href).then(done,done);else done();
 };
 $("shareBtn").onclick=function(){
- var data={title:"Online Tasbih Counter",text:"Free online tasbih counter for dhikr — SubhanAllah, Alhamdulillah, Allahu Akbar:",url:location.href};
+ var data={title:"তসবি · Online Tasbih Counter",text:"ফ্রি অনলাইন তসবি — জিকির গুনুন, মাসনুন দোয়া পড়ুন:",url:location.href};
  if(navigator.share)navigator.share(data).catch(function(){});
- else if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(function(){msg("Link copied — share the khayr!");});
+ else if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(function(){msg("লিংক কপি হয়েছে — শেয়ার করুন!");});
 };
 save();draw();
 })();
 </script>
 <script src="../ads-config.js"></script>
-<script src="/pwa.js" defer></script>
+<script src="./pwa.js" defer></script>
 </body>
 </html>
