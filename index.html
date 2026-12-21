@@ -3,6 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#060f0a">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Noryvello">
 <meta name="color-scheme" content="dark" />
 <title>Noryvello — Free Tools That Answer Real Questions</title>
 <meta name="description" content="Noryvello is a free tools hub: working calculators, honest comparisons and practical guides. No sign-up, everything runs in your browser.">
@@ -351,5 +359,6 @@ body.hub footer{margin-top:48px;padding:32px 0 0}
   burger.addEventListener('click', function(){ menu.classList.toggle('open'); });
   menu.addEventListener('click', function(e){ if(e.target.tagName === 'A') menu.classList.remove('open'); });
 </script>
+<script src="/pwa.js" defer></script>
 </body>
 </html>
