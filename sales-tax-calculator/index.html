@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Tax Calculator — Total Price With Tax, and Reverse Tax | Noryvello</title>
+<meta name="description" content="Free sales tax calculator: enter price, quantity, your local tax rate and any discount to get the tax amount and total — plus a reverse mode to remove tax from a receipt total.">
+<link rel="canonical" href="https://noryvello.github.io/sales-tax-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sales Tax Calculator — Total Price With Tax, and Reverse Tax">
+<meta property="og:description" content="Free sales tax calculator: enter price, quantity, your local tax rate and any discount to get the tax amount and total — plus a reverse mode to remove tax from a receipt total.">
+<meta property="og:url" content="https://noryvello.github.io/sales-tax-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn,.msg{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button,.copybtn{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.copybtn{padding:6px 14px;font-size:13.5px;margin-top:8px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.row{display:grid;grid-template-columns:1fr 110px 110px;gap:8px;margin:8px 0}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}pre{white-space:pre-wrap;font-family:inherit}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}.row{grid-template-columns:1fr 84px 84px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate sales tax?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the pre-tax price by the tax rate as a decimal. At 8.25%, tax on 100 is 100 \u00d7 0.0825 = 8.25, so the total is 108.25."}}, {"@type": "Question", "name": "How do I remove tax from a total?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the total by one plus the rate: 108.25 \u00f7 1.0825 = 100.00. Do not subtract the percentage \u2014 that gives the wrong pre-tax price."}}, {"@type": "Question", "name": "Is tax charged before or after a discount?", "acceptedAnswer": {"@type": "Answer", "text": "Usually after. A store discount reduces the taxable amount, so tax is charged on the discounted price you actually pay."}}, {"@type": "Question", "name": "Why does the tax rate change between cities?", "acceptedAnswer": {"@type": "Answer", "text": "In many places sales tax combines state, county and city rates, so neighbouring towns can charge different combined rates on the same item."}}, {"@type": "Question", "name": "Where do I find my local sales tax rate?", "acceptedAnswer": {"@type": "Answer", "text": "On a recent receipt from a local shop, which itemises the tax, or on your state or local tax authority's website."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Sales Tax Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Tax = price × rate, and total = price + tax. A 100 item at 8.25% costs 108.25. Enter your local rate below — rates vary by state and city — and the calculator shows the tax, the total, and the working. It can also work backwards from a tax-included receipt.</div>
+<div class="calc">
+<label for="price">Price before tax (per item)</label>
+<input id="price" type="number" step="0.01" min="0" value="100">
+<label for="qty">Quantity</label>
+<input id="qty" type="number" step="1" min="1" value="1">
+<label for="rate">Sales tax rate (%) — enter your local rate</label>
+<input id="rate" type="number" step="0.01" min="0" value="8.25">
+<label for="disc">Discount before tax (%) — optional</label>
+<input id="disc" type="number" step="0.1" min="0" max="100" value="0">
+<button type="button" onclick="calcTax()">Calculate total with tax</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+<label for="incl">Reverse: total you paid, tax included</label>
+<input id="incl" type="number" step="0.01" min="0" placeholder="e.g. 108.25">
+<button type="button" onclick="calcReverse()">Work out the pre-tax price</button>
+<div class="out" id="out2"></div>
+<div class="steps" id="steps2"></div>
+</div>
+<h2>How sales tax is calculated</h2>
+<p>Sales tax is a percentage added to the price of goods and some services at the point of sale. The arithmetic is simple: multiply the pre-tax price by the tax rate to get the tax amount, then add the two together. A 100-unit item at an 8.25% rate carries 8.25 of tax and costs 108.25 in total. The calculator above does this for any price, quantity and rate, and it can apply a percentage discount before the tax — which is how most shops handle coupons and sale prices, since tax is normally charged on the amount you actually pay for the item, not its original sticker price.</p>
+<p>The reverse calculation is just as useful and slightly less obvious. If a receipt shows a total of 108.25 including 8.25% tax, you do not subtract 8.25% of 108.25 — that gives the wrong answer, because the tax was calculated on the smaller pre-tax amount. Instead you divide by one plus the rate: 108.25 ÷ 1.0825 = 100.00 exactly. The reverse tool above does this division for you, which is handy for expense reports, splitting a bill fairly, or checking whether a shop charged you correctly.</p>
+<h2>Why the rate depends on where you are</h2>
+<p>Unlike income tax, sales tax in many countries is set locally, so the rate can change between states, provinces, cities and even neighbouring counties. In the United States there is no national sales tax; state rates are combined with county and city rates, which is why two towns a short drive apart can charge noticeably different totals on the same purchase. Other countries use a national value-added tax (VAT) or goods and services tax (GST) instead, usually already included in the displayed price, so the shelf price is the price you pay. Because rates change over time and vary by product — groceries, medicine and clothing are often taxed at reduced rates or not at all — this calculator asks you to enter your local rate rather than guessing it. You can find your combined rate on a recent receipt, which itemises the tax charged, or from your state or local tax authority's website.</p>
+<h2>Worked examples</h2>
+<div class="tbl"><table><tr><th>Pre-tax price</th><th>Tax rate</th><th>Tax amount</th><th>Total to pay</th></tr>
+<tr><td>50.00</td><td>6%</td><td>3.00</td><td>53.00</td></tr>
+<tr><td>100.00</td><td>8.25%</td><td>8.25</td><td>108.25</td></tr>
+<tr><td>249.99</td><td>7%</td><td>17.50</td><td>267.49</td></tr>
+<tr><td>1,200.00</td><td>9.5%</td><td>114.00</td><td>1,314.00</td></tr>
+<tr><td>80.00 with 25% discount</td><td>8%</td><td>4.80 (on 60.00)</td><td>64.80</td></tr></table></div>
+<p>Notice the discount example: the 25% discount brings the price to 60.00 first, and the 8% tax is charged on 60.00, not on the original 80.00. That order — discount first, then tax — is the standard treatment for store discounts in most places, and it is the order this calculator uses.</p>
+<h2>Common sales-tax mistakes</h2>
+<ul>
+<li><strong>Subtracting the percentage to reverse tax.</strong> To remove tax from a total, divide by (1 + rate). Subtracting the same percentage underestimates the pre-tax price.</li>
+<li><strong>Using last year's or another city's rate.</strong> Combined local rates change; a receipt from the same shop is the most reliable source.</li>
+<li><strong>Forgetting quantity.</strong> Tax applies to the whole basket. Three items at 40.00 are taxed on 120.00, not on 40.00.</li>
+<li><strong>Assuming every item is taxed equally.</strong> Food, medicine, books and clothing often have special rates or exemptions depending on the jurisdiction.</li>
+<li><strong>Rounding each item separately.</strong> Shops usually calculate tax on the transaction total and round once, so per-item rounding can differ by a cent or two.</li>
+</ul>
+<p>Knowing the total before you reach the till is a small but real budgeting skill, especially on large purchases where tax can add hundreds. Enter the price, your local rate and any discount, and the calculator shows the tax and the true total — with the working, so you can verify any receipt in seconds.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How do I calculate sales tax?</h3><p>Multiply the pre-tax price by the tax rate as a decimal. At 8.25%, tax on 100 is 100 × 0.0825 = 8.25, so the total is 108.25.</p></div><div class="faq"><h3>How do I remove tax from a total?</h3><p>Divide the total by one plus the rate: 108.25 ÷ 1.0825 = 100.00. Do not subtract the percentage — that gives the wrong pre-tax price.</p></div><div class="faq"><h3>Is tax charged before or after a discount?</h3><p>Usually after. A store discount reduces the taxable amount, so tax is charged on the discounted price you actually pay.</p></div><div class="faq"><h3>Why does the tax rate change between cities?</h3><p>In many places sales tax combines state, county and city rates, so neighbouring towns can charge different combined rates on the same item.</p></div><div class="faq"><h3>Where do I find my local sales tax rate?</h3><p>On a recent receipt from a local shop, which itemises the tax, or on your state or local tax authority's website.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../overtime-pay-calculator/">Overtime Pay Calculator</a> · <a href="../debt-payoff-calculator/">Debt Payoff Calculator</a> · <a href="../gpa-calculator/">GPA Calculator</a> · <a href="../rent-vs-buy-calculator/">Rent vs Buy Calculator</a> · <a href="../sleep-calculator/">Sleep Calculator</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function money(n){return n.toFixed(2);}
+function calcTax(){var p=parseFloat(document.getElementById('price').value)||0,q=parseFloat(document.getElementById('qty').value)||1,
+r=parseFloat(document.getElementById('rate').value)||0,d=parseFloat(document.getElementById('disc').value)||0;
+var out=document.getElementById('out'),st=document.getElementById('steps');
+if(p<0||q<=0||r<0){out.textContent='Enter a price, quantity and tax rate.';st.textContent='';return;}
+var sub=p*q,afterDisc=sub*(1-d/100),tax=afterDisc*r/100,total=afterDisc+tax;
+out.textContent='Total to pay: '+money(total)+' (tax '+money(tax)+')';
+st.textContent='Working: '+money(p)+' × '+q+' = '+money(sub)+(d>0?' → after '+d+'% discount: '+money(afterDisc):'')+' → tax at '+r+'% = '+money(tax)+' → total '+money(total)+'.';}
+function calcReverse(){var t=parseFloat(document.getElementById('incl').value),r=parseFloat(document.getElementById('rate').value)||0;
+var out=document.getElementById('out2'),st=document.getElementById('steps2');
+if(isNaN(t)||t<0){out.textContent='Enter the tax-included total.';st.textContent='';return;}
+var pre=t/(1+r/100),tax=t-pre;
+out.textContent='Pre-tax price: '+money(pre)+' (tax included: '+money(tax)+')';
+st.textContent='Working: '+money(t)+' ÷ (1 + '+(r/100)+') = '+money(pre)+'. The tax portion is '+money(t)+' − '+money(pre)+' = '+money(tax)+'.';}
+calcTax();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

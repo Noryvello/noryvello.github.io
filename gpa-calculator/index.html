@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPA Calculator — Semester and Cumulative Grade Point Average (4.0 Scale) | Noryvello</title>
+<meta name="description" content="Free GPA calculator on the 4.0 scale: add courses, grades and credit hours to get your semester GPA, then combine it with your current GPA for a new cumulative GPA.">
+<link rel="canonical" href="https://noryvello.github.io/gpa-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GPA Calculator — Semester and Cumulative Grade Point Average (4.0 Scale)">
+<meta property="og:description" content="Free GPA calculator on the 4.0 scale: add courses, grades and credit hours to get your semester GPA, then combine it with your current GPA for a new cumulative GPA.">
+<meta property="og:url" content="https://noryvello.github.io/gpa-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}
+h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}
+p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}
+.answer,.calc,.faq,.warn,.msg{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}
+.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}
+.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}
+.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}
+.calc button,.copybtn{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px}
+.copybtn{padding:6px 14px;font-size:13.5px;margin-top:8px}
+.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}
+.row{display:grid;grid-template-columns:1fr 110px 110px;gap:8px;margin:8px 0}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;background:rgba(255,255,255,.85);font-size:15px}
+th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left}th{background:#eef2ff}
+.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}
+code{background:#eef2ff;padding:1px 5px;border-radius:5px}pre{white-space:pre-wrap;font-family:inherit}
+@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}.row{grid-template-columns:1fr 84px 84px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate my GPA?", "acceptedAnswer": {"@type": "Answer", "text": "Convert each grade to points on the 4.0 scale, multiply by credit hours, add all the quality points, and divide by total credit hours. For example, an A in a 3-credit course and a C in a 1-credit course gives (12 + 2) \u00f7 4 = 3.50."}}, {"@type": "Question", "name": "What is a good GPA?", "acceptedAnswer": {"@type": "Answer", "text": "On a 4.0 scale, 3.0 (a B average) is solid, 3.5 and above is strong, and 3.7+ is excellent at most institutions. Scholarship and graduate-school cutoffs commonly sit between 3.0 and 3.5."}}, {"@type": "Question", "name": "What is the difference between semester and cumulative GPA?", "acceptedAnswer": {"@type": "Answer", "text": "Semester GPA covers one term only. Cumulative GPA covers every graded course at the institution, weighted by credits, so it changes more slowly."}}, {"@type": "Question", "name": "Do credit hours matter for GPA?", "acceptedAnswer": {"@type": "Answer", "text": "Yes \u2014 GPA is credit-weighted. A grade in a 4-credit course affects your GPA four times as much as the same grade in a 1-credit course."}}, {"@type": "Question", "name": "Can my GPA be above 4.0?", "acceptedAnswer": {"@type": "Answer", "text": "Only where weighted grades are used, such as honours or AP courses in some high schools. On a standard unweighted 4.0 scale, 4.0 is the maximum."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>GPA Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Multiply each grade's points (A = 4.0, B = 3.0, C = 2.0) by the course's credit hours, add those quality points together, and divide by the total credits. The calculator below does it for you — and can combine this term with your current cumulative GPA.</div>
+<div class="calc">
+<p><strong>Your courses</strong> — pick a grade and credit hours for each course. Add rows as needed.</p>
+<div id="rows"></div>
+<button type="button" onclick="addRow()">+ Add course</button>
+<button type="button" onclick="calcGpa()">Calculate GPA</button>
+<div class="out" id="out"></div>
+<div class="steps" id="steps"></div>
+<label for="curGpa">Optional: your current cumulative GPA</label>
+<input id="curGpa" type="number" step="0.01" min="0" max="4" placeholder="e.g. 3.20">
+<label for="curCr">Credits already completed</label>
+<input id="curCr" type="number" step="1" min="0" placeholder="e.g. 60">
+<button type="button" onclick="calcCum()">Calculate new cumulative GPA</button>
+<div class="out" id="out2"></div>
+<div class="steps" id="steps2"></div>
+</div>
+<h2>How GPA is calculated</h2>
+<p>GPA — grade point average — is a weighted average, which means courses with more credit hours count more. Each letter grade is first converted into grade points on a scale, most commonly 4.0: an A is worth 4.0, a B is worth 3.0, a C is worth 2.0, a D is worth 1.0 and an F is worth 0. Many schools use plus and minus grades in between, so an A− might be 3.7 and a B+ might be 3.3. You multiply each course's grade points by its credit hours to get quality points, add up all the quality points, and divide by the total credit hours. That final number is your GPA for the term.</p>
+<p>A quick example shows why weighting matters. Suppose you earn an A (4.0) in a 3-credit course and a C (2.0) in a 1-credit course. The simple average of 4.0 and 2.0 would be 3.0, but the weighted GPA is (4.0×3 + 2.0×1) ÷ 4 = 14 ÷ 4 = 3.50. The bigger course pulls the average toward itself, which is exactly the point: a full-semester lecture should matter more than a one-hour lab. The calculator above does this arithmetic for as many courses as you add, and shows the quality points and total credits so you can check the working yourself.</p>
+<h2>Semester GPA versus cumulative GPA</h2>
+<p>Your semester (or term) GPA covers only the courses in one term. Your cumulative GPA covers every graded course you have taken at the institution, weighted by credits. Because the cumulative figure includes so many past credits, it moves slowly: one strong semester lifts it a little, and one weak semester rarely destroys it. The second part of the calculator shows this effect — enter your current cumulative GPA and completed credits, and it combines them with the courses above to estimate your new cumulative GPA.</p>
+<p>This is useful for planning. If you need a 3.0 cumulative GPA for a scholarship, an internship or a graduate programme, you can test combinations before the term starts: how many credits at what grades would get you there, and is that realistic in one semester or a two-semester project? Seeing the number early turns a vague worry into a concrete target, and it can also reassure you — students often discover that the GPA they fear is already safe, or that one retaken course changes more than they expected.</p>
+<h2>Grade point scales used around the world</h2>
+<div class="tbl"><table><tr><th>Letter grade</th><th>Grade points (4.0 scale)</th><th>Typical percentage</th></tr>
+<tr><td>A</td><td>4.0</td><td>93–100</td></tr><tr><td>A−</td><td>3.7</td><td>90–92</td></tr>
+<tr><td>B+</td><td>3.3</td><td>87–89</td></tr><tr><td>B</td><td>3.0</td><td>83–86</td></tr>
+<tr><td>B−</td><td>2.7</td><td>80–82</td></tr><tr><td>C+</td><td>2.3</td><td>77–79</td></tr>
+<tr><td>C</td><td>2.0</td><td>73–76</td></tr><tr><td>C−</td><td>1.7</td><td>70–72</td></tr>
+<tr><td>D+</td><td>1.3</td><td>67–69</td></tr><tr><td>D</td><td>1.0</td><td>63–66</td></tr>
+<tr><td>F</td><td>0.0</td><td>Below 60</td></tr></table></div>
+<p>Scales vary. Some universities cap an A+ at 4.0, others award 4.3; some high schools weight honours and Advanced Placement courses by adding 0.5 or 1.0, producing GPAs above 4.0; other countries use entirely different systems, such as a 5.0 scale or percentage marks. Always confirm your institution's official scale and rounding rules — this calculator uses the standard 4.0 scale with plus/minus grades, and your transcript office has the final word.</p>
+<h2>Common GPA mistakes to avoid</h2>
+<ul>
+<li><strong>Averaging the grades without credits.</strong> A 1-credit A does not cancel a 4-credit C. Weighting is the whole point of GPA.</li>
+<li><strong>Counting pass/fail or withdrawn courses.</strong> At most institutions these carry no grade points and are excluded from GPA, though policies differ.</li>
+<li><strong>Assuming a retake erases the first grade.</strong> Some schools replace it, some average both, some count both. Check before you plan around a retake.</li>
+<li><strong>Rounding too early.</strong> Keep full precision until the final step; rounding each course first can shift the result by a few hundredths — enough to matter at a scholarship cutoff.</li>
+<li><strong>Comparing GPAs across different scales.</strong> A 3.5 on a 4.0 scale and a 3.5 on a 5.0 scale are very different achievements.</li>
+</ul>
+<p>Used well, a GPA calculator is a planning tool rather than a judgement. It tells you where you stand, what a realistic target looks like, and which courses deserve your limited study hours — usually the high-credit ones where a single grade step moves the average most.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How do I calculate my GPA?</h3><p>Convert each grade to points on the 4.0 scale, multiply by credit hours, add all the quality points, and divide by total credit hours. For example, an A in a 3-credit course and a C in a 1-credit course gives (12 + 2) ÷ 4 = 3.50.</p></div><div class="faq"><h3>What is a good GPA?</h3><p>On a 4.0 scale, 3.0 (a B average) is solid, 3.5 and above is strong, and 3.7+ is excellent at most institutions. Scholarship and graduate-school cutoffs commonly sit between 3.0 and 3.5.</p></div><div class="faq"><h3>What is the difference between semester and cumulative GPA?</h3><p>Semester GPA covers one term only. Cumulative GPA covers every graded course at the institution, weighted by credits, so it changes more slowly.</p></div><div class="faq"><h3>Do credit hours matter for GPA?</h3><p>Yes — GPA is credit-weighted. A grade in a 4-credit course affects your GPA four times as much as the same grade in a 1-credit course.</p></div><div class="faq"><h3>Can my GPA be above 4.0?</h3><p>Only where weighted grades are used, such as honours or AP courses in some high schools. On a standard unweighted 4.0 scale, 4.0 is the maximum.</p></div>
+<h2>More free tools on Noryvello</h2>
+<p class="links"><a href="../overtime-pay-calculator/">Overtime Pay Calculator</a> · <a href="../debt-payoff-calculator/">Debt Payoff Calculator</a> · <a href="../sleep-calculator/">Sleep Calculator</a> · <a href="../first-job-checklist/">First Job Checklist</a> · <a href="../cover-letter-guide/">Cover Letter Guide</a></p>
+<p class="note">Noryvello is a free tools hub — every tool works in your browser with no sign-up.</p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+var grades=[["A",4.0],["A-",3.7],["B+",3.3],["B",3.0],["B-",2.7],["C+",2.3],["C",2.0],["C-",1.7],["D+",1.3],["D",1.0],["F",0]];
+function addRow(g,c){var d=document.createElement('div');d.className='row';
+var opts=grades.map(function(x){return '<option value="'+x[1]+'"'+(x[0]===(g||'A')?' selected':'')+'>'+x[0]+' ('+x[1].toFixed(1)+')</option>';}).join('');
+d.innerHTML='<input type="text" placeholder="Course name (optional)"><select class="g">'+opts+'</select><input class="c" type="number" step="0.5" min="0" value="'+(c||3)+'" aria-label="Credit hours">';
+document.getElementById('rows').appendChild(d);}
+function totals(){var qp=0,cr=0;document.querySelectorAll('#rows .row').forEach(function(r){var g=parseFloat(r.querySelector('.g').value),c=parseFloat(r.querySelector('.c').value)||0;qp+=g*c;cr+=c;});return[qp,cr];}
+function calcGpa(){var t=totals(),out=document.getElementById('out'),st=document.getElementById('steps');
+if(t[1]<=0){out.textContent='Add at least one course with credit hours.';st.textContent='';return;}
+out.textContent='Your GPA is '+(t[0]/t[1]).toFixed(2)+' on a 4.0 scale.';
+st.textContent='Working: '+t[0].toFixed(1)+' quality points ÷ '+t[1]+' total credits = '+(t[0]/t[1]).toFixed(3)+', rounded to '+(t[0]/t[1]).toFixed(2)+'.';}
+function calcCum(){var t=totals(),cg=parseFloat(document.getElementById('curGpa').value),cc=parseFloat(document.getElementById('curCr').value)||0;
+var out=document.getElementById('out2'),st=document.getElementById('steps2');
+if(isNaN(cg)||cc<0||t[1]<=0){out.textContent='Enter your current GPA, completed credits, and the courses above.';st.textContent='';return;}
+var nq=cg*cc+t[0],nc=cc+t[1];
+out.textContent='Your new cumulative GPA would be '+(nq/nc).toFixed(2)+'.';
+st.textContent='Working: ('+cg.toFixed(2)+' × '+cc+' old credits + '+t[0].toFixed(1)+' new quality points) ÷ '+nc+' total credits = '+(nq/nc).toFixed(3)+'.';}
+addRow('A',3);addRow('B+',3);addRow('A-',4);addRow('B',3);calcGpa();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>
