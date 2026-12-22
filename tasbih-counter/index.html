@@ -112,6 +112,123 @@ body button.dcard[aria-pressed="true"]{border-color:var(--green)!important;box-s
 body button#tap{background:radial-gradient(circle at 35% 30%,#123c26,#07130c 72%)!important;color:var(--text)!important;border:0!important}
 body button#counterBack,body button#pronBtn{background:rgba(47,227,138,.1)!important;color:var(--text)!important;border:1px solid rgba(47,227,138,.55)!important}
 body button#pronBtn[aria-pressed="false"]{background:rgba(255,255,255,.04)!important;border-color:var(--line)!important}
+
+/* ===== Muslim Bangla app-style arrangement, in Noryvello green ===== */
+:root{--green-deep:#07351f;--green-mid:#0c5a34;--green-soft:rgba(47,227,138,.12);--gold:#ffcf6b;--panel3:#10231a}
+body{background:
+ radial-gradient(900px 520px at 90% -8%,rgba(47,227,138,.28),transparent 58%),
+ radial-gradient(760px 520px at -10% 28%,rgba(12,90,52,.5),transparent 62%),
+ radial-gradient(rgba(255,255,255,.045) 1px,transparent 1.4px),
+ linear-gradient(180deg,#04120b,#05080a 42%,#04100a);
+ background-size:auto,auto,26px 26px,auto}
+main{max-width:920px;padding:18px 16px 118px}
+nav.crumb{display:inline-flex;gap:6px;align-items:center;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:999px;padding:7px 14px;margin:2px 0 14px}
+.hero{position:relative;overflow:hidden;border:1px solid rgba(47,227,138,.38);border-radius:30px;padding:28px 24px 22px;background:linear-gradient(145deg,rgba(12,90,52,.92),rgba(7,53,31,.94) 48%,rgba(5,24,15,.97));box-shadow:0 24px 60px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.14)}
+.hero:before{content:"";position:absolute;inset:auto -90px -150px auto;width:330px;height:330px;border-radius:50%;border:42px solid rgba(255,207,107,.13);box-shadow:-58px 0 0 -8px rgba(47,227,138,.12)}
+.hero:after{content:"✦  ✦  ✦";position:absolute;right:24px;top:18px;color:rgba(255,207,107,.75);letter-spacing:8px;font-size:15px}
+.hero>*{position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 13px;font-size:15px;font-weight:800;color:#dffcec}
+.hero h1{font-size:clamp(38px,8vw,58px);margin:14px 0 8px;letter-spacing:-.02em}
+.hero .lede{max-width:720px;color:#e4f5e9;margin-bottom:18px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 18px}
+.hero-chips span{background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:8px 13px;font-size:15px;font-weight:800;color:#eafff2}
+.hero .install{background:rgba(255,255,255,.94);border:0;color:#0a2c1a;box-shadow:0 14px 34px rgba(0,0,0,.24);margin:0}
+.hero .install span{color:#476354}
+.hero #installHint{color:#cfe9d8;margin:12px 2px 0}
+.quicknav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 4px}
+.quicknav a{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;text-decoration:none;color:var(--text);background:linear-gradient(180deg,var(--panel3),var(--panel));border:1px solid rgba(47,227,138,.24);border-radius:20px;padding:15px 8px;font-weight:800;box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.quicknav a span{font-size:24px;line-height:1;color:var(--gold)}
+.quicknav a small{color:var(--muted);font-size:13px;font-weight:700}
+.section-head{display:flex;gap:14px;align-items:flex-start;margin:34px 0 16px}
+.sec-icon{flex:0 0 auto;width:54px;height:54px;border-radius:18px;display:grid;place-items:center;font-size:27px;color:#04160c;background:linear-gradient(145deg,#7dffbc,var(--green));box-shadow:0 12px 26px rgba(47,227,138,.25),inset 0 1px 0 rgba(255,255,255,.55)}
+.section-head h2.big{margin:0;line-height:1.2}
+.section-head .sub{margin:4px 0 0}
+.dgrid{gap:14px}
+.dcard{position:relative;overflow:hidden;border-radius:24px;padding:18px 18px 18px 22px;background:linear-gradient(145deg,#122a1e,#0a1710 68%);box-shadow:0 16px 36px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.07);transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+.dcard:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--green2),var(--green-mid))}
+.dcard:hover{transform:translateY(-2px);border-color:rgba(47,227,138,.55);box-shadow:0 20px 42px rgba(0,0,0,.4),0 0 0 1px rgba(47,227,138,.16)}
+.dcard:focus-visible,.quicknav a:focus-visible,.btn:focus-visible,#counterBack:focus-visible,#pronBtn:focus-visible,.appnav-btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.dcard .num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:13px;background:var(--green-soft);border:1px solid rgba(47,227,138,.35);color:var(--green2);font-size:18px;font-weight:900}
+.dcard .open{display:inline-flex;align-items:center;gap:5px;color:#04160c;background:linear-gradient(180deg,#7dffbc,var(--green));border-radius:999px;padding:7px 12px;font-size:14px;font-weight:900}
+.dcard .ar{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07);border-radius:17px;padding:16px 12px 8px;text-align:right;line-height:1.75}
+.dcard .bn{font-size:23px;margin-top:12px}
+.dcard .rc{background:rgba(255,207,107,.13);color:var(--gold);border-color:rgba(255,207,107,.38)}
+body button.dcard{background:linear-gradient(145deg,#122a1e,#0a1710 68%)!important;border:1px solid rgba(255,255,255,.1)!important}
+body button.dcard[aria-pressed="true"]{border-color:var(--green)!important;box-shadow:0 0 0 2px rgba(47,227,138,.55),0 18px 40px rgba(0,0,0,.4)}
+.card{border-radius:30px;padding:26px 20px 24px;background:linear-gradient(160deg,#122b1f,#08140d 68%);border-color:rgba(47,227,138,.28);box-shadow:0 24px 58px rgba(0,0,0,.46),inset 0 1px 0 rgba(255,255,255,.08)}
+.arabic{color:#fff;text-shadow:0 0 26px rgba(47,227,138,.22);line-height:1.72;padding-top:12px}
+#tap{box-shadow:0 0 0 4px rgba(47,227,138,.6),0 0 0 12px rgba(47,227,138,.08),0 0 54px rgba(47,227,138,.3),inset 0 0 70px rgba(47,227,138,.16)}
+.stats{gap:10px}
+.stats>div{flex:1;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:10px 4px}
+.dua{position:relative;overflow:hidden;border-radius:24px;padding:20px 20px 18px 24px;background:linear-gradient(145deg,#10241a,#0a1710 70%);box-shadow:0 14px 32px rgba(0,0,0,.3)}
+.dua:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--gold),var(--green-mid))}
+.dua h3{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}
+.dar{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:17px;padding:16px 14px 10px;line-height:1.8}
+.dsrc{display:inline-block;background:rgba(255,207,107,.12);border:1px solid rgba(255,207,107,.3);border-radius:999px;padding:4px 11px}
+section.prose{border-radius:26px;background:linear-gradient(160deg,rgba(18,43,31,.72),rgba(8,20,13,.9));border-color:rgba(47,227,138,.2);padding:10px 24px 18px}
+.grid a{border-radius:19px;background:linear-gradient(145deg,#10241a,#0a1710);border-color:rgba(47,227,138,.2)}
+.counter-overlay{background:radial-gradient(900px 520px at 90% -8%,rgba(47,227,138,.3),transparent 58%),radial-gradient(rgba(255,255,255,.045) 1px,transparent 1.4px),linear-gradient(180deg,#04120b,#05080a);background-size:auto,26px 26px,auto}
+.counter-topbar{position:sticky;top:0;z-index:2;padding:8px 0;background:linear-gradient(180deg,rgba(4,18,11,.96),rgba(4,18,11,.82));backdrop-filter:blur(10px)}
+.appnav{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:900;width:min(680px,calc(100% - 24px));display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:7px;border-radius:24px;background:rgba(7,35,21,.94);border:1px solid rgba(47,227,138,.38);box-shadow:0 20px 48px rgba(0,0,0,.5);backdrop-filter:blur(14px)}
+.appnav a,.appnav-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:58px;border-radius:18px;color:#dffcec;text-decoration:none;font-size:14px;font-weight:900;font-family:inherit}
+.appnav a span,.appnav-btn span{font-size:22px;line-height:1;color:var(--gold)}
+.appnav a:active,.appnav-btn:active{background:rgba(47,227,138,.16)}
+body button.appnav-btn{appearance:none;border:0;background:transparent!important;color:#dffcec!important;cursor:pointer;padding:6px 2px}
+@media(max-width:640px){
+ main{padding:12px 12px 116px}
+ .hero{border-radius:26px;padding:24px 18px 19px}
+ .hero .install{display:block}
+ .hero #installBtn{width:100%;margin-top:13px}
+ .quicknav{gap:8px}.quicknav a{border-radius:17px;padding:13px 4px;font-size:15px}
+ .section-head{gap:11px;margin-top:30px}.sec-icon{width:48px;height:48px;border-radius:16px;font-size:24px}
+ .dcard{padding:16px 15px 16px 19px;border-radius:22px}
+ .dcard .ar{font-size:31px}.dcard .bn{font-size:22px}
+ .card{padding:22px 14px 20px;border-radius:26px}
+ .dua{padding:18px 15px 16px 19px}
+ section.prose{padding:8px 17px 15px}
+ .appnav{bottom:10px;border-radius:22px}
+}
+@media(prefers-reduced-motion:reduce){.dcard{transition:none}html{scroll-behavior:auto}}
+
+/* ===== Blur glass cards + neon border + centre symbol + big name ===== */
+.dgrid{position:relative;isolation:isolate}
+.dgrid:before{content:"";position:absolute;inset:-26px 0;z-index:-1;background:
+ radial-gradient(340px 240px at 18% 8%,rgba(47,227,138,.34),transparent 68%),
+ radial-gradient(360px 260px at 86% 34%,rgba(255,207,107,.2),transparent 68%),
+ radial-gradient(380px 280px at 30% 78%,rgba(18,140,82,.34),transparent 70%);
+ filter:blur(26px)}
+.dcard{text-align:center;border-radius:28px;padding:20px 20px 22px;
+ background:linear-gradient(150deg,rgba(24,74,47,.58),rgba(7,30,18,.52) 55%,rgba(10,42,26,.6));
+ -webkit-backdrop-filter:blur(16px) saturate(155%);backdrop-filter:blur(16px) saturate(155%);
+ box-shadow:0 0 0 1px rgba(92,242,166,.28),0 0 26px rgba(47,227,138,.3),0 20px 44px rgba(0,0,0,.44),inset 0 1px 0 rgba(255,255,255,.18),inset 0 0 34px rgba(47,227,138,.09)}
+.dcard:before{left:0;right:0;top:0;bottom:0;width:auto;border-radius:inherit;pointer-events:none;
+ background:linear-gradient(180deg,rgba(255,255,255,.14),transparent 34%,transparent 72%,rgba(47,227,138,.1));
+ box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),inset 0 0 26px rgba(47,227,138,.12)}
+.dcard:hover{transform:translateY(-3px);box-shadow:0 0 0 1px rgba(92,242,166,.5),0 0 38px rgba(47,227,138,.48),0 24px 50px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.22),inset 0 0 38px rgba(47,227,138,.14)}
+body button.dcard{background:linear-gradient(150deg,rgba(24,74,47,.58),rgba(7,30,18,.52) 55%,rgba(10,42,26,.6))!important;border:1.5px solid rgba(92,242,166,.78)!important}
+body button.dcard[aria-pressed="true"]{border-color:var(--gold)!important;box-shadow:0 0 0 1px rgba(255,207,107,.55),0 0 40px rgba(255,207,107,.38),0 0 30px rgba(47,227,138,.4),0 22px 48px rgba(0,0,0,.48),inset 0 0 36px rgba(255,207,107,.1)}
+.dcard .symbol{display:grid;place-items:center;width:78px;height:78px;margin:6px auto 14px;border-radius:50%;
+ font-size:38px;line-height:1;color:var(--gold);
+ background:radial-gradient(circle at 35% 28%,rgba(255,255,255,.24),rgba(47,227,138,.16) 46%,rgba(4,22,12,.55));
+ border:1.5px solid rgba(255,207,107,.72);
+ box-shadow:0 0 0 5px rgba(47,227,138,.1),0 0 28px rgba(255,207,107,.34),0 0 34px rgba(47,227,138,.3),inset 0 0 22px rgba(47,227,138,.2);
+ text-shadow:0 0 16px rgba(255,207,107,.75)}
+.dcard .ar{text-align:center;font-size:clamp(34px,7vw,42px);background:rgba(255,255,255,.055);
+ -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+ border-color:rgba(92,242,166,.24);box-shadow:inset 0 0 24px rgba(47,227,138,.08)}
+.dcard .bn{font-size:clamp(29px,6.4vw,35px);line-height:1.28;font-weight:900;letter-spacing:-.01em;margin-top:15px;color:#fff;text-shadow:0 2px 18px rgba(47,227,138,.28)}
+.dcard .en{font-size:17px;margin-top:3px}
+.dcard .mn{font-size:16.5px;max-width:34ch;margin:5px auto 0}
+.dcard .rc{margin-top:13px;padding:6px 16px;font-size:15.5px}
+.dua,.quicknav a{-webkit-backdrop-filter:blur(14px) saturate(145%);backdrop-filter:blur(14px) saturate(145%)}
+.dua{background:linear-gradient(150deg,rgba(22,66,42,.5),rgba(7,28,17,.52));border:1.5px solid rgba(92,242,166,.42);box-shadow:0 0 22px rgba(47,227,138,.18),0 16px 36px rgba(0,0,0,.36),inset 0 1px 0 rgba(255,255,255,.12)}
+.quicknav a{background:linear-gradient(150deg,rgba(22,66,42,.52),rgba(7,28,17,.55));border:1.5px solid rgba(92,242,166,.45);box-shadow:0 0 20px rgba(47,227,138,.18),0 14px 30px rgba(0,0,0,.34)}
+@media(max-width:640px){
+ .dcard{padding:18px 16px 20px;border-radius:26px}
+ .dcard .symbol{width:72px;height:72px;font-size:35px}
+ .dcard .bn{font-size:30px}
+}
 </style>
 <link rel="stylesheet" href="../theme-inner.css?v=20261216c">
 </head>
@@ -119,22 +236,39 @@ body button#pronBtn[aria-pressed="false"]{background:rgba(255,255,255,.04)!impor
 <main>
 
 <nav class="crumb" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="../discover/">Discover</a> › Online Tasbih Counter</nav>
-<h1>তসবি · Online Tasbih Counter</h1>
-<p class="lede">বড় লেখা, সহজ ব্যবহার — জিকির বেছে নিন, বড় গোল বোতামে চাপ দিন, গুনুন। <strong>SubhanAllah, Alhamdulillah, Allahu Akbar</strong> সহ সব জিকির, আর সময় অনুযায়ী সাজানো মাসনুন দোয়া। ফ্রি, সাইন-আপ নেই, সারা বিশ্বে চলবে।</p>
+<section class="hero">
+  <span class="hero-badge">☪ জিকির ও মাসনুন দোয়া</span>
+  <h1>তসবি · Online Tasbih Counter</h1>
+  <p class="lede">বড় লেখা, সহজ ব্যবহার — জিকির বেছে নিন, বড় গোল বোতামে চাপ দিন, গুনুন। <strong>SubhanAllah, Alhamdulillah, Allahu Akbar</strong> সহ সব জিকির, আর সময় অনুযায়ী সাজানো মাসনুন দোয়া। ফ্রি, সাইন-আপ নেই, সারা বিশ্বে চলবে।</p>
+  <div class="hero-chips" aria-label="Features">
+    <span>☪ ১২টি জিকির</span><span>🔊 উচ্চারণ শোনা যায়</span><span>🤲 ১২টি মাসনুন দোয়া</span><span>💾 গোনা সেভ থাকে</span>
+  </div>
+  <div class="install" id="installBox">
+    <div><b>ফোনে অ্যাপ হিসেবে রাখুন</b><span>Install this tasbih as an app — home screen থেকে এক চাপে খুলবে, ইন্টারনেট ছাড়াও চলবে।</span></div>
+    <button id="installBtn" type="button">অ্যাপ ইনস্টল করুন</button>
+  </div>
+  <p class="sub" id="installHint">বোতামে কাজ না হলে: Chrome-এর ⋮ মেনু → “Install app” / “Add to Home screen”। iPhone-এ: Share → “Add to Home Screen”।</p>
+</section>
 
-<div class="install" id="installBox">
-  <div><b>ফোনে অ্যাপ হিসেবে রাখুন</b><span>Install this tasbih as an app — home screen থেকে এক চাপে খুলবে, ইন্টারনেট ছাড়াও চলবে।</span></div>
-  <button id="installBtn" type="button">অ্যাপ ইনস্টল করুন</button>
+<nav class="quicknav" aria-label="Quick menu">
+  <a href="#dhikrSection"><span>☪</span>জিকির<small>Dhikr list</small></a>
+  <a href="#counterTitle"><span>◉</span>কাউন্টার<small>Counter</small></a>
+  <a href="#duaTitle"><span>🤲</span>মাসনুন দোয়া<small>Daily dua</small></a>
+</nav>
+
+<div class="section-head" id="dhikrSection">
+  <span class="sec-icon" aria-hidden="true">☪</span>
+  <div><h2 class="big">জিকিরের লিস্ট · Choose your dhikr</h2>
+  <p class="sub">যেটা পড়তে চান, সেটায় চাপ দিন — ওই জিকিরের কাউন্টার সরাসরি খুলে যাবে, উচ্চারণও শোনা যাবে।</p></div>
 </div>
-<p class="sub" id="installHint">বোতামে কাজ না হলে: Chrome-এর ⋮ মেনু → “Install app” / “Add to Home screen”। iPhone-এ: Share → “Add to Home Screen”।</p>
-
-<h2 class="big">জিকিরের লিস্ট · Choose your dhikr</h2>
-<p class="sub">যেটা পড়তে চান, সেটায় চাপ দিন — ওই জিকিরের কাউন্টার সরাসরি খুলে যাবে।</p>
 <div class="dgrid" id="dhikrList" role="group" aria-label="Choose dhikr"></div>
 <noscript><p>SubhanAllah · Alhamdulillah · Allahu Akbar · Astaghfirullah · La ilaha illallah — কাউন্টার চালাতে JavaScript চালু করুন।</p></noscript>
 
-<h2 class="big" id="counterTitle">কাউন্টার · Counter</h2>
-<p class="sub">প্রতিবার পড়ে বড় গোল বোতামে একবার চাপ দিন।</p>
+<div class="section-head">
+  <span class="sec-icon" aria-hidden="true">◉</span>
+  <div><h2 class="big" id="counterTitle">কাউন্টার · Counter</h2>
+  <p class="sub">প্রতিবার পড়ে বড় গোল বোতামে একবার চাপ দিন।</p></div>
+</div>
 <div class="card" id="counter" aria-label="Tasbih counter tool">
   <p class="arabic" id="arabic" lang="ar" dir="rtl">سُبْحَانَ ٱللَّٰهِ</p>
   <p class="dname" id="dname">সুবহানাল্লাহ · SubhanAllah</p>
@@ -166,8 +300,11 @@ body button#pronBtn[aria-pressed="false"]{background:rgba(255,255,255,.04)!impor
   </div>
 </div>
 
-<h2 class="big">মাসনুন দোয়া · Daily Masnun Dua</h2>
-<p class="sub">কখন কোন দোয়া পড়তে হয় — সময় অনুযায়ী সাজানো। আরবি, উচ্চারণ, অর্থ আর হাদিসের সূত্রসহ।</p>
+<div class="section-head" id="duaTitle">
+  <span class="sec-icon" aria-hidden="true">🤲</span>
+  <div><h2 class="big">মাসনুন দোয়া · Daily Masnun Dua</h2>
+  <p class="sub">কখন কোন দোয়া পড়তে হয় — সময় অনুযায়ী সাজানো। আরবি, উচ্চারণ, অর্থ আর হাদিসের সূত্রসহ।</p></div>
+</div>
 <article class="dua"><h3>ঘুম থেকে উঠে <span>· On waking up</span></h3><p class="dar" lang="ar" dir="rtl">الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ</p><p class="dtr">আলহামদুলিল্লাহিল্লাযী আহইয়ানা বা'দা মা আমাতানা ওয়া ইলাইহিন নুশূর</p><p class="dmean2">সব প্রশংসা আল্লাহর, যিনি আমাদের মৃত্যুর (ঘুমের) পর জীবন দিলেন; তাঁর কাছেই ফিরে যেতে হবে।</p><p class="dmean2 en">Praise be to Allah who gave us life after death (sleep); to Him is the return.</p><p class="dsrc">Sahih al-Bukhari 6324</p></article>
 <article class="dua"><h3>সকালে ও সন্ধ্যায় <span>· Morning & evening (3 times)</span></h3><p class="dar" lang="ar" dir="rtl">بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ</p><p class="dtr">বিসমিল্লাহিল্লাযী লা ইয়াদুররু মা'আসমিহী শাইউন ফিল আরদি ওয়ালা ফিস সামা-ই ওয়া হুয়াস সামী'উল আলীম</p><p class="dmean2">আল্লাহর নামে, যাঁর নামের সাথে আসমান-জমিনের কিছুই ক্ষতি করতে পারে না; তিনি সর্বশ্রোতা, সর্বজ্ঞ। ৩ বার পড়লে কোনো কিছু ক্ষতি করতে পারবে না।</p><p class="dmean2 en">In the name of Allah, with whose name nothing on earth or in heaven can cause harm. Say it 3 times.</p><p class="dsrc">Abu Dawud 5088; Tirmidhi 3388</p></article>
 <article class="dua"><h3>খাওয়ার আগে <span>· Before eating</span></h3><p class="dar" lang="ar" dir="rtl">بِسْمِ اللَّهِ</p><p class="dtr">বিসমিল্লাহ</p><p class="dmean2">আল্লাহর নামে (শুরু করছি)। শুরুতে ভুলে গেলে বলবেন: বিসমিল্লাহি ফী আওয়ালিহী ওয়া আখিরিহী।</p><p class="dmean2 en">In the name of Allah. If you forget at the start, say: Bismillahi fi awwalihi wa akhirihi.</p><p class="dsrc">Abu Dawud 3767; Tirmidhi 1858</p></article>
@@ -250,6 +387,13 @@ body button#pronBtn[aria-pressed="false"]{background:rgba(255,255,255,.04)!impor
   </div>
 </div>
 
+<nav class="appnav" aria-label="Tasbih menu">
+  <a href="#dhikrSection"><span>☪</span>জিকির</a>
+  <button class="appnav-btn" id="navCounter" type="button"><span>◉</span>কাউন্টার</button>
+  <a href="#duaTitle"><span>🤲</span>দোয়া</a>
+  <button class="appnav-btn" id="navShare" type="button"><span>↗</span>শেয়ার</button>
+</nav>
+
 <script>
 (function(){
 "use strict";
@@ -330,15 +474,20 @@ function closeCounter(){
 }
 $("counterBack").onclick=closeCounter;
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closeCounter();});
-DHIKR.forEach(function(d){
+var BN_NUM=["১","২","৩","৪","৫","৬","৭","৮","৯","১০","১১","১২"];
+var SYMBOLS=["☪","✦","۞","☾","★","✧","۞","☪","✦","❀","☾","★"];
+DHIKR.forEach(function(d,i){
  var b=document.createElement("button");b.type="button";b.className="dcard";b.dataset.id=d.id;
  b.setAttribute("aria-pressed",d.id===S.dhikr?"true":"false");
- b.innerHTML='<span class="ar" lang="ar" dir="rtl"></span><span class="bn"></span><span class="en"></span><span class="mn"></span><span class="rc"></span>';
- b.children[0].textContent=d.ar;
- b.children[1].textContent=d.bn;
- b.children[2].textContent=d.name;
- b.children[3].textContent=d.meanBn+" · "+d.mean;
- b.children[4].textContent="পড়ুন: "+d.rec+" বার";
+ b.setAttribute("aria-label",d.bn+" — কাউন্টার খুলুন");
+ b.innerHTML='<span class="card-top"><span class="num"></span><span class="open">🔊 খুলুন ›</span></span><span class="symbol" aria-hidden="true"></span><span class="ar" lang="ar" dir="rtl"></span><span class="bn"></span><span class="en"></span><span class="mn"></span><span class="rc"></span>';
+ b.querySelector(".num").textContent=BN_NUM[i]||String(i+1);
+ b.querySelector(".symbol").textContent=SYMBOLS[i]||"☪";
+ b.querySelector(".ar").textContent=d.ar;
+ b.querySelector(".bn").textContent=d.bn;
+ b.querySelector(".en").textContent=d.name;
+ b.querySelector(".mn").textContent=d.meanBn+" · "+d.mean;
+ b.querySelector(".rc").textContent="পড়ুন: "+d.rec+" বার";
  b.onclick=function(){
    if(S.dhikr!==d.id){S.dhikr=d.id;S.count=0;S.rounds=0;S.target=d.target;}
    save();draw();msg("");
@@ -392,6 +541,8 @@ $("shareBtn").onclick=function(){
  if(navigator.share)navigator.share(data).catch(function(){});
  else if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(function(){msg("লিংক কপি হয়েছে — শেয়ার করুন!");});
 };
+$("navCounter").onclick=function(){openCounter(null);speakDhikr(cur());};
+$("navShare").onclick=function(){$("shareBtn").click();};
 save();draw();
 })();
 </script>
