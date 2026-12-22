@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark" />
+<title>সূরা মারইয়াম (ঈসা নবীর মা) (Maryam) | Noryvello</title>
+<meta name="description" content="সূরা মারইয়াম (ঈসা নবীর মা) (Maryam) — ৯৮ আয়াত। আরবি পাঠ, বাংলা ও ইংরেজি অনুবাদসহ পড়ুন।">
+<link rel="canonical" href="https://noryvello.github.io/quran/surah-maryam.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="সূরা মারইয়াম (ঈসা নবীর মা) (Maryam)">
+<meta property="og:description" content="সূরা মারইয়াম (ঈসা নবীর মা) (Maryam) — ৯৮ আয়াত। আরবি পাঠ, বাংলা ও ইংরেজি অনুবাদসহ পড়ুন।">
+<meta property="og:url" content="https://noryvello.github.io/quran/surah-maryam.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --bg:#060f0a; --bg2:#08160e; --panel:#0b1c12; --panel2:#0d2417;
+    --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.06);
+    --text:#f2f5f1; --muted:#9fb3a6; --muted2:#7d9486;
+    --green:#34e89a; --green2:#1fd67f; --green-dark:#0f3d26;
+    --amber:#ffb020;
+    --radius:24px;
+    --wrap:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  button,[role="button"]{min-height:2rem}
+  .mono{font-family:"JetBrains Mono",monospace}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px;position:relative;z-index:2}
+
+  /* ---------- background art: diagonal green line + glow, same as reference ---------- */
+  .bg-art{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+  .bg-art::before{content:"";position:absolute;top:-320px;right:-180px;width:760px;height:760px;background:radial-gradient(circle,rgba(28,120,70,.5),transparent 65%)}
+  .bg-art::after{content:"";position:absolute;bottom:-420px;left:-220px;width:700px;height:700px;background:radial-gradient(circle,rgba(20,90,55,.28),transparent 65%)}
+  .diag{position:absolute;top:-140px;right:16%;width:9px;height:1250px;background:linear-gradient(180deg,rgba(52,232,154,.0),rgba(52,232,154,.85) 18%,rgba(52,232,154,.85) 82%,rgba(52,232,154,0));transform:rotate(19deg);transform-origin:top center;box-shadow:0 0 44px rgba(52,232,154,.35);opacity:.75}
+  .diag.thin{right:calc(16% + 22px);width:2px;opacity:.35;height:1100px}
+  .dot{position:absolute;width:5px;height:5px;background:var(--amber);opacity:.75}
+  .star{position:absolute;width:2px;height:2px;border-radius:50%;background:#cfe8d8;opacity:.5}
+
+  /* ---------- pill nav: same size / shape as reference ---------- */
+  .nav-shell{position:sticky;top:12px;z-index:50;padding:12px 24px 0}
+  .nav{max-width:var(--wrap);margin:0 auto;height:62px;display:flex;align-items:center;gap:34px;padding:7px 7px 7px 14px;border-radius:999px;background:rgba(10,26,17,.78);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em;white-space:nowrap}
+  .logo-mark{width:32px;height:32px;border-radius:9px;background:#0e2e1c;border:1px solid rgba(52,232,154,.35);display:grid;place-items:center;flex:none}
+  .logo-mark::after{content:"";width:15px;height:3px;border-radius:99px;background:var(--green)}
+  .nav-links{display:flex;gap:30px;margin-left:8px}
+  .nav-links a{font-size:14.5px;font-weight:600;color:#c6d4c9;padding:10px 2px}
+  .nav-links a:hover{color:#fff}
+  .nav-cta{margin-left:auto;background:linear-gradient(180deg,#46f2a6,#22cf82);color:#04160c;font-weight:800;font-size:14.5px;padding:0 22px;height:46px;display:inline-flex;align-items:center;border-radius:999px;white-space:nowrap;box-shadow:0 8px 24px rgba(34,207,130,.35)}
+  .burger{display:none;margin-left:auto;width:46px;height:46px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#fff;font-size:19px;cursor:pointer}
+  .mobile-menu{display:none;max-width:var(--wrap);margin:8px auto 0;background:rgba(10,26,17,.96);border:1px solid var(--line);border-radius:20px;padding:10px}
+  .mobile-menu a{display:block;padding:13px 14px;font-weight:700;border-radius:12px}
+  .mobile-menu.open{display:block}
+
+  /* ---------- hero: same proportions ---------- */
+  .hero{position:relative;padding:118px 0 84px}
+  .hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:44px;align-items:start}
+  .eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+  .eyebrow::before{content:"";width:20px;height:2px;background:var(--green);border-radius:99px;flex:none}
+  h1{font-size:clamp(58px,7.6vw,106px);line-height:.98;letter-spacing:-.045em;font-weight:800;margin:26px 0 0}
+  h1 .u{position:relative;display:inline-block}
+  h1 .u::after{content:"";position:absolute;left:2px;right:2px;bottom:2px;height:9px;border-radius:99px;background:var(--green)}
+  .hero-sub{margin:30px 0 0;font-size:19.5px;line-height:1.55;color:#b9c9bd;max-width:560px;font-weight:500}
+  .hero-btns{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:12px;height:54px;padding:0 28px;border-radius:999px;font-weight:800;font-size:15.5px}
+  .btn-green{background:linear-gradient(180deg,#46f2a6,#22cf82);color:#04160c;box-shadow:0 14px 34px rgba(34,207,130,.32)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.22);color:#fff;background:rgba(255,255,255,.03)}
+  .btn .dash{width:18px;height:2.5px;background:currentColor;border-radius:99px;display:inline-block}
+
+  .hero-cards{display:flex;flex-direction:column;gap:18px;padding-top:118px}
+  .stat-card{border-radius:var(--radius);padding:26px 28px 22px;border:1px solid rgba(52,232,154,.28);background:linear-gradient(150deg,#11452a 0%,#0a2717 58%,#081b10 100%);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+  .stat-card .lbl{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.2em;color:var(--green);text-transform:uppercase}
+  .stat-big{font-size:74px;font-weight:800;letter-spacing:-.04em;line-height:1;margin:14px 0 8px}
+  .stat-big .x{color:var(--amber);font-size:52px;vertical-align:top}
+  .stat-card p{margin:0;color:#a9bfae;font-size:14.5px;font-weight:600}
+  .spark{margin-top:20px;width:100%;height:44px;display:block}
+  .live-card{border-radius:var(--radius);padding:22px 24px;border:1px solid var(--line);background:rgba(13,30,20,.82);backdrop-filter:blur(8px)}
+  .live-card .lbl{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.18em;color:var(--green);text-transform:uppercase;display:flex;align-items:center;gap:8px}
+  .live-card .lbl i{width:7px;height:7px;border-radius:50%;background:var(--amber);display:inline-block}
+  .live-card h3{margin:12px 0 14px;font-size:19px;letter-spacing:-.01em}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:#d7e4da;font-weight:700}
+
+  /* ---------- trusted / platforms strips ---------- */
+  .strip{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);padding:30px 0}
+  .strip .lbl{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.22em;color:var(--muted2);text-transform:uppercase;text-align:center}
+  .brands{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;margin-top:20px}
+  .brands span{font-size:21px;font-weight:800;letter-spacing:-.02em;color:rgba(235,244,237,.62);white-space:nowrap}
+  .platforms{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .platforms span{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.06em;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:#cfe0d3;font-weight:600}
+
+  /* ---------- generic section ---------- */
+  section{padding:92px 0 0}
+  .sec-head{max-width:640px}
+  .sec-head.center{margin:0 auto;text-align:center}
+  .sec-head.center .eyebrow{justify-content:center}
+  .sec-head.center .eyebrow::after{content:"";width:20px;height:2px;background:var(--green);border-radius:99px}
+  h2{font-size:clamp(34px,4.2vw,50px);line-height:1.08;letter-spacing:-.035em;font-weight:800;margin:20px 0 0}
+  .sec-sub{margin:18px 0 0;font-size:17.5px;line-height:1.6;color:var(--muted);font-weight:500}
+
+  /* ---------- why: 5 items, same count as reference ---------- */
+  .why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+  .why-list{display:flex;flex-direction:column}
+  .why-item{display:flex;gap:18px;padding:24px 4px;border-bottom:1px solid var(--line2)}
+  .why-item:first-child{padding-top:6px}
+  .why-item .n{width:38px;height:38px;flex:none;border-radius:12px;background:var(--panel2);border:1px solid rgba(52,232,154,.25);display:grid;place-items:center;color:var(--green);font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700}
+  .why-item h3{margin:2px 0 6px;font-size:18.5px;letter-spacing:-.01em}
+  .why-item p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.55}
+
+  /* ---------- services: 10 cards, same count as reference ---------- */
+  .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:46px}
+  .svc{border:1px solid var(--line2);background:linear-gradient(160deg,#0c1f13,#08160d);border-radius:20px;padding:28px;transition:border-color .2s, transform .2s}
+  .svc:hover{border-color:rgba(52,232,154,.4);transform:translateY(-2px)}
+  .svc .tag{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+  .svc h3{margin:14px 0 8px;font-size:23px;letter-spacing:-.02em}
+  .svc p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.6;min-height:50px}
+  .svc a{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:800;font-size:14.5px;color:#fff}
+  .svc a i{font-style:normal;color:var(--green)}
+  .full-link{margin-top:22px;border:1px dashed rgba(52,232,154,.35);border-radius:20px;padding:22px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .full-link b{font-size:17px}
+  .full-link span{color:var(--muted);font-size:14.5px;display:block;margin-top:3px}
+
+  /* ---------- stats bar: 4 stats, same as reference ---------- */
+  .stats{margin-top:92px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);padding:44px 0}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:26px}
+  .stat b{font-size:54px;letter-spacing:-.04em;font-weight:800;display:block;line-height:1}
+  .stat b em{font-style:normal;color:var(--green)}
+  .stat span{display:block;margin-top:10px;color:var(--muted);font-size:14.5px;font-weight:600}
+
+  /* ---------- work: 3 projects, same as reference ---------- */
+  .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:46px}
+  .work{border:1px solid var(--line2);border-radius:22px;overflow:hidden;background:var(--panel)}
+  .work.wide{grid-column:1 / -1;display:grid;grid-template-columns:1.05fr .95fr}
+  .work-art{min-height:230px;position:relative;overflow:hidden}
+  .work.wide .work-art{min-height:300px}
+  .art1{background:radial-gradient(600px 300px at 20% 0%,rgba(52,232,154,.4),transparent 60%),linear-gradient(140deg,#123d24,#081a0f)}
+  .art2{background:radial-gradient(500px 260px at 80% 0%,rgba(255,176,32,.32),transparent 60%),linear-gradient(140deg,#2b2410,#12100a)}
+  .art3{background:radial-gradient(500px 260px at 20% 0%,rgba(80,180,255,.3),transparent 60%),linear-gradient(140deg,#12283d,#0a141f)}
+  .work-art .glyph{position:absolute;inset:0;display:grid;place-items:center;font-family:"JetBrains Mono",monospace;font-size:13px;letter-spacing:.3em;color:rgba(255,255,255,.55);text-transform:uppercase;text-align:center;padding:20px}
+  .work-art .ring{position:absolute;width:280px;height:280px;border:1.5px solid rgba(255,255,255,.16);border-radius:50%;right:-70px;bottom:-120px}
+  .work-art .ring2{position:absolute;width:180px;height:180px;border:1.5px solid rgba(255,255,255,.12);border-radius:50%;right:-20px;bottom:-70px}
+  .work-body{padding:28px}
+  .work-body .tags{display:flex;gap:8px;flex-wrap:wrap}
+  .work-body h3{margin:16px 0 8px;font-size:27px;letter-spacing:-.02em}
+  .work-body p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.6}
+  .metrics{display:flex;gap:30px;margin-top:22px;flex-wrap:wrap}
+  .metrics div b{font-size:25px;letter-spacing:-.02em;display:block}
+  .metrics div span{font-size:12.5px;color:var(--muted2);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+
+  /* ---------- process: 4 steps, same as reference ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px;position:relative}
+  .steps::before{content:"";position:absolute;top:27px;left:4%;right:4%;height:2px;background:linear-gradient(90deg,transparent,rgba(52,232,154,.5),rgba(52,232,154,.5),transparent)}
+  .step{padding:0 6px;position:relative}
+  .step .num{width:54px;height:54px;border-radius:50%;background:var(--bg);border:1.5px solid rgba(52,232,154,.55);display:grid;place-items:center;font-family:"JetBrains Mono",monospace;font-weight:700;font-size:14px;color:var(--green);position:relative;z-index:1}
+  .step h3{margin:20px 0 8px;font-size:20px}
+  .step p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
+
+  /* ---------- CTA + footer ---------- */
+  .cta{margin:100px 0 0;border:1px solid rgba(52,232,154,.25);border-radius:28px;padding:64px 40px;text-align:center;background:radial-gradient(700px 320px at 50% -10%,rgba(52,232,154,.22),transparent 65%),linear-gradient(160deg,#0d2718,#08160d);position:relative;overflow:hidden}
+  .cta h2{font-size:clamp(36px,5vw,58px)}
+  .cta p{margin:18px auto 0;color:var(--muted);font-size:17.5px;max-width:520px;line-height:1.6}
+  .cta .btn{margin-top:32px}
+  footer{margin-top:80px;border-top:1px solid var(--line2);padding:38px 0 44px}
+  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+  .foot nav{display:flex;gap:26px;flex-wrap:wrap}
+  .foot nav a{font-size:14px;font-weight:600;color:var(--muted);padding:8px 0}
+  .foot small{color:var(--muted2);font-size:13px}
+
+  @media (max-width:900px){
+    .diag{right:-30px;opacity:.32}
+    .diag.thin{display:none}
+    .nav-links{display:none}
+    .nav-cta{display:none}
+    .burger{display:grid;place-items:center}
+    .hero{padding:64px 0 56px}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-cards{padding-top:6px}
+    .why-grid{grid-template-columns:1fr;gap:28px}
+    .svc-grid{grid-template-columns:1fr}
+    .stats-grid{grid-template-columns:1fr 1fr}
+    .work-grid{grid-template-columns:1fr}
+    .work.wide{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr;gap:34px 16px}
+    .steps::before{display:none}
+    .brands{justify-content:center}
+    section{padding:64px 0 0}
+    .cta{padding:48px 24px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* =====================================================================
+   Noryvello theme — extension (part 2 of theme.css)
+   Part 1 above is Suraiya's demo CSS, verbatim, byte for byte — the
+   Greenline-style dark premium theme: same tokens, same components,
+   same sizes and proportions.
+   This part adapts those same tokens to the live site's two page types:
+   - body.hub     — the homepage (1120px, sections, cards)
+   - body.content — every article/tool page (760px reading width)
+   Nothing here changes any page's content — only its look. Page-specific
+   rules from a page's own extra <style> block (buttons, countdowns)
+   keep working: they come after this block and only their colours were
+   remapped to these tokens.
+   ===================================================================== */
+
+/* ---------- shared content components (every page) ---------- */
+.answer{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:18px 20px;font-size:17px;line-height:1.6;margin:16px 0}
+.byline{font-size:14px;color:var(--muted);margin:6px 0 0}
+.calc{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:20px;margin:16px 0}
+.calc label{display:block;font-weight:600;margin:12px 0 6px;font-size:14.5px}
+.calc input,.calc select,.calc textarea{width:100%;min-height:56px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:16px;background:#08160e;color:var(--text)}
+.calc input:focus,.calc select:focus,.calc textarea:focus{outline:none;border-color:rgba(52,232,154,.55);box-shadow:0 0 0 3px rgba(52,232,154,.18)}
+.calc button,.copy-btn{min-height:56px;padding:14px 20px;font-size:16px;font-weight:800;border:0;border-radius:999px;background:linear-gradient(180deg,#46f2a6,#22cf82);color:#04160c;cursor:pointer;width:100%;margin-top:14px;box-shadow:0 8px 24px rgba(34,207,130,.3)}
+.calc button.secondary,.clear-btn{background:rgba(255,255,255,.04);color:var(--green);border:1px solid rgba(52,232,154,.4);box-shadow:none}
+.calc .out{font-size:20px;font-weight:800;margin-top:16px}
+.calc .steps{font-size:15px;color:var(--muted);margin-top:8px;white-space:pre-line}
+.calc .msg{font-size:15px;margin-top:10px;color:var(--muted)}
+.warn{background:rgba(255,176,32,.07);border:1px solid rgba(255,176,32,.35);border-radius:20px;padding:16px 20px;margin:16px 0;font-size:15.5px;line-height:1.6}
+.faq{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:18px 20px;margin:12px 0}
+.faq h3{font-size:17.5px;margin-bottom:6px;letter-spacing:-.01em}
+.faq p{color:var(--muted);font-size:15.5px;line-height:1.6}
+.links{margin-top:20px}
+.links a{color:var(--green);font-weight:600}
+.note{font-size:14px;color:var(--muted2)}
+.countdown{font-size:26px;font-weight:800;text-align:center;margin:8px 0}
+code{background:rgba(52,232,154,.12);color:#b7f5d3;padding:1px 6px;border-radius:6px;font-family:"JetBrains Mono",monospace;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+th,td{border:1px solid var(--line2);padding:10px 12px;text-align:left}
+th{background:var(--panel2);color:var(--green);font-weight:700}
+ol,ul{margin:10px 0 10px 22px}
+li{margin:6px 0}
+li::marker{color:var(--green)}
+input[type="checkbox"]{width:22px;height:22px;accent-color:var(--green2)}
+p a,li a,td a,h2 a,h3 a{color:var(--green)}
+.hide{display:none!important}
+
+/* ---------- content pages (articles + tools) ---------- */
+body.content{--wrap:760px}
+body.content .wrap{padding:24px 16px 48px}
+body.content section{padding:0}
+body.content h1{font-size:clamp(34px,4.6vw,48px);line-height:1.12;letter-spacing:-.035em;margin:18px 0 12px}
+body.content h2{font-size:24px;line-height:1.3;letter-spacing:-.02em;margin:28px 0 10px}
+body.content footer{margin-top:40px;padding:32px 0 0}
+
+/* ---------- hub ---------- */
+body.hub .wrap{padding:0 24px 48px}
+body.hub .hero{background:linear-gradient(150deg,#11452a 0%,#0a2717 58%,#081b10 100%);border:1px solid rgba(52,232,154,.28);border-radius:var(--radius);padding:32px 28px 28px;margin:26px 0 18px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+body.hub .hero h1{font-size:clamp(34px,4.6vw,48px);line-height:1.1;letter-spacing:-.035em;margin:0 0 10px}
+body.hub .hero .tag{font-size:17.5px;line-height:1.6;color:#b9c9bd;max-width:640px}
+body.hub .hero .chips{margin-top:16px}
+body.hub .search{margin-top:18px}
+body.hub .search label{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-bottom:6px}
+body.hub .search input{width:100%;padding:14px 20px;border:1px solid var(--line);border-radius:999px;font-size:16px;background:rgba(255,255,255,.06);color:var(--text);outline:0}
+body.hub .search input::placeholder{color:var(--muted2)}
+body.hub .search input:focus{border-color:rgba(52,232,154,.55);box-shadow:0 0 0 3px rgba(52,232,154,.18)}
+body.hub #resultCount{font-size:13.5px;color:var(--muted);margin-top:8px;min-height:18px}
+body.hub #noResults{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:20px;text-align:center;margin-top:22px;font-size:16px;color:var(--muted)}
+body.hub .note{margin-top:22px}
+body.hub .cats{position:sticky;top:86px;z-index:40;display:flex;gap:8px;overflow-x:auto;padding:10px 2px;margin-bottom:6px;scrollbar-width:none;background:rgba(10,26,17,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:999px}
+body.hub .cats::-webkit-scrollbar{display:none}
+body.hub .cats a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;color:#c6d4c9;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+body.hub .cats a:hover{background:rgba(52,232,154,.14);color:#fff;border-color:rgba(52,232,154,.4)}
+body.hub section.toolsec{padding:0;margin-top:28px;scroll-margin-top:160px}
+body.hub #faqsec{padding:0;margin-top:40px;scroll-margin-top:160px}
+body.hub section.toolsec h2,body.hub #faqsec h2{font-size:26px;line-height:1.25;letter-spacing:-.02em;margin:0 0 4px}
+body.hub .cnt{display:inline-block;vertical-align:middle;background:rgba(52,232,154,.14);color:var(--green);border-radius:999px;font-size:12.5px;font-weight:700;padding:2px 9px;margin-left:8px}
+body.hub .secdesc{font-size:14.5px;color:var(--muted);margin-bottom:12px}
+body.hub .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+body.hub .card{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-top:3px solid rgba(52,232,154,.45);border-radius:20px;padding:16px;transition:border-color .2s,transform .2s}
+body.hub .card:hover{transform:translateY(-2px);border-color:rgba(52,232,154,.4);border-top-color:var(--green)}
+body.hub .card h3{font-size:17px;line-height:1.35}
+body.hub .card h3 a{color:#fff;text-decoration:none}
+body.hub .card h3 a:hover{color:var(--green)}
+body.hub .card p{font-size:14.5px;color:var(--muted);margin-top:5px}
+body.hub footer{margin-top:48px;padding:32px 0 0}
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "সূরা মারইয়াম (ঈসা নবীর মা)-এ কয়টি আয়াত আছে?", "acceptedAnswer": {"@type": "Answer", "text": "সূরা মারইয়াম (ঈসা নবীর মা) (Maryam)-এ মোট ৯৮টি আয়াত আছে। এটি কুরআনের ১৯ নম্বর সূরা।"}}, {"@type": "Question", "name": "সূরা মারইয়াম (ঈসা নবীর মা) কোথায় নাজিল হয়?", "acceptedAnswer": {"@type": "Answer", "text": "সূরা মারইয়াম (ঈসা নবীর মা) মক্কায় নাজিল হওয়া সূরা — অর্থাৎ এটি মক্কী সূরা।"}}, {"@type": "Question", "name": "সূরা মারইয়াম (ঈসা নবীর মা) অর্থসহ কীভাবে পড়বো?", "acceptedAnswer": {"@type": "Answer", "text": "এই পাতায় প্রতিটি আয়াতের আরবি পাঠের নিচে বাংলা অনুবাদ দেওয়া আছে। উপরের বাংলা / English বোতামে ইংরেজি অনুবাদও দেখা যায়। ধীরে ধীরে, অর্থ বুঝে পড়ুন।"}}]}</script>
+</head>
+<body class="content">
+
+<div class="bg-art" aria-hidden="true">
+  <div class="diag"></div><div class="diag thin"></div>
+  <span class="dot" style="top:120px;left:52%"></span>
+  <span class="dot" style="top:330px;right:12%"></span>
+  <span class="dot" style="top:520px;right:22%"></span>
+  <span class="star" style="top:180px;left:12%"></span>
+  <span class="star" style="top:420px;left:6%"></span>
+  <span class="star" style="top:260px;right:30%"></span>
+  <span class="star" style="top:640px;left:20%"></span>
+</div>
+
+<div class="nav-shell">
+  <header class="nav">
+    <a class="logo" href="../"><span class="logo-mark"></span>noryvello</a>
+    <nav class="nav-links">
+      <a href="../#calculators">Tools</a>
+      <a href="../#everyday-guides-checklists">Guides</a>
+      <a href="../#ai-guides">AI Guides</a>
+      <a href="../#new-guides">New</a>
+    </nav>
+    <a class="nav-cta" href="../#calculators">Explore tools</a>
+    <button class="burger" id="burger" aria-label="Open menu">☰</button>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="../#calculators">Tools</a><a href="../#everyday-guides-checklists">Guides</a><a href="../#ai-guides">AI Guides</a><a href="../#new-guides">New</a><a href="../#calculators">Explore tools</a>
+  </div>
+</div>
+
+<div class="wrap">
+
+<h1>সূরা মারইয়াম (ঈসা নবীর মা) (Maryam)<span class="surah-arabic" dir="rtl" lang="ar">مريم</span></h1>
+<p class="byline">সূরা ১৯ · মক্কী · ৯৮ আয়াত</p>
+<p>সূরা মারইয়াম (ঈসা নবীর মা) (Maryam) পবিত্র কুরআনের ১৯ নম্বর সূরা। এটি মক্কী সূরা, অর্থাৎ মক্কায় নাজিল হয়েছে। সূরাটিতে মোট ৯৮টি আয়াত আছে। নামের অর্থ “মারইয়াম (ঈসা নবীর মা)”। বড় সূরা — এক বসায় শেষ করার তাড়া না করে প্রতিদিন নির্দিষ্ট কয়েকটি আয়াত করে অর্থ বুঝে এগোনোই ভালো।</p>
+<p>এই পাতায় সূরার প্রতিটি আয়াত আরবি পাঠসহ দেওয়া আছে, আর প্রতিটি আয়াতের ঠিক নিচে আছে বাংলা অনুবাদ। ইংরেজি অনুবাদ দেখতে চাইলে আয়াতের উপরের বাংলা / English বোতাম ব্যবহার করুন। শুধু আরবি পড়ে যাওয়ার চেয়ে অর্থ বুঝে পড়লে আয়াতের শিক্ষা মনে থাকে বেশি, তাই তাড়াহুড়ো না করে ধীরে ধীরে পড়ুন। কোনো আয়াত কঠিন মনে হলে সেটি আবার পড়ুন, আর প্রয়োজনে নির্ভরযোগ্য তাফসীর দেখুন।</p>
+<p>পড়া শেষ হলে নিচের লিংক থেকে আগের বা পরের সূরায় যেতে পারবেন, আর সব সূরার তালিকা থেকে যেকোনো সূরা বেছে নিতে পারবেন। প্রতিদিন অল্প অল্প করে হলেও নিয়মিত কুরআন পড়ার অভ্যাস গড়ে তোলাই সবচেয়ে বড় কথা — অর্থ বুঝে পড়া সেই অভ্যাসকে আরও গভীর করে।</p>
+<div class="facts"><div><span>সূরা নম্বর</span><b>১৯</b></div><div><span>অবতীর্ণ</span><b>মক্কী</b></div><div><span>আয়াত</span><b>৯৮</b></div></div>
+<h2>আয়াতসমূহ</h2>
+<div class="lang-toggle"><button id="btnBn" class="active" type="button">বাংলা</button><button id="btnEn" type="button">English</button></div>
+<div class="verses" id="verses">
+<div class="verse" id="v1">
+<div class="verse-no">আয়াত ১</div>
+<p class="arabic" dir="rtl" lang="ar">كٓهيعٓصٓ</p>
+<p class="bn-trans">কাফ-হা-ইয়া-আইন-সাদ</p>
+<p class="en-trans">Kaf, Ha, Ya, &#x27;Ayn, Sad</p>
+</div>
+<div class="verse" id="v2">
+<div class="verse-no">আয়াত ২</div>
+<p class="arabic" dir="rtl" lang="ar">ذِكۡرُ رَحۡمَتِ رَبِّكَ عَبۡدَهُۥ زَكَرِيَّآ</p>
+<p class="bn-trans">এটা আপনার পালনকর্তার অনুগ্রহের বিবরণ তাঁর বান্দা যাকারিয়ার প্রতি।</p>
+<p class="en-trans">[This is] a mention of the mercy of your Lord to His servant Zechariah</p>
+</div>
+<div class="verse" id="v3">
+<div class="verse-no">আয়াত ৩</div>
+<p class="arabic" dir="rtl" lang="ar">إِذۡ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيّٗا</p>
+<p class="bn-trans">যখন সে তাঁর পালনকর্তাকে আহবান করেছিল নিভৃতে।</p>
+<p class="en-trans">When he called to his Lord a private supplication</p>
+</div>
+<div class="verse" id="v4">
+<div class="verse-no">আয়াত ৪</div>
+<p class="arabic" dir="rtl" lang="ar">قَالَ رَبِّ إِنِّي وَهَنَ ٱلۡعَظۡمُ مِنِّي وَٱشۡتَعَلَ ٱلرَّأۡسُ شَيۡبٗا وَلَمۡ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيّٗا</p>
+<p class="bn-trans">সে বললঃ হে আমার পালনকর্তা আমার অস্থি বয়স-ভারাবনত হয়েছে; বার্ধক্যে মস্তক সুশুভ্র হয়েছে; হে আমার পালনকর্তা! আপনাকে ডেকে আমি কখনও বিফলমনোরথ হইনি।</p>
+<p class="en-trans">He said, &quot;My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy</p>
+</div>
+<div class="verse" id="v5">
+<div class="verse-no">আয়াত ৫</div>
+<p class="arabic" dir="rtl" lang="ar">وَإِنِّي خِفۡتُ ٱلۡمَوَٰلِيَ مِن وَرَآءِي وَكَانَتِ ٱمۡرَأَتِي عَاقِرٗا فَهَبۡ لِي مِن لَّدُنكَ وَلِيّٗا</p>
+<p class="bn-trans">আমি ভয় করি আমার পর আমার স্বগোত্রকে এবং আমার স্ত্রী বন্ধ্যা; কাজেই আপনি নিজের পক্ষ থেকে আমাকে এক জন কর্তব্য পালনকারী দান করুন।</p>
+<p class="en-trans">And indeed, I fear the successors after me, and my wife has been barren, so give me from Yourself an heir</p>
+</div>
+<div class="verse" id="v6">
+<div class="verse-no">আয়াত ৬</div>
+<p class="arabic" dir="rtl" lang="ar">يَرِثُنِي وَيَرِثُ مِنۡ ءَالِ يَعۡقُوبَۖ وَٱجۡعَلۡهُ رَبِّ رَضِيّٗا</p>
+<p class="bn-trans">সে আমার স্থলাভিষিক্ত হবে ইয়াকুব বংশের এবং হে আমার পালনকর্তা, তাকে করুন সন্তোষজনক।</p>
+<p class="en-trans">Who will inherit me and inherit from the family of Jacob. And make him, my Lord, pleasing [to You]</p>
+</div>
+<div class="verse" id="v7">
+<div class="verse-no">আয়াত ৭</div>
+<p class="arabic" dir="rtl" lang="ar">يَٰزَكَرِيَّآ إِنَّا نُبَشِّرُكَ بِغُلَٰمٍ ٱسۡمُهُۥ يَحۡيَىٰ لَمۡ نَجۡعَل لَّهُۥ مِن قَبۡلُ سَمِيّٗا</p>
+<p class="bn-trans">হে যাকারিয়া, আমি তোমাকে এক পুত্রের সুসংবাদ দিচ্ছি, তার নাম হবে ইয়াহইয়া। ইতিপূর্বে এই নামে আমি কারও নাম করণ করিনি।</p>
+<p class="en-trans">[He was told], &quot;O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name</p>
+</div>
+<div class="verse" id="v8">
+<div class="verse-no">আয়াত ৮</div>
+<p class="arabic" dir="rtl" lang="ar">قَالَ رَبِّ أَنَّىٰ يَكُونُ لِي غُلَٰمٞ وَكَانَتِ ٱمۡرَأَتِي عَاقِرٗا وَقَدۡ بَلَغۡتُ مِنَ ٱلۡكِبَرِ عِتِيّٗا</p>
+<p class="bn-trans">সে বললঃ হে আমার পালনকর্তা কেমন করে আমার পুত্র হবে অথচ আমার স্ত্রী যে বন্ধ্যা, আর আমিও যে বার্ধক্যের শেষ প্রান্তে উপনীত।</p>
+<p class="en-trans">He said, &quot;My Lord, how will I have a boy when my wife has been barren and I have reached extreme old age</p>
+</div>
+<div class="verse" id="v9">
+<div class="verse-no">আয়াত ৯</div>
+<p class="arabic" dir="rtl" lang="ar">قَالَ كَذَٰلِكَ قَالَ رَبُّكَ هُوَ عَلَيَّ هَيِّنٞ وَقَدۡ خَلَقۡتُكَ مِن قَبۡلُ وَلَمۡ تَكُ شَيۡـٔٗا</p>
+<p class="bn-trans">তিনি বললেনঃ এমনিতেই হবে। তোমার পালনকর্তা বলে দিয়েছেনঃ এটা আমার পক্ষে সহজ। আমি তো পুর্বে তোমাকে সৃষ্টি করেছি এবং তুমি কিছুই ছিলে না।</p>
+<p class="en-trans">[An angel] said, &quot;Thus [it will be]; your Lord says, &#x27;It is easy for Me, for I created you before, while you were nothing</p>
+</div>
+<div class="verse" id="v10">
+<div class="verse-no">আয়াত ১০</div>
+<p class="arabic" dir="rtl" lang="ar">قَالَ رَبِّ ٱجۡعَل لِّيٓ ءَايَةٗۖ قَالَ ءَايَتُكَ أَلَّا تُكَلِّمَ ٱلنَّاسَ ثَلَٰثَ لَيَالٖ سَوِيّٗا</p>
+<p class="bn-trans">সে বললঃ হে আমার পালনকর্তা, আমাকে একটি নির্দশন দিন। তিনি বললেন তোমার নিদর্শন এই যে, তুমি সুস্থ অবস্থায় তিন দিন মানুষের সাথে কথাবার্তা বলবে না।</p>
+<p class="en-trans">[Zechariah] said, &quot;My Lord, make for me a sign.&quot; He said, &quot;Your sign is that you will not speak to the people for three nights, [being] sound</p>
+</div>
+<div class="verse" id="v11">
+<div class="verse-no">আয়াত ১১</div>
+<p class="arabic" dir="rtl" lang="ar">فَخَرَجَ عَلَىٰ قَوۡمِهِۦ مِنَ ٱلۡمِحۡرَابِ فَأَوۡحَىٰٓ إِلَيۡهِمۡ أَن سَبِّحُواْ بُكۡرَةٗ وَعَشِيّٗا</p>
+<p class="bn-trans">অতঃপর সে কক্ষ থেকে বের হয়ে তার সম্প্রদায়ের কাছে এল এবং ইঙ্গিতে তাদেরকে সকাল সন্ধ্যায় আল্লাহকে স্মরণ করতে বললঃ</p>
+<p class="en-trans">So he came out to his people from the prayer chamber and signaled to them to exalt [Allah] in the morning and afternoon</p>
+</div>
+<div class="verse" id="v12">
+<div class="verse-no">আয়াত ১২</div>
+<p class="arabic" dir="rtl" lang="ar">يَٰيَحۡيَىٰ خُذِ ٱلۡكِتَٰبَ بِقُوَّةٖۖ وَءَاتَيۡنَٰهُ ٱلۡحُكۡمَ صَبِيّٗا</p>
+<p class="bn-trans">হে ইয়াহইয়া দৃঢ়তার সাথে এই গ্রন্থ ধারণ কর। আমি তাকে শৈশবেই বিচারবুদ্ধি দান করেছিলাম।</p>
+<p class="en-trans">[Allah] said, &quot;O John, take the Scripture with determination.&quot; And We gave him judgement [while yet] a boy</p>
+</div>
+<div class="verse" id="v13">
+<div class="verse-no">আয়াত ১৩</div>
+<p class="arabic" dir="rtl" lang="ar">وَحَنَانٗا مِّن لَّدُنَّا وَزَكَوٰةٗۖ وَكَانَ تَقِيّٗا</p>
+<p class="bn-trans">এবং নিজের পক্ষ থেকে আগ্রহ ও পবিত্রতা দিয়েছি। সে ছিল পরহেযগার।</p>
+<p class="en-trans">And affection from Us and purity, and he was fearing of Allah</p>
+</div>
+<div class="verse" id="v14">
+<div class="verse-no">আয়াত ১৪</div>
+<p class="arabic" dir="rtl" lang="ar">وَبَرَّۢا بِوَٰلِدَيۡهِ وَلَمۡ يَكُن جَبَّارًا عَصِيّٗا</p>
+<p class="bn-trans">পিতা-মাতার অনুগত এবং সে উদ্ধত, নাফরমান ছিল না।</p>
+<p class="en-trans">And dutiful to his parents, and he was not a disobedient tyrant</p>
+</div>
+<div class="verse" id="v15">
+<div class="verse-no">আয়াত ১৫</div>
+<p class="arabic" dir="rtl" lang="ar">وَسَلَٰمٌ عَلَيۡهِ يَوۡمَ وُلِدَ وَيَوۡمَ يَمُوتُ وَيَوۡمَ يُبۡعَثُ حَيّٗا</p>
+<p class="bn-trans">তার প্রতি শান্তি-যেদিন সে জন্মগ্রহণ করে এবং যেদিন মৃত্যুবরণ করবে এবং যেদিন জীবিতাবস্থায় পুনরুত্থিত হবে।</p>
+<p class="en-trans">And peace be upon him the day he was born and the day he dies and the day he is raised alive</p>
+</div>
+<div class="verse" id="v16">
+<div class="verse-no">আয়াত ১৬</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱذۡكُرۡ فِي ٱلۡكِتَٰبِ مَرۡيَمَ إِذِ ٱنتَبَذَتۡ مِنۡ أَهۡلِهَا مَكَانٗا شَرۡقِيّٗا</p>
+<p class="bn-trans">এই কিতাবে মারইয়ামের কথা বর্ণনা করুন, যখন সে তার পরিবারের লোকজন থেকে পৃথক হয়ে পূর্বদিকে এক স্থানে আশ্রয় নিল।</p>
+<p class="en-trans">And mention, [O Muhammad], in the Book [the story of] Mary, when she withdrew from her family to a place toward the east</p>
+</div>
+<div class="verse" id="v17">
+<div class="verse-no">আয়াত ১৭</div>
+<p class="arabic" dir="rtl" lang="ar">فَٱتَّخَذَتۡ مِن دُونِهِمۡ حِجَابٗا فَأَرۡسَلۡنَآ إِلَيۡهَا رُوحَنَا فَتَمَثَّلَ لَهَا بَشَرٗا سَوِيّٗا</p>
+<p class="bn-trans">অতঃপর তাদের থেকে নিজেকে আড়াল করার জন্যে সে পর্দা করলো। অতঃপর আমি তার কাছে আমার রূহ প্রেরণ করলাম, সে তার নিকট পুর্ণ মানবাকৃতিতে আত্নপ্রকাশ করল।</p>
+<p class="en-trans">And she took, in seclusion from them, a screen. Then We sent to her Our Angel, and he represented himself to her as a well-proportioned man</p>
+</div>
+<div class="verse" id="v18">
+<div class="verse-no">আয়াত ১৮</div>
+<p class="arabic" dir="rtl" lang="ar">قَالَتۡ إِنِّيٓ أَعُوذُ بِٱلرَّحۡمَٰنِ مِنكَ إِن كُنتَ تَقِيّٗا</p>
+<p class="bn-trans">মারইয়াম বললঃ আমি তোমা থেকে দয়াময়ের আশ্রয় প্রার্থনা করি যদি তুমি আল্লাহভীরু হও।</p>
+<p class="en-trans">She said, &quot;Indeed, I seek refuge in the Most Merciful from you, [so leave me], if you should be fearing of Allah</p>
+</div>
+<div class="verse" id="v19">
+<div class="verse-no">আয়াত ১৯</div>
+<p class="arabic" dir="rtl" lang="ar">قَالَ إِنَّمَآ أَنَا۠ رَسُولُ رَبِّكِ لِأَهَبَ لَكِ غُلَٰمٗا زَكِيّٗا</p>
+<p class="bn-trans">সে বললঃ আমি তো শুধু তোমার পালনকর্তা প্রেরিত, যাতে তোমাকে এক পবিত্র পুত্র দান করে যাব।</p>
+<p class="en-trans">He said, &quot;I am only the messenger of your Lord to give you [news of] a pure boy</p>
+</div>
+<div class="verse" id="v20">
+<div class="verse-no">আয়াত ২০</div>
+<p class="arabic" dir="rtl" lang="ar">قَالَتۡ أَنَّىٰ يَكُونُ لِي غُلَٰمٞ وَلَمۡ يَمۡسَسۡنِي بَشَرٞ وَلَمۡ أَكُ بَغِيّٗا</p>
+<p class="bn-trans">মরিইয়াম বললঃ কিরূপে আমার পুত্র হবে, যখন কোন মানব আমাকে স্পর্শ করেনি এবং আমি ব্যভিচারিণীও কখনও ছিলাম না</p>
+<p class="en-trans">She said, &quot;How can I have a boy while no man has touched me and I have not been unchaste</p>
+</div>
+<div class="verse" id="v21">
+<div class="verse-no">আয়াত ২১</div>
+<p class="arabic" dir="rtl" lang="ar">قَالَ كَذَٰلِكِ قَالَ رَبُّكِ هُوَ عَلَيَّ هَيِّنٞۖ وَلِنَجۡعَلَهُۥٓ ءَايَةٗ لِّلنَّاسِ وَرَحۡمَةٗ مِّنَّاۚ وَكَانَ أَمۡرٗا مَّقۡضِيّٗا</p>
+<p class="bn-trans">সে বললঃ এমনিতেই হবে। তোমার পালনকর্তা বলেছেন, এটা আমার জন্যে সহজ সাধ্য এবং আমি তাকে মানুষের জন্যে একটি নিদর্শন ও আমার পক্ষ থেকে অনুগ্রহ স্বরূপ করতে চাই। এটা তো এক স্থিরীকৃত ব্যাপার।</p>
+<p class="en-trans">He said, &quot;Thus [it will be]; your Lord says, &#x27;It is easy for Me, and We will make him a sign to the people and a mercy from Us. And it is a matter [already] decreed</p>
+</div>
+<div class="verse" id="v22">
+<div class="verse-no">আয়াত ২২</div>
+<p class="arabic" dir="rtl" lang="ar">۞فَحَمَلَتۡهُ فَٱنتَبَذَتۡ بِهِۦ مَكَانٗا قَصِيّٗا</p>
+<p class="bn-trans">অতঃপর তিনি গর্ভে সন্তান ধারণ করলেন এবং তৎসহ এক দূরবর্তী স্থানে চলে গেলেন।</p>
+<p class="en-trans">So she conceived him, and she withdrew with him to a remote place</p>
+</div>
+<div class="verse" id="v23">
+<div class="verse-no">আয়াত ২৩</div>
+<p class="arabic" dir="rtl" lang="ar">فَأَجَآءَهَا ٱلۡمَخَاضُ إِلَىٰ جِذۡعِ ٱلنَّخۡلَةِ قَالَتۡ يَٰلَيۡتَنِي مِتُّ قَبۡلَ هَٰذَا وَكُنتُ نَسۡيٗا مَّنسِيّٗا</p>
+<p class="bn-trans">প্রসব বেদনা তাঁকে এক খেজুর বৃক্ষ-মূলে আশ্রয় নিতে বাধ্য করল। তিনি বললেনঃ হায়, আমি যদি কোনরূপে এর পূর্বে মরে যেতাম এবং মানুষের স্মৃতি থেকে বিলুপ্ত হয়ে, যেতাম</p>
+<p class="en-trans">And the pains of childbirth drove her to the trunk of a palm tree. She said, &quot;Oh, I wish I had died before this and was in oblivion, forgotten</p>
+</div>
+<div class="verse" id="v24">
+<div class="verse-no">আয়াত ২৪</div>
+<p class="arabic" dir="rtl" lang="ar">فَنَادَىٰهَا مِن تَحۡتِهَآ أَلَّا تَحۡزَنِي قَدۡ جَعَلَ رَبُّكِ تَحۡتَكِ سَرِيّٗا</p>
+<p class="bn-trans">অতঃপর ফেরেশতা তাকে নিম্নদিক থেকে আওয়ায দিলেন যে, তুমি দুঃখ করো না। তোমার পালনকর্তা তোমার পায়ের তলায় একটি নহর জারি করেছেন।</p>
+<p class="en-trans">But he called her from below her, &quot;Do not grieve; your Lord has provided beneath you a stream</p>
+</div>
+<div class="verse" id="v25">
+<div class="verse-no">আয়াত ২৫</div>
+<p class="arabic" dir="rtl" lang="ar">وَهُزِّيٓ إِلَيۡكِ بِجِذۡعِ ٱلنَّخۡلَةِ تُسَٰقِطۡ عَلَيۡكِ رُطَبٗا جَنِيّٗا</p>
+<p class="bn-trans">আর তুমি নিজের দিকে খেজুর গাছের কান্ডে নাড়া দাও, তা থেকে তোমার উপর সুপক্ক খেজুর পতিত হবে।</p>
+<p class="en-trans">And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates</p>
+</div>
+<div class="verse" id="v26">
+<div class="verse-no">আয়াত ২৬</div>
+<p class="arabic" dir="rtl" lang="ar">فَكُلِي وَٱشۡرَبِي وَقَرِّي عَيۡنٗاۖ فَإِمَّا تَرَيِنَّ مِنَ ٱلۡبَشَرِ أَحَدٗا فَقُولِيٓ إِنِّي نَذَرۡتُ لِلرَّحۡمَٰنِ صَوۡمٗا فَلَنۡ أُكَلِّمَ ٱلۡيَوۡمَ إِنسِيّٗا</p>
+<p class="bn-trans">যখন আহার কর, পান কর এবং চক্ষু শীতল কর। যদি মানুষের মধ্যে কাউকে তুমি দেখ, তবে বলে দিওঃ আমি আল্লাহর উদ্দেশে রোযা মানত করছি। সুতরাং আজ আমি কিছুতেই কোন মানুষের সাথে কথা বলব না।</p>
+<p class="en-trans">So eat and drink and be contented. And if you see from among humanity anyone, say, &#x27;Indeed, I have vowed to the Most Merciful abstention, so I will not speak today to [any] man</p>
+</div>
+<div class="verse" id="v27">
+<div class="verse-no">আয়াত ২৭</div>
+<p class="arabic" dir="rtl" lang="ar">فَأَتَتۡ بِهِۦ قَوۡمَهَا تَحۡمِلُهُۥۖ قَالُواْ يَٰمَرۡيَمُ لَقَدۡ جِئۡتِ شَيۡـٔٗا فَرِيّٗا</p>
+<p class="bn-trans">অতঃপর তিনি সন্তানকে নিয়ে তার সম্প্রদায়ের কাছে উপস্থিত হলেন। তারা বললঃ হে মারইয়াম, তুমি একটি অঘটন ঘটিয়ে বসেছ।</p>
+<p class="en-trans">Then she brought him to her people, carrying him. They said, &quot;O Mary, you have certainly done a thing unprecedented</p>
+</div>
+<div class="verse" id="v28">
+<div class="verse-no">আয়াত ২৮</div>
+<p class="arabic" dir="rtl" lang="ar">يَـٰٓأُخۡتَ هَٰرُونَ مَا كَانَ أَبُوكِ ٱمۡرَأَ سَوۡءٖ وَمَا كَانَتۡ أُمُّكِ بَغِيّٗا</p>
+<p class="bn-trans">হে হারূণ-ভাগিনী, তোমার পিতা অসৎ ব্যক্তি ছিলেন না এবং তোমার মাতাও ছিল না ব্যভিচারিনী।</p>
+<p class="en-trans">O sister of Aaron, your father was not a man of evil, nor was your mother unchaste</p>
+</div>
+<div class="verse" id="v29">
+<div class="verse-no">আয়াত ২৯</div>
+<p class="arabic" dir="rtl" lang="ar">فَأَشَارَتۡ إِلَيۡهِۖ قَالُواْ كَيۡفَ نُكَلِّمُ مَن كَانَ فِي ٱلۡمَهۡدِ صَبِيّٗا</p>
+<p class="bn-trans">অতঃপর তিনি হাতে সন্তানের দিকে ইঙ্গিত করলেন। তারা বললঃ যে কোলের শিশু তার সাথে আমরা কেমন করে কথা বলব</p>
+<p class="en-trans">So she pointed to him. They said, &quot;How can we speak to one who is in the cradle a child</p>
+</div>
+<div class="verse" id="v30">
+<div class="verse-no">আয়াত ৩০</div>
+<p class="arabic" dir="rtl" lang="ar">قَالَ إِنِّي عَبۡدُ ٱللَّهِ ءَاتَىٰنِيَ ٱلۡكِتَٰبَ وَجَعَلَنِي نَبِيّٗا</p>
+<p class="bn-trans">সন্তান বললঃ আমি তো আল্লাহর দাস। তিনি আমাকে কিতাব দিয়েছেন এবং আমাকে নবী করেছেন।</p>
+<p class="en-trans">[Jesus] said, &quot;Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet</p>
+</div>
+<div class="verse" id="v31">
+<div class="verse-no">আয়াত ৩১</div>
+<p class="arabic" dir="rtl" lang="ar">وَجَعَلَنِي مُبَارَكًا أَيۡنَ مَا كُنتُ وَأَوۡصَٰنِي بِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ مَا دُمۡتُ حَيّٗا</p>
+<p class="bn-trans">আমি যেখানেই থাকি, তিনি আমাকে বরকতময় করেছেন। তিনি আমাকে নির্দেশ দিয়েছেন, যতদিন জীবিত থাকি, ততদিন নামায ও যাকাত আদায় করতে।</p>
+<p class="en-trans">And He has made me blessed wherever I am and has enjoined upon me prayer and zakah as long as I remain alive</p>
+</div>
+<div class="verse" id="v32">
+<div class="verse-no">আয়াত ৩২</div>
+<p class="arabic" dir="rtl" lang="ar">وَبَرَّۢا بِوَٰلِدَتِي وَلَمۡ يَجۡعَلۡنِي جَبَّارٗا شَقِيّٗا</p>
+<p class="bn-trans">এবং জননীর অনুগত থাকতে এবং আমাকে তিনি উদ্ধত ও হতভাগ্য করেননি।</p>
+<p class="en-trans">And [made me] dutiful to my mother, and He has not made me a wretched tyrant</p>
+</div>
+<div class="verse" id="v33">
+<div class="verse-no">আয়াত ৩৩</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱلسَّلَٰمُ عَلَيَّ يَوۡمَ وُلِدتُّ وَيَوۡمَ أَمُوتُ وَيَوۡمَ أُبۡعَثُ حَيّٗا</p>
+<p class="bn-trans">আমার প্রতি সালাম যেদিন আমি জন্মগ্রহণ করেছি, যেদিন মৃত্যুবরণ করব এবং যেদিন পুনরুজ্জীবিত হয়ে উত্থিত হব।</p>
+<p class="en-trans">And peace is on me the day I was born and the day I will die and the day I am raised alive</p>
+</div>
+<div class="verse" id="v34">
+<div class="verse-no">আয়াত ৩৪</div>
+<p class="arabic" dir="rtl" lang="ar">ذَٰلِكَ عِيسَى ٱبۡنُ مَرۡيَمَۖ قَوۡلَ ٱلۡحَقِّ ٱلَّذِي فِيهِ يَمۡتَرُونَ</p>
+<p class="bn-trans">এই মারইয়ামের পুত্র ঈসা। সত্যকথা, যে সম্পর্কে লোকেরা বিতর্ক করে।</p>
+<p class="en-trans">That is Jesus, the son of Mary - the word of truth about which they are in dispute</p>
+</div>
+<div class="verse" id="v35">
+<div class="verse-no">আয়াত ৩৫</div>
+<p class="arabic" dir="rtl" lang="ar">مَا كَانَ لِلَّهِ أَن يَتَّخِذَ مِن وَلَدٖۖ سُبۡحَٰنَهُۥٓۚ إِذَا قَضَىٰٓ أَمۡرٗا فَإِنَّمَا يَقُولُ لَهُۥ كُن فَيَكُونُ</p>
+<p class="bn-trans">আল্লাহ এমন নন যে, সন্তান গ্রহণ করবেন, তিনি পবিত্র ও মহিমাময় সত্তা, তিনি যখন কোন কাজ করা সিদ্ধান্ত করেন, তখন একথাই বলেনঃ হও এবং তা হয়ে যায়।</p>
+<p class="en-trans">It is not [befitting] for Allah to take a son; exalted is He! When He decrees an affair, He only says to it, &quot;Be,&quot; and it is</p>
+</div>
+<div class="verse" id="v36">
+<div class="verse-no">আয়াত ৩৬</div>
+<p class="arabic" dir="rtl" lang="ar">وَإِنَّ ٱللَّهَ رَبِّي وَرَبُّكُمۡ فَٱعۡبُدُوهُۚ هَٰذَا صِرَٰطٞ مُّسۡتَقِيمٞ</p>
+<p class="bn-trans">তিনি আরও বললেনঃ নিশ্চয় আল্লাহ আমার পালনকর্তা ও তোমাদের পালনকর্তা। অতএব, তোমরা তার এবাদত কর। এটা সরল পথ।</p>
+<p class="en-trans">[Jesus said], &quot;And indeed, Allah is my Lord and your Lord, so worship Him. That is a straight path</p>
+</div>
+<div class="verse" id="v37">
+<div class="verse-no">আয়াত ৩৭</div>
+<p class="arabic" dir="rtl" lang="ar">فَٱخۡتَلَفَ ٱلۡأَحۡزَابُ مِنۢ بَيۡنِهِمۡۖ فَوَيۡلٞ لِّلَّذِينَ كَفَرُواْ مِن مَّشۡهَدِ يَوۡمٍ عَظِيمٍ</p>
+<p class="bn-trans">অতঃপর তাদের মধ্যে দলগুলো পৃথক পৃথক পথ অবলম্বন করল। সুতরাং মহাদিবস আগমনকালে কাফেরদের জন্যে ধবংস।</p>
+<p class="en-trans">Then the factions differed [concerning Jesus] from among them, so woe to those who disbelieved - from the scene of a tremendous Day</p>
+</div>
+<div class="verse" id="v38">
+<div class="verse-no">আয়াত ৩৮</div>
+<p class="arabic" dir="rtl" lang="ar">أَسۡمِعۡ بِهِمۡ وَأَبۡصِرۡ يَوۡمَ يَأۡتُونَنَا لَٰكِنِ ٱلظَّـٰلِمُونَ ٱلۡيَوۡمَ فِي ضَلَٰلٖ مُّبِينٖ</p>
+<p class="bn-trans">সেদিন তারা কি চমৎকার শুনবে এবং দেখবে, যেদিন তারা আমার কাছে আগমন করবে। কিন্তু আজ জালেমরা প্রকাশ্য বিভ্রান্তিতে রয়েছে।</p>
+<p class="en-trans">How [clearly] they will hear and see the Day they come to Us, but the wrongdoers today are in clear error</p>
+</div>
+<div class="verse" id="v39">
+<div class="verse-no">আয়াত ৩৯</div>
+<p class="arabic" dir="rtl" lang="ar">وَأَنذِرۡهُمۡ يَوۡمَ ٱلۡحَسۡرَةِ إِذۡ قُضِيَ ٱلۡأَمۡرُ وَهُمۡ فِي غَفۡلَةٖ وَهُمۡ لَا يُؤۡمِنُونَ</p>
+<p class="bn-trans">আপনি তাদেরকে পরিতাপের দিবস সম্পর্কে হুশিয়ার করে দিন যখন সব ব্যাপারের মীমাংসা হয়ে যাবে। এখন তারা অনবধানতায় আছে এবং তারা বিশ্বাস স্থাপন করছে না।</p>
+<p class="en-trans">And warn them, [O Muhammad], of the Day of Regret, when the matter will be concluded; and [yet], they are in [a state of] heedlessness, and they do not believe</p>
+</div>
+<div class="verse" id="v40">
+<div class="verse-no">আয়াত ৪০</div>
+<p class="arabic" dir="rtl" lang="ar">إِنَّا نَحۡنُ نَرِثُ ٱلۡأَرۡضَ وَمَنۡ عَلَيۡهَا وَإِلَيۡنَا يُرۡجَعُونَ</p>
+<p class="bn-trans">আমিই চুড়ান্ত মালিকানার অধিকারী হব পৃথিবীর এবং তার উপর যারা আছে তাদের এবং আমারই কাছে তারা প্রত্যাবর্তিত হবে।</p>
+<p class="en-trans">Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned</p>
+</div>
+<div class="verse" id="v41">
+<div class="verse-no">আয়াত ৪১</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱذۡكُرۡ فِي ٱلۡكِتَٰبِ إِبۡرَٰهِيمَۚ إِنَّهُۥ كَانَ صِدِّيقٗا نَّبِيًّا</p>
+<p class="bn-trans">আপনি এই কিতাবে ইব্রাহীমের কথা বর্ণনা করুন। নিশ্চয় তিনি ছিলেন সত্যবাদী, নবী।</p>
+<p class="en-trans">And mention in the Book [the story of] Abraham. Indeed, he was a man of truth and a prophet</p>
+</div>
+<div class="verse" id="v42">
+<div class="verse-no">আয়াত ৪২</div>
+<p class="arabic" dir="rtl" lang="ar">إِذۡ قَالَ لِأَبِيهِ يَـٰٓأَبَتِ لِمَ تَعۡبُدُ مَا لَا يَسۡمَعُ وَلَا يُبۡصِرُ وَلَا يُغۡنِي عَنكَ شَيۡـٔٗا</p>
+<p class="bn-trans">যখন তিনি তার পিতাকে বললেনঃ হে আমার পিতা, যে শোনে না, দেখে না এবং তোমার কোন উপকারে আসে না, তার এবাদত কেন কর</p>
+<p class="en-trans">[Mention] when he said to his father, &quot;O my father, why do you worship that which does not hear and does not see and will not benefit you at all</p>
+</div>
+<div class="verse" id="v43">
+<div class="verse-no">আয়াত ৪৩</div>
+<p class="arabic" dir="rtl" lang="ar">يَـٰٓأَبَتِ إِنِّي قَدۡ جَآءَنِي مِنَ ٱلۡعِلۡمِ مَا لَمۡ يَأۡتِكَ فَٱتَّبِعۡنِيٓ أَهۡدِكَ صِرَٰطٗا سَوِيّٗا</p>
+<p class="bn-trans">হে আমার পিতা, আমার কাছে এমন জ্ঞান এসেছে; যা তোমার কাছে আসেনি, সুতরাং আমার অনুসরণ কর, আমি তোমাকে সরল পথ দেখাব।</p>
+<p class="en-trans">O my father, indeed there has come to me of knowledge that which has not come to you, so follow me; I will guide you to an even path</p>
+</div>
+<div class="verse" id="v44">
+<div class="verse-no">আয়াত ৪৪</div>
+<p class="arabic" dir="rtl" lang="ar">يَـٰٓأَبَتِ لَا تَعۡبُدِ ٱلشَّيۡطَٰنَۖ إِنَّ ٱلشَّيۡطَٰنَ كَانَ لِلرَّحۡمَٰنِ عَصِيّٗا</p>
+<p class="bn-trans">হে আমার পিতা, শয়তানের এবাদত করো না। নিশ্চয় শয়তান দয়াময়ের অবাধ্য।</p>
+<p class="en-trans">O my father, do not worship Satan. Indeed Satan has ever been, to the Most Merciful, disobedient</p>
+</div>
+<div class="verse" id="v45">
+<div class="verse-no">আয়াত ৪৫</div>
+<p class="arabic" dir="rtl" lang="ar">يَـٰٓأَبَتِ إِنِّيٓ أَخَافُ أَن يَمَسَّكَ عَذَابٞ مِّنَ ٱلرَّحۡمَٰنِ فَتَكُونَ لِلشَّيۡطَٰنِ وَلِيّٗا</p>
+<p class="bn-trans">হে আমার পিতা, আমি আশঙ্কা করি, দয়াময়ের একটি আযাব তোমাকে স্পর্শ করবে, অতঃপর তুমি শয়তানের সঙ্গী হয়ে যাবে।</p>
+<p class="en-trans">O my father, indeed I fear that there will touch you a punishment from the Most Merciful so you would be to Satan a companion [in Hellfire]</p>
+</div>
+<div class="verse" id="v46">
+<div class="verse-no">আয়াত ৪৬</div>
+<p class="arabic" dir="rtl" lang="ar">قَالَ أَرَاغِبٌ أَنتَ عَنۡ ءَالِهَتِي يَـٰٓإِبۡرَٰهِيمُۖ لَئِن لَّمۡ تَنتَهِ لَأَرۡجُمَنَّكَۖ وَٱهۡجُرۡنِي مَلِيّٗا</p>
+<p class="bn-trans">পিতা বললঃ যে ইব্রাহীম, তুমি কি আমার উপাস্যদের থেকে মুখ ফিরিয়ে নিচ্ছ? যদি তুমি বিরত না হও, আমি অবশ্যই প্রস্তরাঘাতে তোমার প্রাণনাশ করব। তুমি চিরতরে আমার কাছ থেকে দূর হয়ে যাও।</p>
+<p class="en-trans">[His father] said, &quot;Have you no desire for my gods, O Abraham? If you do not desist, I will surely stone you, so avoid me a prolonged time</p>
+</div>
+<div class="verse" id="v47">
+<div class="verse-no">আয়াত ৪৭</div>
+<p class="arabic" dir="rtl" lang="ar">قَالَ سَلَٰمٌ عَلَيۡكَۖ سَأَسۡتَغۡفِرُ لَكَ رَبِّيٓۖ إِنَّهُۥ كَانَ بِي حَفِيّٗا</p>
+<p class="bn-trans">ইব্রাহীম বললেনঃ তোমার উপর শান্তি হোক, আমি আমার পালনকর্তার কাছে তোমার জন্যে ক্ষমা প্রার্থনা করব। নিশ্চয় তিনি আমার প্রতি মেহেরবান।</p>
+<p class="en-trans">[Abraham] said, &quot;Peace will be upon you. I will ask forgiveness for you of my Lord. Indeed, He is ever gracious to me</p>
+</div>
+<div class="verse" id="v48">
+<div class="verse-no">আয়াত ৪৮</div>
+<p class="arabic" dir="rtl" lang="ar">وَأَعۡتَزِلُكُمۡ وَمَا تَدۡعُونَ مِن دُونِ ٱللَّهِ وَأَدۡعُواْ رَبِّي عَسَىٰٓ أَلَّآ أَكُونَ بِدُعَآءِ رَبِّي شَقِيّٗا</p>
+<p class="bn-trans">আমি পরিত্যাগ করছি তোমাদেরকে এবং তোমরা আল্লাহ ব্যতীত যাদের এবাদত কর তাদেরকে; আমি আমার পালনকর্তার এবাদত করব। আশা করি, আমার পালনকর্তার এবাদত করে আমি বঞ্চিত হব না।</p>
+<p class="en-trans">And I will leave you and those you invoke other than Allah and will invoke my Lord. I expect that I will not be in invocation to my Lord unhappy</p>
+</div>
+<div class="verse" id="v49">
+<div class="verse-no">আয়াত ৪৯</div>
+<p class="arabic" dir="rtl" lang="ar">فَلَمَّا ٱعۡتَزَلَهُمۡ وَمَا يَعۡبُدُونَ مِن دُونِ ٱللَّهِ وَهَبۡنَا لَهُۥٓ إِسۡحَٰقَ وَيَعۡقُوبَۖ وَكُلّٗا جَعَلۡنَا نَبِيّٗا</p>
+<p class="bn-trans">অতঃপর তিনি যখন তাদেরকে এবং তার আল্লাহ ব্যতীত যাদের এবাদত করত, তাদের সবাইকে পরিত্যাগ করলেন, তখন আমি তাকে দান করলাম ইসহাক ও ইয়াকুব এবং প্রত্যেককে নবী করলাম।</p>
+<p class="en-trans">So when he had left them and those they worshipped other than Allah, We gave him Isaac and Jacob, and each [of them] We made a prophet</p>
+</div>
+<div class="verse" id="v50">
+<div class="verse-no">আয়াত ৫০</div>
+<p class="arabic" dir="rtl" lang="ar">وَوَهَبۡنَا لَهُم مِّن رَّحۡمَتِنَا وَجَعَلۡنَا لَهُمۡ لِسَانَ صِدۡقٍ عَلِيّٗا</p>
+<p class="bn-trans">আমি তাদেরকে দান করলাম আমার অনুগ্রহ এবং তাদেরকে দিলাম সমুচ্চ সুখ্যাতি।</p>
+<p class="en-trans">And We gave them of Our mercy, and we made for them a reputation of high honor</p>
+</div>
+<div class="verse" id="v51">
+<div class="verse-no">আয়াত ৫১</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱذۡكُرۡ فِي ٱلۡكِتَٰبِ مُوسَىٰٓۚ إِنَّهُۥ كَانَ مُخۡلَصٗا وَكَانَ رَسُولٗا نَّبِيّٗا</p>
+<p class="bn-trans">এই কিতাবে মূসার কথা বর্ণনা করুন, তিনি ছিলেন মনোনীত এবং তিনি ছিলেন রাসূল, নবী।</p>
+<p class="en-trans">And mention in the Book, Moses. Indeed, he was chosen, and he was a messenger and a prophet</p>
+</div>
+<div class="verse" id="v52">
+<div class="verse-no">আয়াত ৫২</div>
+<p class="arabic" dir="rtl" lang="ar">وَنَٰدَيۡنَٰهُ مِن جَانِبِ ٱلطُّورِ ٱلۡأَيۡمَنِ وَقَرَّبۡنَٰهُ نَجِيّٗا</p>
+<p class="bn-trans">আমি তাকে আহবান করলাম তূর পাহাড়ের ডান দিক থেকে এবং গুঢ়তত্ত্ব আলোচনার উদ্দেশে তাকে নিকটবর্তী করলাম।</p>
+<p class="en-trans">And We called him from the side of the mount at [his] right and brought him near, confiding [to him]</p>
+</div>
+<div class="verse" id="v53">
+<div class="verse-no">আয়াত ৫৩</div>
+<p class="arabic" dir="rtl" lang="ar">وَوَهَبۡنَا لَهُۥ مِن رَّحۡمَتِنَآ أَخَاهُ هَٰرُونَ نَبِيّٗا</p>
+<p class="bn-trans">আমি নিজ অনুগ্রহে তাঁকে দান করলাম তাঁর ভাই হারুনকে নবীরূপে।</p>
+<p class="en-trans">And We gave him out of Our mercy his brother Aaron as a prophet</p>
+</div>
+<div class="verse" id="v54">
+<div class="verse-no">আয়াত ৫৪</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱذۡكُرۡ فِي ٱلۡكِتَٰبِ إِسۡمَٰعِيلَۚ إِنَّهُۥ كَانَ صَادِقَ ٱلۡوَعۡدِ وَكَانَ رَسُولٗا نَّبِيّٗا</p>
+<p class="bn-trans">এই কিতাবে ইসমাঈলের কথা বর্ণনা করুন, তিনি প্রতিশ্রুতি পালনে সত্যাশ্রয়ী এবং তিনি ছিলেন রসূল, নবী।</p>
+<p class="en-trans">And mention in the Book, Ishmael. Indeed, he was true to his promise, and he was a messenger and a prophet</p>
+</div>
+<div class="verse" id="v55">
+<div class="verse-no">আয়াত ৫৫</div>
+<p class="arabic" dir="rtl" lang="ar">وَكَانَ يَأۡمُرُ أَهۡلَهُۥ بِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ وَكَانَ عِندَ رَبِّهِۦ مَرۡضِيّٗا</p>
+<p class="bn-trans">তিনি তাঁর পরিবারবর্গকে নামায ও যাকাত আদায়ের নির্দেশ দিতেন এবং তিনি তাঁর পালনকর্তার কাছে পছন্দনীয় ছিলেন।</p>
+<p class="en-trans">And he used to enjoin on his people prayer and zakah and was to his Lord pleasing</p>
+</div>
+<div class="verse" id="v56">
+<div class="verse-no">আয়াত ৫৬</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱذۡكُرۡ فِي ٱلۡكِتَٰبِ إِدۡرِيسَۚ إِنَّهُۥ كَانَ صِدِّيقٗا نَّبِيّٗا</p>
+<p class="bn-trans">এই কিতাবে ইদ্রীসের কথা আলোচনা করুন, তিনি ছিলেন সত্যবাদী নবী।</p>
+<p class="en-trans">And mention in the Book, Idrees. Indeed, he was a man of truth and a prophet</p>
+</div>
+<div class="verse" id="v57">
+<div class="verse-no">আয়াত ৫৭</div>
+<p class="arabic" dir="rtl" lang="ar">وَرَفَعۡنَٰهُ مَكَانًا عَلِيًّا</p>
+<p class="bn-trans">আমি তাকে উচ্চে উন্নীত করেছিলাম।</p>
+<p class="en-trans">And We raised him to a high station</p>
+</div>
+<div class="verse" id="v58">
+<div class="verse-no">আয়াত ৫৮</div>
+<p class="arabic" dir="rtl" lang="ar">أُوْلَـٰٓئِكَ ٱلَّذِينَ أَنۡعَمَ ٱللَّهُ عَلَيۡهِم مِّنَ ٱلنَّبِيِّـۧنَ مِن ذُرِّيَّةِ ءَادَمَ وَمِمَّنۡ حَمَلۡنَا مَعَ نُوحٖ وَمِن ذُرِّيَّةِ إِبۡرَٰهِيمَ وَإِسۡرَـٰٓءِيلَ وَمِمَّنۡ هَدَيۡنَا وَٱجۡتَبَيۡنَآۚ إِذَا تُتۡلَىٰ عَلَيۡهِمۡ ءَايَٰتُ ٱلرَّحۡمَٰنِ خَرُّواْۤ سُجَّدٗاۤ وَبُكِيّٗا۩</p>
+<p class="bn-trans">এরাই তারা-নবীগণের মধ্য থেকে যাদেরকে আল্লাহ তা’আলা নেয়ামত দান করেছেন। এরা আদমের বংশধর এবং যাদেরকে আমি নূহের সাথে নৌকায় আরোহন করিয়েছিলাম, তাদের বংশধর, এবং ইব্রাহীম ও ইসরাঈলের বংশধর এবং যাদেরকে আমি পথ প্রদর্শন করেছি ও মনোনীত করেছি, তাদের বংশোদ্ভূত। তাদের কাছে যখন দয়াময় আল্লাহর আয়াতসমূহ পাঠ করা হত, তখন তারা সেজদায় লুটিয়ে পড়ত এবং ক্রন্দন করত।</p>
+<p class="en-trans">Those were the ones upon whom Allah bestowed favor from among the prophets of the descendants of Adam and of those We carried [in the ship] with Noah, and of the descendants of Abraham and Israel, and of those whom We guided and chose. When the verses of the Most Merciful were recited to them, they fell in prostration and weeping</p>
+</div>
+<div class="verse" id="v59">
+<div class="verse-no">আয়াত ৫৯</div>
+<p class="arabic" dir="rtl" lang="ar">۞فَخَلَفَ مِنۢ بَعۡدِهِمۡ خَلۡفٌ أَضَاعُواْ ٱلصَّلَوٰةَ وَٱتَّبَعُواْ ٱلشَّهَوَٰتِۖ فَسَوۡفَ يَلۡقَوۡنَ غَيًّا</p>
+<p class="bn-trans">অতঃপর তাদের পরে এল অপদার্থ পরবর্তীরা। তারা নামায নষ্ট করল এবং কুপ্রবৃত্তির অনুবর্তী হল। সুতরাং তারা অচিরেই পথভ্রষ্টতা প্রত্যক্ষ করবে।</p>
+<p class="en-trans">But there came after them successors who neglected prayer and pursued desires; so they are going to meet evil</p>
+</div>
+<div class="verse" id="v60">
+<div class="verse-no">আয়াত ৬০</div>
+<p class="arabic" dir="rtl" lang="ar">إِلَّا مَن تَابَ وَءَامَنَ وَعَمِلَ صَٰلِحٗا فَأُوْلَـٰٓئِكَ يَدۡخُلُونَ ٱلۡجَنَّةَ وَلَا يُظۡلَمُونَ شَيۡـٔٗا</p>
+<p class="bn-trans">কিন্তু তারা ব্যতীত, যারা তওবা করেছে, বিশ্বাস স্থাপন করেছে। সুতরাং তারা জান্নাতে প্রবেশ করবে এবং তাদের উপর কোন জুলুম করা হবে না।</p>
+<p class="en-trans">Except those who repent, believe and do righteousness; for those will enter Paradise and will not be wronged at all</p>
+</div>
+<div class="verse" id="v61">
+<div class="verse-no">আয়াত ৬১</div>
+<p class="arabic" dir="rtl" lang="ar">جَنَّـٰتِ عَدۡنٍ ٱلَّتِي وَعَدَ ٱلرَّحۡمَٰنُ عِبَادَهُۥ بِٱلۡغَيۡبِۚ إِنَّهُۥ كَانَ وَعۡدُهُۥ مَأۡتِيّٗا</p>
+<p class="bn-trans">তাদের স্থায়ী বসবাস হবে যার ওয়াদা দয়াময় আল্লাহ তাঁর বান্দাদেরকে অদৃশ্যভাবে দিয়েছেন। অবশ্যই তাঁর ওয়াদার তারা পৌঁছাবে।</p>
+<p class="en-trans">[Therein are] gardens of perpetual residence which the Most Merciful has promised His servants in the unseen. Indeed, His promise has ever been coming</p>
+</div>
+<div class="verse" id="v62">
+<div class="verse-no">আয়াত ৬২</div>
+<p class="arabic" dir="rtl" lang="ar">لَّا يَسۡمَعُونَ فِيهَا لَغۡوًا إِلَّا سَلَٰمٗاۖ وَلَهُمۡ رِزۡقُهُمۡ فِيهَا بُكۡرَةٗ وَعَشِيّٗا</p>
+<p class="bn-trans">তারা সেখানে সালাম ব্যতীত কোন অসার কথাবার্তা শুনবে না এবং সেখানে সকাল-সন্ধ্যা তাদের জন্যে রুযী থাকবে।</p>
+<p class="en-trans">They will not hear therein any ill speech - only [greetings of] peace - and they will have their provision therein, morning and afternoon</p>
+</div>
+<div class="verse" id="v63">
+<div class="verse-no">আয়াত ৬৩</div>
+<p class="arabic" dir="rtl" lang="ar">تِلۡكَ ٱلۡجَنَّةُ ٱلَّتِي نُورِثُ مِنۡ عِبَادِنَا مَن كَانَ تَقِيّٗا</p>
+<p class="bn-trans">এটা ঐ জান্নাত যার অধিকারী করব আমার বান্দাদের মধ্যে পরহেযগারদেরকে।</p>
+<p class="en-trans">That is Paradise, which We give as inheritance to those of Our servants who were fearing of Allah</p>
+</div>
+<div class="verse" id="v64">
+<div class="verse-no">আয়াত ৬৪</div>
+<p class="arabic" dir="rtl" lang="ar">وَمَا نَتَنَزَّلُ إِلَّا بِأَمۡرِ رَبِّكَۖ لَهُۥ مَا بَيۡنَ أَيۡدِينَا وَمَا خَلۡفَنَا وَمَا بَيۡنَ ذَٰلِكَۚ وَمَا كَانَ رَبُّكَ نَسِيّٗا</p>
+<p class="bn-trans">(জিব্রাইল বললঃ) আমি আপনার পালনকর্তার আদেশ ব্যতীত অবতরণ করি না, যা আমাদের সামনে আছে, যা আমাদের পশ্চাতে আছে এবং যা এ দুই-এর মধ্যস্থলে আছে, সবই তাঁর এবং আপনার পালনকর্তা বিস্মৃত হওয়ার নন।</p>
+<p class="en-trans">[Gabriel said], &quot;And we [angels] descend not except by the order of your Lord. To Him belongs that before us and that behind us and what is in between. And never is your Lord forgetful</p>
+</div>
+<div class="verse" id="v65">
+<div class="verse-no">আয়াত ৬৫</div>
+<p class="arabic" dir="rtl" lang="ar">رَّبُّ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَمَا بَيۡنَهُمَا فَٱعۡبُدۡهُ وَٱصۡطَبِرۡ لِعِبَٰدَتِهِۦۚ هَلۡ تَعۡلَمُ لَهُۥ سَمِيّٗا</p>
+<p class="bn-trans">তিনি নভোমন্ডল, ভূমন্ডলে এতদুভয়ের মধ্যবর্তী সবার পালনকর্তা। সুতরাং তাঁরই বন্দেগী করুন এবং তাতে দৃঢ় থাকুন আপনি কি তাঁর সমনাম কাউকে জানেন</p>
+<p class="en-trans">Lord of the heavens and the earth and whatever is between them - so worship Him and have patience for His worship. Do you know of any similarity to Him</p>
+</div>
+<div class="verse" id="v66">
+<div class="verse-no">আয়াত ৬৬</div>
+<p class="arabic" dir="rtl" lang="ar">وَيَقُولُ ٱلۡإِنسَٰنُ أَءِذَا مَا مِتُّ لَسَوۡفَ أُخۡرَجُ حَيًّا</p>
+<p class="bn-trans">মানুষ বলেঃ আমার মৃত্যু হলে পর আমি কি জীবিত অবস্থায় পুনরুত্থিত হব</p>
+<p class="en-trans">And the disbeliever says, &quot;When I have died, am I going to be brought forth alive</p>
+</div>
+<div class="verse" id="v67">
+<div class="verse-no">আয়াত ৬৭</div>
+<p class="arabic" dir="rtl" lang="ar">أَوَلَا يَذۡكُرُ ٱلۡإِنسَٰنُ أَنَّا خَلَقۡنَٰهُ مِن قَبۡلُ وَلَمۡ يَكُ شَيۡـٔٗا</p>
+<p class="bn-trans">মানুষ কি স্মরণ করে না যে, আমি তাকে ইতি পূর্বে সৃষ্টি করেছি এবং সে তখন কিছুই ছিল না।</p>
+<p class="en-trans">Does man not remember that We created him before, while he was nothing</p>
+</div>
+<div class="verse" id="v68">
+<div class="verse-no">আয়াত ৬৮</div>
+<p class="arabic" dir="rtl" lang="ar">فَوَرَبِّكَ لَنَحۡشُرَنَّهُمۡ وَٱلشَّيَٰطِينَ ثُمَّ لَنُحۡضِرَنَّهُمۡ حَوۡلَ جَهَنَّمَ جِثِيّٗا</p>
+<p class="bn-trans">সুতরাং আপনার পালনকর্তার কসম, আমি অবশ্যই তাদেরকে এবং শয়তানদেরকে একত্রে সমবেত করব, অতঃপর অবশ্যই তাদেরকে নতজানু অবস্থায় জাহান্নামের চারপাশে উপস্থিত করব।</p>
+<p class="en-trans">So by your Lord, We will surely gather them and the devils; then We will bring them to be present around Hell upon their knees</p>
+</div>
+<div class="verse" id="v69">
+<div class="verse-no">আয়াত ৬৯</div>
+<p class="arabic" dir="rtl" lang="ar">ثُمَّ لَنَنزِعَنَّ مِن كُلِّ شِيعَةٍ أَيُّهُمۡ أَشَدُّ عَلَى ٱلرَّحۡمَٰنِ عِتِيّٗا</p>
+<p class="bn-trans">অতঃপর প্রত্যেক সম্প্রদায়ের মধ্যে যে দয়াময় আল্লাহর সর্বাধিক অবাধ্য আমি অবশ্যই তাকে পৃথক করে নেব।</p>
+<p class="en-trans">Then We will surely extract from every sect those of them who were worst against the Most Merciful in insolence</p>
+</div>
+<div class="verse" id="v70">
+<div class="verse-no">আয়াত ৭০</div>
+<p class="arabic" dir="rtl" lang="ar">ثُمَّ لَنَحۡنُ أَعۡلَمُ بِٱلَّذِينَ هُمۡ أَوۡلَىٰ بِهَا صِلِيّٗا</p>
+<p class="bn-trans">অতঃপর তাদের মধ্যে যারা জাহান্নামে প্রবেশের অধিক যোগ্য, আমি তাদের বিষয়ে ভালোভাবে জ্ঞাত আছি।</p>
+<p class="en-trans">Then, surely it is We who are most knowing of those most worthy of burning therein</p>
+</div>
+<div class="verse" id="v71">
+<div class="verse-no">আয়াত ৭১</div>
+<p class="arabic" dir="rtl" lang="ar">وَإِن مِّنكُمۡ إِلَّا وَارِدُهَاۚ كَانَ عَلَىٰ رَبِّكَ حَتۡمٗا مَّقۡضِيّٗا</p>
+<p class="bn-trans">তোমাদের মধ্যে এমন কেউ নেই যে তথায় পৌছবে না। এটা আপনার পালনকর্তার অনিবার্য ফায়সালা।</p>
+<p class="en-trans">And there is none of you except he will come to it. This is upon your Lord an inevitability decreed</p>
+</div>
+<div class="verse" id="v72">
+<div class="verse-no">আয়াত ৭২</div>
+<p class="arabic" dir="rtl" lang="ar">ثُمَّ نُنَجِّي ٱلَّذِينَ ٱتَّقَواْ وَّنَذَرُ ٱلظَّـٰلِمِينَ فِيهَا جِثِيّٗا</p>
+<p class="bn-trans">অতঃপর আমি পরহেযগারদেরকে উদ্ধার করব এবং জালেমদেরকে সেখানে নতজানু অবস্থায় ছেড়ে দেব।</p>
+<p class="en-trans">Then We will save those who feared Allah and leave the wrongdoers within it, on their knees</p>
+</div>
+<div class="verse" id="v73">
+<div class="verse-no">আয়াত ৭৩</div>
+<p class="arabic" dir="rtl" lang="ar">وَإِذَا تُتۡلَىٰ عَلَيۡهِمۡ ءَايَٰتُنَا بَيِّنَٰتٖ قَالَ ٱلَّذِينَ كَفَرُواْ لِلَّذِينَ ءَامَنُوٓاْ أَيُّ ٱلۡفَرِيقَيۡنِ خَيۡرٞ مَّقَامٗا وَأَحۡسَنُ نَدِيّٗا</p>
+<p class="bn-trans">যখন তাদের কাছে আমার সুস্পষ্ট আয়াতসমূহ তেলাওয়াত করা হয়, তখন কাফেররা মুমিনদেরকে বলেঃ দুই দলের মধ্যে কোনটি মর্তবায় শ্রেষ্ঠ এবং কার মজলিস উত্তম</p>
+<p class="en-trans">And when Our verses are recited to them as clear evidences, those who disbelieve say to those who believe, &quot;Which of [our] two parties is best in position and best in association</p>
+</div>
+<div class="verse" id="v74">
+<div class="verse-no">আয়াত ৭৪</div>
+<p class="arabic" dir="rtl" lang="ar">وَكَمۡ أَهۡلَكۡنَا قَبۡلَهُم مِّن قَرۡنٍ هُمۡ أَحۡسَنُ أَثَٰثٗا وَرِءۡيٗا</p>
+<p class="bn-trans">তাদের পূর্বে কত মানব গোষ্ঠীকে আমি বিনাশ করেছি, তারা তাদের চাইতে সম্পদে ও জাঁক-জমকে শ্রেষ্ঠ ছিল।</p>
+<p class="en-trans">And how many a generation have We destroyed before them who were better in possessions and [outward] appearance</p>
+</div>
+<div class="verse" id="v75">
+<div class="verse-no">আয়াত ৭৫</div>
+<p class="arabic" dir="rtl" lang="ar">قُلۡ مَن كَانَ فِي ٱلضَّلَٰلَةِ فَلۡيَمۡدُدۡ لَهُ ٱلرَّحۡمَٰنُ مَدًّاۚ حَتَّىٰٓ إِذَا رَأَوۡاْ مَا يُوعَدُونَ إِمَّا ٱلۡعَذَابَ وَإِمَّا ٱلسَّاعَةَ فَسَيَعۡلَمُونَ مَنۡ هُوَ شَرّٞ مَّكَانٗا وَأَضۡعَفُ جُندٗا</p>
+<p class="bn-trans">বলুন, যারা পথভ্রষ্টতায় আছে, দয়াময় আল্লাহ তাদেরকে যথেষ্ট অবকাশ দেবেন; এমনকি অবশেষে তারা প্রত্যক্ষ করবে যে বিষয়ে তাদেরকে ওয়াদা দেয়া হচ্ছে, তা আযাব হোক অথবা কেয়ামতই হোক। সুতরাং তখন তারা জানতে পারবে কে মর্তবায় নিকৃষ্ট ও দলবলে দূর্বল।</p>
+<p class="en-trans">Say, &quot;Whoever is in error - let the Most Merciful extend for him an extension [in wealth and time] until, when they see that which they were promised - either punishment [in this world] or the Hour [of resurrection] - they will come to know who is worst in position and weaker in soldiers</p>
+</div>
+<div class="verse" id="v76">
+<div class="verse-no">আয়াত ৭৬</div>
+<p class="arabic" dir="rtl" lang="ar">وَيَزِيدُ ٱللَّهُ ٱلَّذِينَ ٱهۡتَدَوۡاْ هُدٗىۗ وَٱلۡبَٰقِيَٰتُ ٱلصَّـٰلِحَٰتُ خَيۡرٌ عِندَ رَبِّكَ ثَوَابٗا وَخَيۡرٞ مَّرَدًّا</p>
+<p class="bn-trans">যারা সৎপথে চলে আল্লাহ তাদের পথপ্রাপ্তি বৃদ্ধি করেন এবং স্থায়ী সৎকর্মসমূহ তোমার পালনকর্তার কাছে সওয়াবের দিক দিয়ে শ্রেষ্ঠ এবং প্রতিদান হিসেবেও শ্রেষ্ট।</p>
+<p class="en-trans">And Allah increases those who were guided, in guidance, and the enduring good deeds are better to your Lord for reward and better for recourse</p>
+</div>
+<div class="verse" id="v77">
+<div class="verse-no">আয়াত ৭৭</div>
+<p class="arabic" dir="rtl" lang="ar">أَفَرَءَيۡتَ ٱلَّذِي كَفَرَ بِـَٔايَٰتِنَا وَقَالَ لَأُوتَيَنَّ مَالٗا وَوَلَدًا</p>
+<p class="bn-trans">আপনি কি তাকে লক্ষ্য করেছেন যে, আমার নিদর্শনাবলীতে বিশ্বাস করে না এবং বলেঃ আমাকে অর্থ-সম্পদ ও সন্তান-সন্ততি অবশ্যই দেয়া হবে।</p>
+<p class="en-trans">Then, have you seen he who disbelieved in Our verses and said, &quot;I will surely be given wealth and children [in the next life]</p>
+</div>
+<div class="verse" id="v78">
+<div class="verse-no">আয়াত ৭৮</div>
+<p class="arabic" dir="rtl" lang="ar">أَطَّلَعَ ٱلۡغَيۡبَ أَمِ ٱتَّخَذَ عِندَ ٱلرَّحۡمَٰنِ عَهۡدٗا</p>
+<p class="bn-trans">সে কি অদৃশ্য বিষয় জেনে ফেলেছে, অথবা দয়াময় আল্লাহর নিকট থেকে কোন প্রতিশ্রুতি প্রাপ্ত হয়েছে</p>
+<p class="en-trans">Has he looked into the unseen, or has he taken from the Most Merciful a promise</p>
+</div>
+<div class="verse" id="v79">
+<div class="verse-no">আয়াত ৭৯</div>
+<p class="arabic" dir="rtl" lang="ar">كَلَّاۚ سَنَكۡتُبُ مَا يَقُولُ وَنَمُدُّ لَهُۥ مِنَ ٱلۡعَذَابِ مَدّٗا</p>
+<p class="bn-trans">না, এটা ঠিক নয়। সে যা বলে আমি তা লিখে রাখব এবং তার শাস্তি দীর্ঘায়িত করতে থাকব।</p>
+<p class="en-trans">No! We will record what he says and extend for him from the punishment extensively</p>
+</div>
+<div class="verse" id="v80">
+<div class="verse-no">আয়াত ৮০</div>
+<p class="arabic" dir="rtl" lang="ar">وَنَرِثُهُۥ مَا يَقُولُ وَيَأۡتِينَا فَرۡدٗا</p>
+<p class="bn-trans">সে যা বলে, মৃত্যুর পর আমি তা নিয়ে নেব এবং সে আমার কাছে আসবে একাকী।</p>
+<p class="en-trans">And We will inherit him [in] what he mentions, and he will come to Us alone</p>
+</div>
+<div class="verse" id="v81">
+<div class="verse-no">আয়াত ৮১</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱتَّخَذُواْ مِن دُونِ ٱللَّهِ ءَالِهَةٗ لِّيَكُونُواْ لَهُمۡ عِزّٗا</p>
+<p class="bn-trans">তারা আল্লাহ ব্যতীত অন্যান্য ইলাহ গ্রহণ করেছে, যাতে তারা তাদের জন্যে সাহায্যকারী হয়।</p>
+<p class="en-trans">And they have taken besides Allah [false] deities that they would be for them [a source of] honor</p>
+</div>
+<div class="verse" id="v82">
+<div class="verse-no">আয়াত ৮২</div>
+<p class="arabic" dir="rtl" lang="ar">كَلَّاۚ سَيَكۡفُرُونَ بِعِبَادَتِهِمۡ وَيَكُونُونَ عَلَيۡهِمۡ ضِدًّا</p>
+<p class="bn-trans">কখনই নয়, তারা তাদের এবাদত অস্বীকার করবে এবং তাদের বিপক্ষে চলে যাবে।</p>
+<p class="en-trans">No! Those &quot;gods&quot; will deny their worship of them and will be against them opponents [on the Day of Judgement]</p>
+</div>
+<div class="verse" id="v83">
+<div class="verse-no">আয়াত ৮৩</div>
+<p class="arabic" dir="rtl" lang="ar">أَلَمۡ تَرَ أَنَّآ أَرۡسَلۡنَا ٱلشَّيَٰطِينَ عَلَى ٱلۡكَٰفِرِينَ تَؤُزُّهُمۡ أَزّٗا</p>
+<p class="bn-trans">আপনি কি লক্ষ্য করেননি যে, আমি কাফেরদের উপর শয়তানদেরকে ছেড়ে দিয়েছি। তারা তাদেরকে বিশেষভাবে (মন্দকর্মে) উৎসাহিত করে।</p>
+<p class="en-trans">Do you not see that We have sent the devils upon the disbelievers, inciting them to [evil] with [constant] incitement</p>
+</div>
+<div class="verse" id="v84">
+<div class="verse-no">আয়াত ৮৪</div>
+<p class="arabic" dir="rtl" lang="ar">فَلَا تَعۡجَلۡ عَلَيۡهِمۡۖ إِنَّمَا نَعُدُّ لَهُمۡ عَدّٗا</p>
+<p class="bn-trans">সুতরাং তাদের ব্যাপারে আপনি তাড়াহুড়া করবেন না। আমি তো তাদের গণনা পূর্ণ করছি মাত্র।</p>
+<p class="en-trans">So be not impatient over them. We only count out to them a [limited] number</p>
+</div>
+<div class="verse" id="v85">
+<div class="verse-no">আয়াত ৮৫</div>
+<p class="arabic" dir="rtl" lang="ar">يَوۡمَ نَحۡشُرُ ٱلۡمُتَّقِينَ إِلَى ٱلرَّحۡمَٰنِ وَفۡدٗا</p>
+<p class="bn-trans">সেদিন দয়াময়ের কাছে পরহেযগারদেরকে অতিথিরূপে সমবেত করব</p>
+<p class="en-trans">On the Day We will gather the righteous to the Most Merciful as a delegation</p>
+</div>
+<div class="verse" id="v86">
+<div class="verse-no">আয়াত ৮৬</div>
+<p class="arabic" dir="rtl" lang="ar">وَنَسُوقُ ٱلۡمُجۡرِمِينَ إِلَىٰ جَهَنَّمَ وِرۡدٗا</p>
+<p class="bn-trans">এবং অপরাধীদেরকে পিপাসার্ত অবস্থায় জাহান্নামের দিকে হাঁকিয়ে নিয়ে যাব।</p>
+<p class="en-trans">And will drive the criminals to Hell in thirst</p>
+</div>
+<div class="verse" id="v87">
+<div class="verse-no">আয়াত ৮৭</div>
+<p class="arabic" dir="rtl" lang="ar">لَّا يَمۡلِكُونَ ٱلشَّفَٰعَةَ إِلَّا مَنِ ٱتَّخَذَ عِندَ ٱلرَّحۡمَٰنِ عَهۡدٗا</p>
+<p class="bn-trans">যে দয়াময় আল্লাহর কাছ থেকে প্রতিশ্রুতি গ্রহণ করেছে, সে ব্যতীত আর কেউ সুপারিশ করার অধিকারী হবে না।</p>
+<p class="en-trans">None will have [power of] intercession except he who had taken from the Most Merciful a covenant</p>
+</div>
+<div class="verse" id="v88">
+<div class="verse-no">আয়াত ৮৮</div>
+<p class="arabic" dir="rtl" lang="ar">وَقَالُواْ ٱتَّخَذَ ٱلرَّحۡمَٰنُ وَلَدٗا</p>
+<p class="bn-trans">তারা বলেঃ দয়াময় আল্লাহ সন্তান গ্রহণ করেছেন।</p>
+<p class="en-trans">And they say, &quot;The Most Merciful has taken [for Himself] a son</p>
+</div>
+<div class="verse" id="v89">
+<div class="verse-no">আয়াত ৮৯</div>
+<p class="arabic" dir="rtl" lang="ar">لَّقَدۡ جِئۡتُمۡ شَيۡـًٔا إِدّٗا</p>
+<p class="bn-trans">নিশ্চয় তোমরা তো এক অদ্ভুত কান্ড করেছ।</p>
+<p class="en-trans">You have done an atrocious thing</p>
+</div>
+<div class="verse" id="v90">
+<div class="verse-no">আয়াত ৯০</div>
+<p class="arabic" dir="rtl" lang="ar">تَكَادُ ٱلسَّمَٰوَٰتُ يَتَفَطَّرۡنَ مِنۡهُ وَتَنشَقُّ ٱلۡأَرۡضُ وَتَخِرُّ ٱلۡجِبَالُ هَدًّا</p>
+<p class="bn-trans">হয় তো এর কারণেই এখনই নভোমন্ডল ফেটে পড়বে, পৃথিবী খন্ড-বিখন্ড হবে এবং পর্বতমালা চূর্ণ-বিচুর্ণ হবে।</p>
+<p class="en-trans">The heavens almost rupture therefrom and the earth splits open and the mountains collapse in devastation</p>
+</div>
+<div class="verse" id="v91">
+<div class="verse-no">আয়াত ৯১</div>
+<p class="arabic" dir="rtl" lang="ar">أَن دَعَوۡاْ لِلرَّحۡمَٰنِ وَلَدٗا</p>
+<p class="bn-trans">এ কারণে যে, তারা দয়াময় আল্লাহর জন্যে সন্তান আহবান করে।</p>
+<p class="en-trans">That they attribute to the Most Merciful a son</p>
+</div>
+<div class="verse" id="v92">
+<div class="verse-no">আয়াত ৯২</div>
+<p class="arabic" dir="rtl" lang="ar">وَمَا يَنۢبَغِي لِلرَّحۡمَٰنِ أَن يَتَّخِذَ وَلَدًا</p>
+<p class="bn-trans">অথচ সন্তান গ্রহণ করা দয়াময়ের জন্য শোভনীয় নয়।</p>
+<p class="en-trans">And it is not appropriate for the Most Merciful that He should take a son</p>
+</div>
+<div class="verse" id="v93">
+<div class="verse-no">আয়াত ৯৩</div>
+<p class="arabic" dir="rtl" lang="ar">إِن كُلُّ مَن فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ إِلَّآ ءَاتِي ٱلرَّحۡمَٰنِ عَبۡدٗا</p>
+<p class="bn-trans">নভোমন্ডল ও ভূ-মন্ডলে কেউ নেই যে, দয়াময় আল্লাহর কাছে দাস হয়ে উপস্থিত হবে না।</p>
+<p class="en-trans">There is no one in the heavens and earth but that he comes to the Most Merciful as a servant</p>
+</div>
+<div class="verse" id="v94">
+<div class="verse-no">আয়াত ৯৪</div>
+<p class="arabic" dir="rtl" lang="ar">لَّقَدۡ أَحۡصَىٰهُمۡ وَعَدَّهُمۡ عَدّٗا</p>
+<p class="bn-trans">তাঁর কাছে তাদের পরিসংখ্যান রয়েছে এবং তিনি তাদেরকে গণনা করে রেখেছেন।</p>
+<p class="en-trans">He has enumerated them and counted them a [full] counting</p>
+</div>
+<div class="verse" id="v95">
+<div class="verse-no">আয়াত ৯৫</div>
+<p class="arabic" dir="rtl" lang="ar">وَكُلُّهُمۡ ءَاتِيهِ يَوۡمَ ٱلۡقِيَٰمَةِ فَرۡدًا</p>
+<p class="bn-trans">কেয়ামতের দিন তাদের সবাই তাঁর কাছে একাকী অবস্থায় আসবে।</p>
+<p class="en-trans">And all of them are coming to Him on the Day of Resurrection alone</p>
+</div>
+<div class="verse" id="v96">
+<div class="verse-no">আয়াত ৯৬</div>
+<p class="arabic" dir="rtl" lang="ar">إِنَّ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ سَيَجۡعَلُ لَهُمُ ٱلرَّحۡمَٰنُ وُدّٗا</p>
+<p class="bn-trans">যারা বিশ্বাস স্থাপন করে এবং সৎকর্ম সম্পাদন করে, তাদেরকে দয়াময় আল্লাহ ভালবাসা দেবেন।</p>
+<p class="en-trans">Indeed, those who have believed and done righteous deeds - the Most Merciful will appoint for them affection</p>
+</div>
+<div class="verse" id="v97">
+<div class="verse-no">আয়াত ৯৭</div>
+<p class="arabic" dir="rtl" lang="ar">فَإِنَّمَا يَسَّرۡنَٰهُ بِلِسَانِكَ لِتُبَشِّرَ بِهِ ٱلۡمُتَّقِينَ وَتُنذِرَ بِهِۦ قَوۡمٗا لُّدّٗا</p>
+<p class="bn-trans">আমি কোরআনকে আপনার ভাষায় সহজ করে দিয়েছি, যাতে আপনি এর দ্বারা পরহেযগারদেরকে সুসংবাদ দেন এবং কলহকারী সম্প্রদায়কে সতর্ক করেন।</p>
+<p class="en-trans">So, [O Muhammad], We have only made Qur&#x27;an easy in the Arabic language that you may give good tidings thereby to the righteous and warn thereby a hostile people</p>
+</div>
+<div class="verse" id="v98">
+<div class="verse-no">আয়াত ৯৮</div>
+<p class="arabic" dir="rtl" lang="ar">وَكَمۡ أَهۡلَكۡنَا قَبۡلَهُم مِّن قَرۡنٍ هَلۡ تُحِسُّ مِنۡهُم مِّنۡ أَحَدٍ أَوۡ تَسۡمَعُ لَهُمۡ رِكۡزَۢا</p>
+<p class="bn-trans">তাদের পূর্বে আমি কত মানবগোষ্ঠীকে ধ্বংস করেছি। আপনি কি তাদের কাহারও সাড়া পান, অথবা তাদের ক্ষীনতম আওয়ায ও শুনতে পান</p>
+<p class="en-trans">And how many have We destroyed before them of generations? Do you perceive of them anyone or hear from them a sound</p>
+</div>
+</div>
+<script>
+var vlist=document.getElementById("verses");var bBn=document.getElementById("btnBn");var bEn=document.getElementById("btnEn");bBn.addEventListener("click",function(){vlist.classList.remove("show-en");bBn.classList.add("active");bEn.classList.remove("active");});bEn.addEventListener("click",function(){vlist.classList.add("show-en");bEn.classList.add("active");bBn.classList.remove("active");});
+</script>
+<h2>প্রশ্নোত্তর</h2>
+<div class="faq"><h3>সূরা মারইয়াম (ঈসা নবীর মা)-এ কয়টি আয়াত আছে?</h3><p>সূরা মারইয়াম (ঈসা নবীর মা) (Maryam)-এ মোট ৯৮টি আয়াত আছে। এটি কুরআনের ১৯ নম্বর সূরা।</p></div>
+<div class="faq"><h3>সূরা মারইয়াম (ঈসা নবীর মা) কোথায় নাজিল হয়?</h3><p>সূরা মারইয়াম (ঈসা নবীর মা) মক্কায় নাজিল হওয়া সূরা — অর্থাৎ এটি মক্কী সূরা।</p></div>
+<div class="faq"><h3>সূরা মারইয়াম (ঈসা নবীর মা) অর্থসহ কীভাবে পড়বো?</h3><p>এই পাতায় প্রতিটি আয়াতের আরবি পাঠের নিচে বাংলা অনুবাদ দেওয়া আছে। উপরের বাংলা / English বোতামে ইংরেজি অনুবাদও দেখা যায়। ধীরে ধীরে, অর্থ বুঝে পড়ুন।</p></div>
+<div class="prevnext"><a href="https://noryvello.github.io/quran/surah-al-kahf.html">← আগের সূরা: গুহা (Al-Kahf)</a><a href="https://noryvello.github.io/quran/surah-taha.html">পরের সূরা: ত়া হা (Taha)</a></div>
+<div class="links"><a href="https://noryvello.github.io/quran/">← সব সূরা (Quran Reader হাব)</a></div>
+<footer>
+  <div class="foot">
+    <a class="logo" href="../"><span class="logo-mark"></span>noryvello</a>
+    <nav><a href="https://noryvello.github.io/about/">About</a><a href="https://noryvello.github.io/contact/">Contact</a><a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a><a href="https://noryvello.github.io/disclaimer/">Disclaimer</a><a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></nav>
+    <small>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a></small>
+  </div>
+<p class="note quran-credits">আরবি পাঠ: উসমানি লিপি, The Noble Qur'an Encyclopedia (quranenc.com) থেকে · বাংলা অনুবাদ: মুহিউদ্দীন খান (tanzil.net) · ইংরেজি অনুবাদ: Umm Muhammad — Saheeh International (tanzil.net) · ডেটা: quran-json v3.1.2 (CC-BY-4.0)</p>
+</footer>
+</div>
+<script>
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){ menu.classList.toggle('open'); });
+  menu.addEventListener('click', function(e){ if(e.target.tagName === 'A') menu.classList.remove('open'); });
+</script>
+</body>
+</html>
