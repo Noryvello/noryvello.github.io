@@ -16,6 +16,7 @@
 <meta name="description" content="Free online tasbih counter with beautiful Arabic pronunciation, prayer times, Qibla direction, Hijri date, Quran, hadith and daily masnun dua. Tap to count SubhanAllah, Alhamdulillah, Allahu Akbar. No sign-up.">
 <link rel="canonical" href="https://noryvello.github.io/tasbih-counter/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate" hreflang="id" href="https://noryvello.github.io/id/tasbih-counter/">
 <link rel="alternate" hreflang="en" href="https://noryvello.github.io/tasbih-counter/">
 <link rel="alternate" hreflang="x-default" href="https://noryvello.github.io/tasbih-counter/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -726,7 +727,7 @@ $("pronBtn").onclick=function(){
 };
 function openCounter(card){
  lastCard=card||lastCard;
- counterSlot.appendChild(counterEl);
+ counterSlot.appendChild(counterEl);counterEl.classList.remove("view-hidden");
  overlay.hidden=false;
  document.body.classList.add("counter-open");
  overlay.scrollTop=0;
