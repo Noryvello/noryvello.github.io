@@ -335,6 +335,10 @@ main{max-width:960px;padding-top:12px}
 .seclabel small{color:var(--muted);font-size:13px;font-weight:700}
 .featgrid a{padding:11px 3px 9px;font-size:13.5px}
 .featgrid a span{font-size:23px}
+
+.view-hidden{display:none!important}
+#viewBack{display:none;margin:4px 0 14px;padding:10px 18px;border:0;border-radius:999px;background:#0b6e3f;color:#fff;font-size:16px;font-weight:700;cursor:pointer}
+#viewBack.on{display:inline-block}
 </style>
 <link rel="stylesheet" href="../theme-inner.css?v=20261216c">
 </head>
@@ -939,6 +943,75 @@ document.querySelectorAll("[data-amal]").forEach(function(box){
  box.checked=!!amal[box.dataset.amal];
  box.onchange=function(){amal[box.dataset.amal]=box.checked;try{localStorage.setItem(AMAL_KEY,JSON.stringify(amal));}catch(e){}};
 });
+})();
+</script>
+
+<script>
+/* Topic views: a card tap opens only that topic, like an app screen (owner rule 2026-12-22).
+   All content stays in the DOM; no-JS visitors and crawlers still see the full page. */
+(function(){
+ var main=document.querySelector("main"); if(!main)return;
+ var back=document.createElement("button");
+ back.id="viewBack"; back.type="button"; back.textContent="← ফিরে যান · Back";
+ var crumb=main.querySelector(".crumb");
+ if(crumb&&crumb.nextSibling)main.insertBefore(back,crumb.nextSibling);else main.insertBefore(back,main.firstChild);
+ function groupFrom(head){
+   var out=[head],el=head.nextElementSibling;
+   while(el){
+     if(el.classList&&(el.classList.contains("section-head")||el.classList.contains("prose")))break;
+     if(el.querySelector&&el.querySelector("#counterTitle"))break;
+     if(el.tagName==="FOOTER")break;
+     if(el.querySelector&&el.querySelector("#noryvello-ad-banner-slot"))break;
+     out.push(el); el=el.nextElementSibling;
+   }
+   return out;
+ }
+ var views={};
+ ["dhikrSection","prayerTitle","qiblaTitle","duaTitle","quranTitle","hadithTitle","rozaTitle"].forEach(function(id){
+   var h=document.getElementById(id); if(h)views[id]=groupFrom(h);
+ });
+ var hijri=document.getElementById("hijriCalCard"); if(hijri)views.hijriCalCard=[hijri];
+ var hero=main.querySelector(".hero"); if(hero)views.installBox=[hero];
+ var counterHead=null;
+ main.querySelectorAll(".section-head").forEach(function(h){if(h.querySelector("#counterTitle"))counterHead=h;});
+ var counterCard=document.getElementById("counter");
+ var homeEls=[];
+ Array.prototype.forEach.call(main.children,function(el){
+   if(el===back)return;
+   var inView=false;
+   Object.keys(views).forEach(function(k){if(views[k].indexOf(el)>-1&&k!=="hijriCalCard"&&k!=="installBox")inView=true;});
+   if(el===counterHead||el===counterCard)inView=true;
+   if(!inView)homeEls.push(el);
+ });
+ // hijri + hero belong to home normally, and alone in their own view
+ function show(id,push){
+   Object.keys(views).forEach(function(k){views[k].forEach(function(el){el.classList.add("view-hidden");});});
+   homeEls.forEach(function(el){el.classList.add("view-hidden");});
+   if(counterHead)counterHead.classList.add("view-hidden");
+   if(counterCard&&!document.getElementById("counterSlot").contains(counterCard))counterCard.classList.add("view-hidden");
+   if(id&&views[id]){
+     views[id].forEach(function(el){el.classList.remove("view-hidden");});
+     back.classList.add("on");
+     if(push)history.pushState({view:id},"","#"+id);
+   }else{
+     homeEls.forEach(function(el){el.classList.remove("view-hidden");});
+     back.classList.remove("on");
+     if(push)history.pushState({view:null},"",location.pathname+location.search);
+   }
+   window.scrollTo(0,0);
+ }
+ back.onclick=function(){show(null,true);};
+ document.querySelectorAll('a[href^="#"]').forEach(function(a){
+   var id=a.getAttribute("href").slice(1);
+   if(!views[id])return;
+   a.addEventListener("click",function(ev){ev.preventDefault();show(id,true);});
+ });
+ window.addEventListener("popstate",function(){
+   var id=location.hash.slice(1);
+   show(views[id]?id:null,false);
+ });
+ var start=location.hash.slice(1);
+ if(views[start])show(start,false);else show(null,false);
 })();
 </script>
 <script src="../ads-config.js"></script>
