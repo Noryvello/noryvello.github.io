@@ -336,6 +336,15 @@ main{max-width:960px;padding-top:12px}
 .featgrid a{padding:11px 3px 9px;font-size:13.5px}
 .featgrid a span{font-size:23px}
 
+/* Ayyam-e-Beez notice: inside the tasbih home, like Muslim apps */
+.ayyam{margin:4px 0 12px;background:linear-gradient(150deg,rgba(255,207,107,.22),rgba(22,66,42,.62) 55%,rgba(7,28,17,.7));border:1.5px solid rgba(255,207,107,.65);border-radius:22px;padding:15px 16px;box-shadow:0 0 24px rgba(255,207,107,.2),0 16px 36px rgba(0,0,0,.34)}
+.ayyam.live{border-color:var(--gold);box-shadow:0 0 30px rgba(255,207,107,.42),0 16px 36px rgba(0,0,0,.34)}
+.ayyam h2{margin:0;font-size:clamp(19px,5vw,24px);line-height:1.35;color:#fff}
+.ayyam p{margin:7px 0 0;color:#eef6ef;font-size:15.5px;line-height:1.6;font-weight:650}
+.ayyam .ayyam-dates{color:var(--gold);font-weight:900}
+.ayyam .ayyam-note{color:var(--muted);font-size:12.5px;font-weight:700}
+.ayyam a{display:inline-block;margin-top:10px;background:linear-gradient(180deg,#7dffbc,var(--green));color:#04160c;text-decoration:none;font-weight:900;font-size:15px;border-radius:999px;padding:9px 18px}
+
 .view-hidden{display:none!important}
 #viewBack{display:none;margin:4px 0 14px;padding:10px 18px;border:0;border-radius:999px;background:#0b6e3f;color:#fff;font-size:16px;font-weight:700;cursor:pointer}
 #viewBack.on{display:inline-block}
@@ -346,6 +355,13 @@ main{max-width:960px;padding-top:12px}
 <main>
 
 <nav class="crumb" aria-label="Breadcrumb"><a href="../">Home</a> › <a href="../discover/">Discover</a> › Online Tasbih Counter</nav>
+<section class="ayyam" id="ayyamNotice" aria-label="Ayyam-e-Beez fasting notice">
+  <h2 id="ayyamTitle">🌕 আইয়ামে বীজের রোযা</h2>
+  <p id="ayyamText">প্রতি হিজরি মাসের ১৩, ১৪ ও ১৫ তারিখে রোযা রাখা সুন্নত। পরের তারিখ হিসাব করা হচ্ছে…</p>
+  <p class="ayyam-note">বাংলাদেশের চাঁদ দেখা অনুযায়ী তারিখ — অন্য দেশে একদিন এদিক-ওদিক হতে পারে, স্থানীয় ঘোষণা মিলিয়ে নিন।</p>
+  <a href="../ayyam-e-beez/">বিস্তারিত জানুন ›</a>
+</section>
+
 <section class="hero">
   <span class="hero-badge">☪ জিকির ও মাসনুন দোয়া</span>
   <h1>তসবি · Online Tasbih Counter</h1>
@@ -813,7 +829,8 @@ function fmt12(hm){
 /* Hijri date */
 var hijriDay=null;
 try{
- var parts=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).formatToParts(new Date());
+ /* Bangladesh moon sighting runs a day behind Umalqura (e.g. Rajab 1448: 13th = 23 Dec 2026 in BD) */
+ var parts=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).formatToParts(new Date(Date.now()-86400000));
  var hd={},i;for(i=0;i<parts.length;i++)hd[parts[i].type]=parts[i].value;
  hijriDay=parseInt(hd.day,10);
  var months={Muharram:"মুহাররম",Safar:"সফর","Rabiʻ I":"রবিউল আউয়াল","Rabiʻ II":"রবিউস সানি","Jumada I":"জুমাদাল উলা","Jumada II":"জুমাদাস সানি",Rajab:"রজব","Shaʻban":"শাবান",Ramadan:"রমজান",Shawwal:"শাওয়াল","Dhuʻl-Qiʻdah":"জিলকদ","Dhuʻl-Hijjah":"জিলহজ"};
@@ -909,7 +926,7 @@ try{$("gregDate").textContent=new Intl.DateTimeFormat("bn-BD",{weekday:"long",da
 (function(){
  try{
   var fmt=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"numeric",year:"numeric"});
-  function hp(d){var o={},ps=fmt.formatToParts(d);for(var i=0;i<ps.length;i++)o[ps[i].type]=parseInt(ps[i].value,10);return o;}
+  function hp(d){var o={},ps=fmt.formatToParts(new Date(d.getTime()-86400000));for(var i=0;i<ps.length;i++)o[ps[i].type]=parseInt(ps[i].value,10);return o;}
   var now=new Date(),cur=hp(now),start=new Date(now);
   start.setDate(start.getDate()-(cur.day-1));
   var mNames=["মুহাররম","সফর","রবিউল আউয়াল","রবিউস সানি","জুমাদাল উলা","জুমাদাস সানি","রজব","শাবান","রমজান","শাওয়াল","জিলকদ","জিলহজ"];
@@ -925,6 +942,39 @@ try{$("gregDate").textContent=new Intl.DateTimeFormat("bn-BD",{weekday:"long",da
    html+='<div class="'+cls+'">'+bnNum(h.day)+'</div>';
   }
   $("hijriCal").innerHTML=html;
+ }catch(e){}
+})();
+/* Ayyam-e-Beez notice: live on Hijri 13-15, otherwise the next dates (BD moon, -1 day) */
+(function(){
+ try{
+  var fmt=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"numeric",year:"numeric"});
+  function hp(d){var o={},ps=fmt.formatToParts(new Date(d.getTime()-86400000));for(var i=0;i<ps.length;i++)o[ps[i].type]=parseInt(ps[i].value,10);return o;}
+  var mNames=["মুহাররম","সফর","রবিউল আউয়াল","রবিউস সানি","জুমাদাল উলা","জুমাদাস সানি","রজব","শাবান","রমজান","শাওয়াল","জিলকদ","জিলহজ"];
+  var today=new Date();today.setHours(12,0,0,0);
+  var cur=hp(today),start=null,live=false,i,d;
+  if(cur.day>=13&&cur.day<=15){live=true;start=new Date(today);start.setDate(start.getDate()-(cur.day-13));}
+  else{for(i=1;i<=40;i++){d=new Date(today);d.setDate(today.getDate()+i);if(hp(d).day===13){start=d;break;}}}
+  if(!start)return;
+  var days=[0,1,2].map(function(n){var x=new Date(start);x.setDate(start.getDate()+n);return x;});
+  var hStart=hp(start);
+  var gFmt=new Intl.DateTimeFormat("bn-BD",{day:"numeric",month:"long"});
+  var gFull=new Intl.DateTimeFormat("bn-BD",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  var range=days.map(function(x){return gFmt.format(x);}).join(", ");
+  var hijriRange="১৩–১৫ "+mNames[hStart.month-1]+" "+bnNum(hStart.year)+" হি.";
+  var diff=Math.round((start-today)/86400000);
+  var title=$("ayyamTitle"),text=$("ayyamText"),box=$("ayyamNotice");
+  if(live){
+   box.classList.add("live");
+   title.textContent="🌕 আইয়ামে বীজের রোযা চলছে!";
+   text.innerHTML="আজ হিজরি মাসের <span class=\"ayyam-dates\">"+bnNum(cur.day)+" তারিখ</span> — আজ রোযার দিন। এই মাসের তিন দিন: <span class=\"ayyam-dates\">"+range+"</span> ("+hijriRange+")। সাহরি শেষ ও ইফতারের সময় নিচের কার্ডে আছে।";
+  }else if(diff===1){
+   box.classList.add("live");
+   title.textContent="🌕 আগামীকাল থেকে আইয়ামে বীজের রোযা!";
+   text.innerHTML="আজ রাতেই সাহরির প্রস্তুতি নিন। রোযার তিন দিন: <span class=\"ayyam-dates\">"+range+"</span> ("+hijriRange+")। প্রথম দিন "+gFull.format(start)+"।";
+  }else{
+   title.textContent="🌕 পরের আইয়ামে বীজের রোযা";
+   text.innerHTML="পরের তিন দিন: <span class=\"ayyam-dates\">"+range+"</span> ("+hijriRange+") — আর <span class=\"ayyam-dates\">"+bnNum(diff)+" দিন</span> বাকি। প্রতি হিজরি মাসের ১৩, ১৪ ও ১৫ তারিখে রোযা রাখা সুন্নত।";
+  }
  }catch(e){}
 })();
 /* Seba share */
