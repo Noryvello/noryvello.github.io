@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark" />
+<title>সূরা সমাবেশ (Al-Hashr) | Noryvello</title>
+<meta name="description" content="সূরা সমাবেশ (Al-Hashr) — ২৪ আয়াত। আরবি পাঠ, বাংলা ও ইংরেজি অনুবাদসহ পড়ুন।">
+<link rel="canonical" href="https://noryvello.github.io/quran/surah-al-hashr.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="সূরা সমাবেশ (Al-Hashr)">
+<meta property="og:description" content="সূরা সমাবেশ (Al-Hashr) — ২৪ আয়াত। আরবি পাঠ, বাংলা ও ইংরেজি অনুবাদসহ পড়ুন।">
+<meta property="og:url" content="https://noryvello.github.io/quran/surah-al-hashr.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --bg:#060f0a; --bg2:#08160e; --panel:#0b1c12; --panel2:#0d2417;
+    --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.06);
+    --text:#f2f5f1; --muted:#9fb3a6; --muted2:#7d9486;
+    --green:#34e89a; --green2:#1fd67f; --green-dark:#0f3d26;
+    --amber:#ffb020;
+    --radius:24px;
+    --wrap:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  button,[role="button"]{min-height:2rem}
+  .mono{font-family:"JetBrains Mono",monospace}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px;position:relative;z-index:2}
+
+  /* ---------- background art: diagonal green line + glow, same as reference ---------- */
+  .bg-art{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+  .bg-art::before{content:"";position:absolute;top:-320px;right:-180px;width:760px;height:760px;background:radial-gradient(circle,rgba(28,120,70,.5),transparent 65%)}
+  .bg-art::after{content:"";position:absolute;bottom:-420px;left:-220px;width:700px;height:700px;background:radial-gradient(circle,rgba(20,90,55,.28),transparent 65%)}
+  .diag{position:absolute;top:-140px;right:16%;width:9px;height:1250px;background:linear-gradient(180deg,rgba(52,232,154,.0),rgba(52,232,154,.85) 18%,rgba(52,232,154,.85) 82%,rgba(52,232,154,0));transform:rotate(19deg);transform-origin:top center;box-shadow:0 0 44px rgba(52,232,154,.35);opacity:.75}
+  .diag.thin{right:calc(16% + 22px);width:2px;opacity:.35;height:1100px}
+  .dot{position:absolute;width:5px;height:5px;background:var(--amber);opacity:.75}
+  .star{position:absolute;width:2px;height:2px;border-radius:50%;background:#cfe8d8;opacity:.5}
+
+  /* ---------- pill nav: same size / shape as reference ---------- */
+  .nav-shell{position:sticky;top:12px;z-index:50;padding:12px 24px 0}
+  .nav{max-width:var(--wrap);margin:0 auto;height:62px;display:flex;align-items:center;gap:34px;padding:7px 7px 7px 14px;border-radius:999px;background:rgba(10,26,17,.78);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em;white-space:nowrap}
+  .logo-mark{width:32px;height:32px;border-radius:9px;background:#0e2e1c;border:1px solid rgba(52,232,154,.35);display:grid;place-items:center;flex:none}
+  .logo-mark::after{content:"";width:15px;height:3px;border-radius:99px;background:var(--green)}
+  .nav-links{display:flex;gap:30px;margin-left:8px}
+  .nav-links a{font-size:14.5px;font-weight:600;color:#c6d4c9;padding:10px 2px}
+  .nav-links a:hover{color:#fff}
+  .nav-cta{margin-left:auto;background:linear-gradient(180deg,#46f2a6,#22cf82);color:#04160c;font-weight:800;font-size:14.5px;padding:0 22px;height:46px;display:inline-flex;align-items:center;border-radius:999px;white-space:nowrap;box-shadow:0 8px 24px rgba(34,207,130,.35)}
+  .burger{display:none;margin-left:auto;width:46px;height:46px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#fff;font-size:19px;cursor:pointer}
+  .mobile-menu{display:none;max-width:var(--wrap);margin:8px auto 0;background:rgba(10,26,17,.96);border:1px solid var(--line);border-radius:20px;padding:10px}
+  .mobile-menu a{display:block;padding:13px 14px;font-weight:700;border-radius:12px}
+  .mobile-menu.open{display:block}
+
+  /* ---------- hero: same proportions ---------- */
+  .hero{position:relative;padding:118px 0 84px}
+  .hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:44px;align-items:start}
+  .eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+  .eyebrow::before{content:"";width:20px;height:2px;background:var(--green);border-radius:99px;flex:none}
+  h1{font-size:clamp(58px,7.6vw,106px);line-height:.98;letter-spacing:-.045em;font-weight:800;margin:26px 0 0}
+  h1 .u{position:relative;display:inline-block}
+  h1 .u::after{content:"";position:absolute;left:2px;right:2px;bottom:2px;height:9px;border-radius:99px;background:var(--green)}
+  .hero-sub{margin:30px 0 0;font-size:19.5px;line-height:1.55;color:#b9c9bd;max-width:560px;font-weight:500}
+  .hero-btns{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:12px;height:54px;padding:0 28px;border-radius:999px;font-weight:800;font-size:15.5px}
+  .btn-green{background:linear-gradient(180deg,#46f2a6,#22cf82);color:#04160c;box-shadow:0 14px 34px rgba(34,207,130,.32)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.22);color:#fff;background:rgba(255,255,255,.03)}
+  .btn .dash{width:18px;height:2.5px;background:currentColor;border-radius:99px;display:inline-block}
+
+  .hero-cards{display:flex;flex-direction:column;gap:18px;padding-top:118px}
+  .stat-card{border-radius:var(--radius);padding:26px 28px 22px;border:1px solid rgba(52,232,154,.28);background:linear-gradient(150deg,#11452a 0%,#0a2717 58%,#081b10 100%);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+  .stat-card .lbl{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.2em;color:var(--green);text-transform:uppercase}
+  .stat-big{font-size:74px;font-weight:800;letter-spacing:-.04em;line-height:1;margin:14px 0 8px}
+  .stat-big .x{color:var(--amber);font-size:52px;vertical-align:top}
+  .stat-card p{margin:0;color:#a9bfae;font-size:14.5px;font-weight:600}
+  .spark{margin-top:20px;width:100%;height:44px;display:block}
+  .live-card{border-radius:var(--radius);padding:22px 24px;border:1px solid var(--line);background:rgba(13,30,20,.82);backdrop-filter:blur(8px)}
+  .live-card .lbl{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.18em;color:var(--green);text-transform:uppercase;display:flex;align-items:center;gap:8px}
+  .live-card .lbl i{width:7px;height:7px;border-radius:50%;background:var(--amber);display:inline-block}
+  .live-card h3{margin:12px 0 14px;font-size:19px;letter-spacing:-.01em}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:#d7e4da;font-weight:700}
+
+  /* ---------- trusted / platforms strips ---------- */
+  .strip{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);padding:30px 0}
+  .strip .lbl{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.22em;color:var(--muted2);text-transform:uppercase;text-align:center}
+  .brands{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;margin-top:20px}
+  .brands span{font-size:21px;font-weight:800;letter-spacing:-.02em;color:rgba(235,244,237,.62);white-space:nowrap}
+  .platforms{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .platforms span{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.06em;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:#cfe0d3;font-weight:600}
+
+  /* ---------- generic section ---------- */
+  section{padding:92px 0 0}
+  .sec-head{max-width:640px}
+  .sec-head.center{margin:0 auto;text-align:center}
+  .sec-head.center .eyebrow{justify-content:center}
+  .sec-head.center .eyebrow::after{content:"";width:20px;height:2px;background:var(--green);border-radius:99px}
+  h2{font-size:clamp(34px,4.2vw,50px);line-height:1.08;letter-spacing:-.035em;font-weight:800;margin:20px 0 0}
+  .sec-sub{margin:18px 0 0;font-size:17.5px;line-height:1.6;color:var(--muted);font-weight:500}
+
+  /* ---------- why: 5 items, same count as reference ---------- */
+  .why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+  .why-list{display:flex;flex-direction:column}
+  .why-item{display:flex;gap:18px;padding:24px 4px;border-bottom:1px solid var(--line2)}
+  .why-item:first-child{padding-top:6px}
+  .why-item .n{width:38px;height:38px;flex:none;border-radius:12px;background:var(--panel2);border:1px solid rgba(52,232,154,.25);display:grid;place-items:center;color:var(--green);font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700}
+  .why-item h3{margin:2px 0 6px;font-size:18.5px;letter-spacing:-.01em}
+  .why-item p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.55}
+
+  /* ---------- services: 10 cards, same count as reference ---------- */
+  .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:46px}
+  .svc{border:1px solid var(--line2);background:linear-gradient(160deg,#0c1f13,#08160d);border-radius:20px;padding:28px;transition:border-color .2s, transform .2s}
+  .svc:hover{border-color:rgba(52,232,154,.4);transform:translateY(-2px)}
+  .svc .tag{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+  .svc h3{margin:14px 0 8px;font-size:23px;letter-spacing:-.02em}
+  .svc p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.6;min-height:50px}
+  .svc a{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:800;font-size:14.5px;color:#fff}
+  .svc a i{font-style:normal;color:var(--green)}
+  .full-link{margin-top:22px;border:1px dashed rgba(52,232,154,.35);border-radius:20px;padding:22px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .full-link b{font-size:17px}
+  .full-link span{color:var(--muted);font-size:14.5px;display:block;margin-top:3px}
+
+  /* ---------- stats bar: 4 stats, same as reference ---------- */
+  .stats{margin-top:92px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);padding:44px 0}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:26px}
+  .stat b{font-size:54px;letter-spacing:-.04em;font-weight:800;display:block;line-height:1}
+  .stat b em{font-style:normal;color:var(--green)}
+  .stat span{display:block;margin-top:10px;color:var(--muted);font-size:14.5px;font-weight:600}
+
+  /* ---------- work: 3 projects, same as reference ---------- */
+  .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:46px}
+  .work{border:1px solid var(--line2);border-radius:22px;overflow:hidden;background:var(--panel)}
+  .work.wide{grid-column:1 / -1;display:grid;grid-template-columns:1.05fr .95fr}
+  .work-art{min-height:230px;position:relative;overflow:hidden}
+  .work.wide .work-art{min-height:300px}
+  .art1{background:radial-gradient(600px 300px at 20% 0%,rgba(52,232,154,.4),transparent 60%),linear-gradient(140deg,#123d24,#081a0f)}
+  .art2{background:radial-gradient(500px 260px at 80% 0%,rgba(255,176,32,.32),transparent 60%),linear-gradient(140deg,#2b2410,#12100a)}
+  .art3{background:radial-gradient(500px 260px at 20% 0%,rgba(80,180,255,.3),transparent 60%),linear-gradient(140deg,#12283d,#0a141f)}
+  .work-art .glyph{position:absolute;inset:0;display:grid;place-items:center;font-family:"JetBrains Mono",monospace;font-size:13px;letter-spacing:.3em;color:rgba(255,255,255,.55);text-transform:uppercase;text-align:center;padding:20px}
+  .work-art .ring{position:absolute;width:280px;height:280px;border:1.5px solid rgba(255,255,255,.16);border-radius:50%;right:-70px;bottom:-120px}
+  .work-art .ring2{position:absolute;width:180px;height:180px;border:1.5px solid rgba(255,255,255,.12);border-radius:50%;right:-20px;bottom:-70px}
+  .work-body{padding:28px}
+  .work-body .tags{display:flex;gap:8px;flex-wrap:wrap}
+  .work-body h3{margin:16px 0 8px;font-size:27px;letter-spacing:-.02em}
+  .work-body p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.6}
+  .metrics{display:flex;gap:30px;margin-top:22px;flex-wrap:wrap}
+  .metrics div b{font-size:25px;letter-spacing:-.02em;display:block}
+  .metrics div span{font-size:12.5px;color:var(--muted2);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+
+  /* ---------- process: 4 steps, same as reference ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px;position:relative}
+  .steps::before{content:"";position:absolute;top:27px;left:4%;right:4%;height:2px;background:linear-gradient(90deg,transparent,rgba(52,232,154,.5),rgba(52,232,154,.5),transparent)}
+  .step{padding:0 6px;position:relative}
+  .step .num{width:54px;height:54px;border-radius:50%;background:var(--bg);border:1.5px solid rgba(52,232,154,.55);display:grid;place-items:center;font-family:"JetBrains Mono",monospace;font-weight:700;font-size:14px;color:var(--green);position:relative;z-index:1}
+  .step h3{margin:20px 0 8px;font-size:20px}
+  .step p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
+
+  /* ---------- CTA + footer ---------- */
+  .cta{margin:100px 0 0;border:1px solid rgba(52,232,154,.25);border-radius:28px;padding:64px 40px;text-align:center;background:radial-gradient(700px 320px at 50% -10%,rgba(52,232,154,.22),transparent 65%),linear-gradient(160deg,#0d2718,#08160d);position:relative;overflow:hidden}
+  .cta h2{font-size:clamp(36px,5vw,58px)}
+  .cta p{margin:18px auto 0;color:var(--muted);font-size:17.5px;max-width:520px;line-height:1.6}
+  .cta .btn{margin-top:32px}
+  footer{margin-top:80px;border-top:1px solid var(--line2);padding:38px 0 44px}
+  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+  .foot nav{display:flex;gap:26px;flex-wrap:wrap}
+  .foot nav a{font-size:14px;font-weight:600;color:var(--muted);padding:8px 0}
+  .foot small{color:var(--muted2);font-size:13px}
+
+  @media (max-width:900px){
+    .diag{right:-30px;opacity:.32}
+    .diag.thin{display:none}
+    .nav-links{display:none}
+    .nav-cta{display:none}
+    .burger{display:grid;place-items:center}
+    .hero{padding:64px 0 56px}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-cards{padding-top:6px}
+    .why-grid{grid-template-columns:1fr;gap:28px}
+    .svc-grid{grid-template-columns:1fr}
+    .stats-grid{grid-template-columns:1fr 1fr}
+    .work-grid{grid-template-columns:1fr}
+    .work.wide{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr;gap:34px 16px}
+    .steps::before{display:none}
+    .brands{justify-content:center}
+    section{padding:64px 0 0}
+    .cta{padding:48px 24px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* =====================================================================
+   Noryvello theme — extension (part 2 of theme.css)
+   Part 1 above is Suraiya's demo CSS, verbatim, byte for byte — the
+   Greenline-style dark premium theme: same tokens, same components,
+   same sizes and proportions.
+   This part adapts those same tokens to the live site's two page types:
+   - body.hub     — the homepage (1120px, sections, cards)
+   - body.content — every article/tool page (760px reading width)
+   Nothing here changes any page's content — only its look. Page-specific
+   rules from a page's own extra <style> block (buttons, countdowns)
+   keep working: they come after this block and only their colours were
+   remapped to these tokens.
+   ===================================================================== */
+
+/* ---------- shared content components (every page) ---------- */
+.answer{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:18px 20px;font-size:17px;line-height:1.6;margin:16px 0}
+.byline{font-size:14px;color:var(--muted);margin:6px 0 0}
+.calc{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:20px;margin:16px 0}
+.calc label{display:block;font-weight:600;margin:12px 0 6px;font-size:14.5px}
+.calc input,.calc select,.calc textarea{width:100%;min-height:56px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:16px;background:#08160e;color:var(--text)}
+.calc input:focus,.calc select:focus,.calc textarea:focus{outline:none;border-color:rgba(52,232,154,.55);box-shadow:0 0 0 3px rgba(52,232,154,.18)}
+.calc button,.copy-btn{min-height:56px;padding:14px 20px;font-size:16px;font-weight:800;border:0;border-radius:999px;background:linear-gradient(180deg,#46f2a6,#22cf82);color:#04160c;cursor:pointer;width:100%;margin-top:14px;box-shadow:0 8px 24px rgba(34,207,130,.3)}
+.calc button.secondary,.clear-btn{background:rgba(255,255,255,.04);color:var(--green);border:1px solid rgba(52,232,154,.4);box-shadow:none}
+.calc .out{font-size:20px;font-weight:800;margin-top:16px}
+.calc .steps{font-size:15px;color:var(--muted);margin-top:8px;white-space:pre-line}
+.calc .msg{font-size:15px;margin-top:10px;color:var(--muted)}
+.warn{background:rgba(255,176,32,.07);border:1px solid rgba(255,176,32,.35);border-radius:20px;padding:16px 20px;margin:16px 0;font-size:15.5px;line-height:1.6}
+.faq{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:18px 20px;margin:12px 0}
+.faq h3{font-size:17.5px;margin-bottom:6px;letter-spacing:-.01em}
+.faq p{color:var(--muted);font-size:15.5px;line-height:1.6}
+.links{margin-top:20px}
+.links a{color:var(--green);font-weight:600}
+.note{font-size:14px;color:var(--muted2)}
+.countdown{font-size:26px;font-weight:800;text-align:center;margin:8px 0}
+code{background:rgba(52,232,154,.12);color:#b7f5d3;padding:1px 6px;border-radius:6px;font-family:"JetBrains Mono",monospace;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+th,td{border:1px solid var(--line2);padding:10px 12px;text-align:left}
+th{background:var(--panel2);color:var(--green);font-weight:700}
+ol,ul{margin:10px 0 10px 22px}
+li{margin:6px 0}
+li::marker{color:var(--green)}
+input[type="checkbox"]{width:22px;height:22px;accent-color:var(--green2)}
+p a,li a,td a,h2 a,h3 a{color:var(--green)}
+.hide{display:none!important}
+
+/* ---------- content pages (articles + tools) ---------- */
+body.content{--wrap:760px}
+body.content .wrap{padding:24px 16px 48px}
+body.content section{padding:0}
+body.content h1{font-size:clamp(34px,4.6vw,48px);line-height:1.12;letter-spacing:-.035em;margin:18px 0 12px}
+body.content h2{font-size:24px;line-height:1.3;letter-spacing:-.02em;margin:28px 0 10px}
+body.content footer{margin-top:40px;padding:32px 0 0}
+
+/* ---------- hub ---------- */
+body.hub .wrap{padding:0 24px 48px}
+body.hub .hero{background:linear-gradient(150deg,#11452a 0%,#0a2717 58%,#081b10 100%);border:1px solid rgba(52,232,154,.28);border-radius:var(--radius);padding:32px 28px 28px;margin:26px 0 18px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+body.hub .hero h1{font-size:clamp(34px,4.6vw,48px);line-height:1.1;letter-spacing:-.035em;margin:0 0 10px}
+body.hub .hero .tag{font-size:17.5px;line-height:1.6;color:#b9c9bd;max-width:640px}
+body.hub .hero .chips{margin-top:16px}
+body.hub .search{margin-top:18px}
+body.hub .search label{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-bottom:6px}
+body.hub .search input{width:100%;padding:14px 20px;border:1px solid var(--line);border-radius:999px;font-size:16px;background:rgba(255,255,255,.06);color:var(--text);outline:0}
+body.hub .search input::placeholder{color:var(--muted2)}
+body.hub .search input:focus{border-color:rgba(52,232,154,.55);box-shadow:0 0 0 3px rgba(52,232,154,.18)}
+body.hub #resultCount{font-size:13.5px;color:var(--muted);margin-top:8px;min-height:18px}
+body.hub #noResults{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:20px;text-align:center;margin-top:22px;font-size:16px;color:var(--muted)}
+body.hub .note{margin-top:22px}
+body.hub .cats{position:sticky;top:86px;z-index:40;display:flex;gap:8px;overflow-x:auto;padding:10px 2px;margin-bottom:6px;scrollbar-width:none;background:rgba(10,26,17,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:999px}
+body.hub .cats::-webkit-scrollbar{display:none}
+body.hub .cats a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;color:#c6d4c9;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+body.hub .cats a:hover{background:rgba(52,232,154,.14);color:#fff;border-color:rgba(52,232,154,.4)}
+body.hub section.toolsec{padding:0;margin-top:28px;scroll-margin-top:160px}
+body.hub #faqsec{padding:0;margin-top:40px;scroll-margin-top:160px}
+body.hub section.toolsec h2,body.hub #faqsec h2{font-size:26px;line-height:1.25;letter-spacing:-.02em;margin:0 0 4px}
+body.hub .cnt{display:inline-block;vertical-align:middle;background:rgba(52,232,154,.14);color:var(--green);border-radius:999px;font-size:12.5px;font-weight:700;padding:2px 9px;margin-left:8px}
+body.hub .secdesc{font-size:14.5px;color:var(--muted);margin-bottom:12px}
+body.hub .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+body.hub .card{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-top:3px solid rgba(52,232,154,.45);border-radius:20px;padding:16px;transition:border-color .2s,transform .2s}
+body.hub .card:hover{transform:translateY(-2px);border-color:rgba(52,232,154,.4);border-top-color:var(--green)}
+body.hub .card h3{font-size:17px;line-height:1.35}
+body.hub .card h3 a{color:#fff;text-decoration:none}
+body.hub .card h3 a:hover{color:var(--green)}
+body.hub .card p{font-size:14.5px;color:var(--muted);margin-top:5px}
+body.hub footer{margin-top:48px;padding:32px 0 0}
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "সূরা সমাবেশ-এ কয়টি আয়াত আছে?", "acceptedAnswer": {"@type": "Answer", "text": "সূরা সমাবেশ (Al-Hashr)-এ মোট ২৪টি আয়াত আছে। এটি কুরআনের ৫৯ নম্বর সূরা।"}}, {"@type": "Question", "name": "সূরা সমাবেশ কোথায় নাজিল হয়?", "acceptedAnswer": {"@type": "Answer", "text": "সূরা সমাবেশ মদীনায় নাজিল হওয়া সূরা — অর্থাৎ এটি মাদানী সূরা।"}}, {"@type": "Question", "name": "সূরা সমাবেশ অর্থসহ কীভাবে পড়বো?", "acceptedAnswer": {"@type": "Answer", "text": "এই পাতায় প্রতিটি আয়াতের আরবি পাঠের নিচে বাংলা অনুবাদ দেওয়া আছে। উপরের বাংলা / English বোতামে ইংরেজি অনুবাদও দেখা যায়। ধীরে ধীরে, অর্থ বুঝে পড়ুন।"}}]}</script>
+</head>
+<body class="content">
+
+<div class="bg-art" aria-hidden="true">
+  <div class="diag"></div><div class="diag thin"></div>
+  <span class="dot" style="top:120px;left:52%"></span>
+  <span class="dot" style="top:330px;right:12%"></span>
+  <span class="dot" style="top:520px;right:22%"></span>
+  <span class="star" style="top:180px;left:12%"></span>
+  <span class="star" style="top:420px;left:6%"></span>
+  <span class="star" style="top:260px;right:30%"></span>
+  <span class="star" style="top:640px;left:20%"></span>
+</div>
+
+<div class="nav-shell">
+  <header class="nav">
+    <a class="logo" href="../"><span class="logo-mark"></span>noryvello</a>
+    <nav class="nav-links">
+      <a href="../#calculators">Tools</a>
+      <a href="../#everyday-guides-checklists">Guides</a>
+      <a href="../#ai-guides">AI Guides</a>
+      <a href="../#new-guides">New</a>
+    </nav>
+    <a class="nav-cta" href="../#calculators">Explore tools</a>
+    <button class="burger" id="burger" aria-label="Open menu">☰</button>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="../#calculators">Tools</a><a href="../#everyday-guides-checklists">Guides</a><a href="../#ai-guides">AI Guides</a><a href="../#new-guides">New</a><a href="../#calculators">Explore tools</a>
+  </div>
+</div>
+
+<div class="wrap">
+
+<h1>সূরা সমাবেশ (Al-Hashr)<span class="surah-arabic" dir="rtl" lang="ar">الحشر</span></h1>
+<p class="byline">সূরা ৫৯ · মাদানী · ২৪ আয়াত</p>
+<p>সূরা সমাবেশ (Al-Hashr) পবিত্র কুরআনের ৫৯ নম্বর সূরা। এটি মাদানী সূরা, অর্থাৎ মদীনায় নাজিল হয়েছে। সূরাটিতে মোট ২৪টি আয়াত আছে। নামের অর্থ “সমাবেশ”। মাঝারি আকারের সূরা — এক বসায় অর্থসহ পড়া যায়, চাইলে কয়েক ভাগে ভাগ করেও পড়া যায়।</p>
+<p>এই পাতায় সূরার প্রতিটি আয়াত আরবি পাঠসহ দেওয়া আছে, আর প্রতিটি আয়াতের ঠিক নিচে আছে বাংলা অনুবাদ। ইংরেজি অনুবাদ দেখতে চাইলে আয়াতের উপরের বাংলা / English বোতাম ব্যবহার করুন। শুধু আরবি পড়ে যাওয়ার চেয়ে অর্থ বুঝে পড়লে আয়াতের শিক্ষা মনে থাকে বেশি, তাই তাড়াহুড়ো না করে ধীরে ধীরে পড়ুন। কোনো আয়াত কঠিন মনে হলে সেটি আবার পড়ুন, আর প্রয়োজনে নির্ভরযোগ্য তাফসীর দেখুন।</p>
+<p>পড়া শেষ হলে নিচের লিংক থেকে আগের বা পরের সূরায় যেতে পারবেন, আর সব সূরার তালিকা থেকে যেকোনো সূরা বেছে নিতে পারবেন। প্রতিদিন অল্প অল্প করে হলেও নিয়মিত কুরআন পড়ার অভ্যাস গড়ে তোলাই সবচেয়ে বড় কথা — অর্থ বুঝে পড়া সেই অভ্যাসকে আরও গভীর করে।</p>
+<div class="facts"><div><span>সূরা নম্বর</span><b>৫৯</b></div><div><span>অবতীর্ণ</span><b>মাদানী</b></div><div><span>আয়াত</span><b>২৪</b></div></div>
+<h2>আয়াতসমূহ</h2>
+<div class="lang-toggle"><button id="btnBn" class="active" type="button">বাংলা</button><button id="btnEn" type="button">English</button></div>
+<div class="verses" id="verses">
+<div class="verse" id="v1">
+<div class="verse-no">আয়াত ১</div>
+<p class="arabic" dir="rtl" lang="ar">سَبَّحَ لِلَّهِ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ</p>
+<p class="bn-trans">নভোমন্ডল ও ভূমন্ডলে যা কিছু আছে, সবই আল্লাহর পবিত্রতা বর্ণনা করে। তিনি পরাক্রমশালী মহাজ্ঞানী।</p>
+<p class="en-trans">Whatever is in the heavens and whatever is on the earth exalts Allah, and He is the Exalted in Might, the Wise</p>
+</div>
+<div class="verse" id="v2">
+<div class="verse-no">আয়াত ২</div>
+<p class="arabic" dir="rtl" lang="ar">هُوَ ٱلَّذِيٓ أَخۡرَجَ ٱلَّذِينَ كَفَرُواْ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ مِن دِيَٰرِهِمۡ لِأَوَّلِ ٱلۡحَشۡرِۚ مَا ظَنَنتُمۡ أَن يَخۡرُجُواْۖ وَظَنُّوٓاْ أَنَّهُم مَّانِعَتُهُمۡ حُصُونُهُم مِّنَ ٱللَّهِ فَأَتَىٰهُمُ ٱللَّهُ مِنۡ حَيۡثُ لَمۡ يَحۡتَسِبُواْۖ وَقَذَفَ فِي قُلُوبِهِمُ ٱلرُّعۡبَۚ يُخۡرِبُونَ بُيُوتَهُم بِأَيۡدِيهِمۡ وَأَيۡدِي ٱلۡمُؤۡمِنِينَ فَٱعۡتَبِرُواْ يَـٰٓأُوْلِي ٱلۡأَبۡصَٰرِ</p>
+<p class="bn-trans">তিনিই কিতাবধারীদের মধ্যে যারা কাফের, তাদেরকে প্রথমবার একত্রিত করে তাদের বাড়ী-ঘর থেকে বহিস্কার করেছেন। তোমরা ধারণাও করতে পারনি যে, তারা বের হবে এবং তারা মনে করেছিল যে, তাদের দূর্গগুলো তাদেরকে আল্লাহর কবল থেকে রক্ষা করবে। অতঃপর আল্লাহর শাস্তি তাদের উপর এমনদিক থেকে আসল, যার কল্পনাও তারা করেনি। আল্লাহ তাদের অন্তরে ত্রাস সঞ্চার করে দিলেন। তারা তাদের বাড়ী-ঘর নিজেদের হাতে এবং মুসলমানদের হাতে ধ্বংস করছিল। অতএব, হে চক্ষুষ্মান ব্যক্তিগণ, তোমরা শিক্ষা গ্রহণ কর।</p>
+<p class="en-trans">It is He who expelled the ones who disbelieved among the People of the Scripture from their homes at the first gathering. You did not think they would leave, and they thought that their fortresses would protect them from Allah; but [the decree of] Allah came upon them from where they had not expected, and He cast terror into their hearts [so] they destroyed their houses by their [own] hands and the hands of the believers. So take warning, O people of vision</p>
+</div>
+<div class="verse" id="v3">
+<div class="verse-no">আয়াত ৩</div>
+<p class="arabic" dir="rtl" lang="ar">وَلَوۡلَآ أَن كَتَبَ ٱللَّهُ عَلَيۡهِمُ ٱلۡجَلَآءَ لَعَذَّبَهُمۡ فِي ٱلدُّنۡيَاۖ وَلَهُمۡ فِي ٱلۡأٓخِرَةِ عَذَابُ ٱلنَّارِ</p>
+<p class="bn-trans">আল্লাহ যদি তাদের জন্যে নির্বাসন অবধারিত না করতেন, তবে তাদেরকে দুনিয়াতে শাস্তি দিতেন। আর পরকালে তাদের জন্যে রয়েছে জাহান্নামের আযাব।</p>
+<p class="en-trans">And if not that Allah had decreed for them evacuation, He would have punished them in [this] world, and for them in the Hereafter is the punishment of the Fire</p>
+</div>
+<div class="verse" id="v4">
+<div class="verse-no">আয়াত ৪</div>
+<p class="arabic" dir="rtl" lang="ar">ذَٰلِكَ بِأَنَّهُمۡ شَآقُّواْ ٱللَّهَ وَرَسُولَهُۥۖ وَمَن يُشَآقِّ ٱللَّهَ فَإِنَّ ٱللَّهَ شَدِيدُ ٱلۡعِقَابِ</p>
+<p class="bn-trans">এটা এ কারণে যে, তারা আল্লাহ ও তাঁর রসূলের বিরুদ্ধাচরণ করেছে। যে আল্লাহর বিরুদ্ধাচরণ করে, তার জানা উচিত যে, আল্লাহ কঠোর শাস্তিদাতা।</p>
+<p class="en-trans">That is because they opposed Allah and His Messenger. And whoever opposes Allah - then indeed, Allah is severe in penalty</p>
+</div>
+<div class="verse" id="v5">
+<div class="verse-no">আয়াত ৫</div>
+<p class="arabic" dir="rtl" lang="ar">مَا قَطَعۡتُم مِّن لِّينَةٍ أَوۡ تَرَكۡتُمُوهَا قَآئِمَةً عَلَىٰٓ أُصُولِهَا فَبِإِذۡنِ ٱللَّهِ وَلِيُخۡزِيَ ٱلۡفَٰسِقِينَ</p>
+<p class="bn-trans">তোমরা যে কিছু কিছু খর্জুর বৃক্ষ কেটে দিয়েছ এবং কতক না কেটে ছেড়ে দিয়েছ, তা তো আল্লাহরই আদেশ এবং যাতে তিনি অবাধ্যদেরকে লাঞ্ছিত করেন।</p>
+<p class="en-trans">Whatever you have cut down of [their] palm trees or left standing on their trunks - it was by permission of Allah and so He would disgrace the defiantly disobedient</p>
+</div>
+<div class="verse" id="v6">
+<div class="verse-no">আয়াত ৬</div>
+<p class="arabic" dir="rtl" lang="ar">وَمَآ أَفَآءَ ٱللَّهُ عَلَىٰ رَسُولِهِۦ مِنۡهُمۡ فَمَآ أَوۡجَفۡتُمۡ عَلَيۡهِ مِنۡ خَيۡلٖ وَلَا رِكَابٖ وَلَٰكِنَّ ٱللَّهَ يُسَلِّطُ رُسُلَهُۥ عَلَىٰ مَن يَشَآءُۚ وَٱللَّهُ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ</p>
+<p class="bn-trans">আল্লাহ বনু-বনুযায়রের কাছ থেকে তাঁর রসূলকে যে ধন-সম্পদ দিয়েছেন, তজ্জন্যে তোমরা ঘোড়ায় কিংবা উটে চড়ে যুদ্ধ করনি, কিন্তু আল্লাহ যার উপর ইচ্ছা, তাঁর রসূলগণকে প্রাধান্য দান করেন। আল্লাহ সবকিছুর উপর সর্বশক্তিমান।</p>
+<p class="en-trans">And what Allah restored [of property] to His Messenger from them - you did not spur for it [in an expedition] any horses or camels, but Allah gives His messengers power over whom He wills, and Allah is over all things competent</p>
+</div>
+<div class="verse" id="v7">
+<div class="verse-no">আয়াত ৭</div>
+<p class="arabic" dir="rtl" lang="ar">مَّآ أَفَآءَ ٱللَّهُ عَلَىٰ رَسُولِهِۦ مِنۡ أَهۡلِ ٱلۡقُرَىٰ فَلِلَّهِ وَلِلرَّسُولِ وَلِذِي ٱلۡقُرۡبَىٰ وَٱلۡيَتَٰمَىٰ وَٱلۡمَسَٰكِينِ وَٱبۡنِ ٱلسَّبِيلِ كَيۡ لَا يَكُونَ دُولَةَۢ بَيۡنَ ٱلۡأَغۡنِيَآءِ مِنكُمۡۚ وَمَآ ءَاتَىٰكُمُ ٱلرَّسُولُ فَخُذُوهُ وَمَا نَهَىٰكُمۡ عَنۡهُ فَٱنتَهُواْۚ وَٱتَّقُواْ ٱللَّهَۖ إِنَّ ٱللَّهَ شَدِيدُ ٱلۡعِقَابِ</p>
+<p class="bn-trans">আল্লাহ জনপদবাসীদের কাছ থেকে তাঁর রসূলকে যা দিয়েছেন, তা আল্লাহর, রসূলের, তাঁর আত্নীয়-স্বজনের, ইয়াতীমদের, অভাবগ্রস্তদের এবং মুসাফিরদের জন্যে, যাতে ধনৈশ্বর্য্য কেবল তোমাদের বিত্তশালীদের মধ্যেই পুঞ্জীভূত না হয়। রসূল তোমাদেরকে যা দেন, তা গ্রহণ কর এবং যা নিষেধ করেন, তা থেকে বিরত থাক এবং আল্লাহকে ভয় কর। নিশ্চয় আল্লাহ কঠোর শাস্তিদাতা।</p>
+<p class="en-trans">And what Allah restored to His Messenger from the people of the towns - it is for Allah and for the Messenger and for [his] near relatives and orphans and the [stranded] traveler - so that it will not be a perpetual distribution among the rich from among you. And whatever the Messenger has given you - take; and what he has forbidden you - refrain from. And fear Allah; indeed, Allah is severe in penalty</p>
+</div>
+<div class="verse" id="v8">
+<div class="verse-no">আয়াত ৮</div>
+<p class="arabic" dir="rtl" lang="ar">لِلۡفُقَرَآءِ ٱلۡمُهَٰجِرِينَ ٱلَّذِينَ أُخۡرِجُواْ مِن دِيَٰرِهِمۡ وَأَمۡوَٰلِهِمۡ يَبۡتَغُونَ فَضۡلٗا مِّنَ ٱللَّهِ وَرِضۡوَٰنٗا وَيَنصُرُونَ ٱللَّهَ وَرَسُولَهُۥٓۚ أُوْلَـٰٓئِكَ هُمُ ٱلصَّـٰدِقُونَ</p>
+<p class="bn-trans">এই ধন-সম্পদ দেশত্যাগী নিঃস্বদের জন্যে, যারা আল্লাহর অনুগ্রহ ও সন্তুষ্টিলাভের অন্বেষণে এবং আল্লাহ তাঁর রসূলের সাহায্যার্থে নিজেদের বাস্তুভিটা ও ধন-সম্পদ থেকে বহিস্কৃত হয়েছে। তারাই সত্যবাদী।</p>
+<p class="en-trans">For the poor emigrants who were expelled from their homes and their properties, seeking bounty from Allah and [His] approval and supporting Allah and His Messenger, [there is also a share]. Those are the truthful</p>
+</div>
+<div class="verse" id="v9">
+<div class="verse-no">আয়াত ৯</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلۡإِيمَٰنَ مِن قَبۡلِهِمۡ يُحِبُّونَ مَنۡ هَاجَرَ إِلَيۡهِمۡ وَلَا يَجِدُونَ فِي صُدُورِهِمۡ حَاجَةٗ مِّمَّآ أُوتُواْ وَيُؤۡثِرُونَ عَلَىٰٓ أَنفُسِهِمۡ وَلَوۡ كَانَ بِهِمۡ خَصَاصَةٞۚ وَمَن يُوقَ شُحَّ نَفۡسِهِۦ فَأُوْلَـٰٓئِكَ هُمُ ٱلۡمُفۡلِحُونَ</p>
+<p class="bn-trans">যারা মুহাজিরদের আগমনের পূর্বে মদীনায় বসবাস করেছিল এবং বিশ্বাস স্থাপন করেছিল, তারা মুহাজিরদের ভালবাসে, মুহাজিরদেরকে যা দেয়া হয়েছে, তজ্জন্যে তারা অন্তরে ঈর্ষাপোষণ করে না এবং নিজেরা অভাবগ্রস্ত হলেও তাদেরকে অগ্রাধিকার দান করে। যারা মনের কার্পণ্য থেকে মুক্ত, তারাই সফলকাম।</p>
+<p class="en-trans">And [also for] those who were settled in al-Madinah and [adopted] the faith before them. They love those who emigrated to them and find not any want in their breasts of what the emigrants were given but give [them] preference over themselves, even though they are in privation. And whoever is protected from the stinginess of his soul - it is those who will be the successful</p>
+</div>
+<div class="verse" id="v10">
+<div class="verse-no">আয়াত ১০</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱلَّذِينَ جَآءُو مِنۢ بَعۡدِهِمۡ يَقُولُونَ رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلّٗا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفٞ رَّحِيمٌ</p>
+<p class="bn-trans">আর এই সম্পদ তাদের জন্যে, যারা তাদের পরে আগমন করেছে। তারা বলেঃ হে আমাদের পালনকর্তা, আমাদেরকে এবং ঈমানে আগ্রহী আমাদের ভ্রাতাগণকে ক্ষমা কর এবং ঈমানদারদের বিরুদ্ধে আমাদের অন্তরে কোন বিদ্বেষ রেখো না। হে আমাদের পালনকর্তা, আপনি দয়ালু, পরম করুণাময়।</p>
+<p class="en-trans">And [there is a share for] those who came after them, saying, &quot;Our Lord, forgive us and our brothers who preceded us in faith and put not in our hearts [any] resentment toward those who have believed. Our Lord, indeed You are Kind and Merciful</p>
+</div>
+<div class="verse" id="v11">
+<div class="verse-no">আয়াত ১১</div>
+<p class="arabic" dir="rtl" lang="ar">۞أَلَمۡ تَرَ إِلَى ٱلَّذِينَ نَافَقُواْ يَقُولُونَ لِإِخۡوَٰنِهِمُ ٱلَّذِينَ كَفَرُواْ مِنۡ أَهۡلِ ٱلۡكِتَٰبِ لَئِنۡ أُخۡرِجۡتُمۡ لَنَخۡرُجَنَّ مَعَكُمۡ وَلَا نُطِيعُ فِيكُمۡ أَحَدًا أَبَدٗا وَإِن قُوتِلۡتُمۡ لَنَنصُرَنَّكُمۡ وَٱللَّهُ يَشۡهَدُ إِنَّهُمۡ لَكَٰذِبُونَ</p>
+<p class="bn-trans">আপনি কি মুনাফিকদেরকে দেখেন নি? তারা তাদের কিতাবধারী কাফের ভাইদেরকে বলেঃ তোমরা যদি বহিস্কৃত হও, তবে আমরা অবশ্যই তোমাদের সাথে দেশ থেকে বের হয়ে যাব এবং তোমাদের ব্যাপারে আমরা কখনও কারও কথা মানব না। আর যদি তোমরা আক্রান্ত হও, তবে আমরা অবশ্যই তোমাদেরকে সাহায্য করব। আল্লাহ তা’আলা সাক্ষ্য দেন যে, ওরা নিশ্চয়ই মিথ্যাবাদী।</p>
+<p class="en-trans">Have you not considered those who practice hypocrisy, saying to their brothers who have disbelieved among the People of the Scripture, &quot;If you are expelled, we will surely leave with you, and we will not obey, in regard to you, anyone - ever; and if you are fought, we will surely aid you.&quot; But Allah testifies that they are liars</p>
+</div>
+<div class="verse" id="v12">
+<div class="verse-no">আয়াত ১২</div>
+<p class="arabic" dir="rtl" lang="ar">لَئِنۡ أُخۡرِجُواْ لَا يَخۡرُجُونَ مَعَهُمۡ وَلَئِن قُوتِلُواْ لَا يَنصُرُونَهُمۡ وَلَئِن نَّصَرُوهُمۡ لَيُوَلُّنَّ ٱلۡأَدۡبَٰرَ ثُمَّ لَا يُنصَرُونَ</p>
+<p class="bn-trans">যদি তারা বহিস্কৃত হয়, তবে মুনাফিকরা তাদের সাথে দেশত্যাগ করবে না আর যদি তারা আক্রান্ত হয়, তবে তারা তাদেরকে সাহায্য করবে না। যদি তাদেরকে সাহায্য করে, তবে অবশ্যই পৃষ্ঠপ্রদর্শন করে পলায়ন করবে। এরপর কাফেররা কোন সাহায্য পাবে না।</p>
+<p class="en-trans">If they are expelled, they will not leave with them, and if they are fought, they will not aid them. And [even] if they should aid them, they will surely turn their backs; then [thereafter] they will not be aided</p>
+</div>
+<div class="verse" id="v13">
+<div class="verse-no">আয়াত ১৩</div>
+<p class="arabic" dir="rtl" lang="ar">لَأَنتُمۡ أَشَدُّ رَهۡبَةٗ فِي صُدُورِهِم مِّنَ ٱللَّهِۚ ذَٰلِكَ بِأَنَّهُمۡ قَوۡمٞ لَّا يَفۡقَهُونَ</p>
+<p class="bn-trans">নিশ্চয় তোমরা তাদের অন্তরে আল্লাহ তা’আলা অপেক্ষা অধিকতর ভয়াবহ। এটা এ কারণে যে, তারা এক নির্বোধ সম্প্রদায়।</p>
+<p class="en-trans">You [believers] are more fearful within their breasts than Allah. That is because they are a people who do not understand</p>
+</div>
+<div class="verse" id="v14">
+<div class="verse-no">আয়াত ১৪</div>
+<p class="arabic" dir="rtl" lang="ar">لَا يُقَٰتِلُونَكُمۡ جَمِيعًا إِلَّا فِي قُرٗى مُّحَصَّنَةٍ أَوۡ مِن وَرَآءِ جُدُرِۭۚ بَأۡسُهُم بَيۡنَهُمۡ شَدِيدٞۚ تَحۡسَبُهُمۡ جَمِيعٗا وَقُلُوبُهُمۡ شَتَّىٰۚ ذَٰلِكَ بِأَنَّهُمۡ قَوۡمٞ لَّا يَعۡقِلُونَ</p>
+<p class="bn-trans">তারা সংঘবদ্ধভাবেও তোমাদের বিরুদ্ধে যুদ্ধ করতে পারবে না। তারা যুদ্ধ করবে কেবল সুরক্ষিত জনপদে অথবা দুর্গ প্রাচীরের আড়াল থেকে। তাদের পারস্পরিক যুদ্ধই প্রচন্ড হয়ে থাকে। আপনি তাদেরকে ঐক্যবদ্ধ মনে করবেন; কিন্তু তাদের অন্তর শতধাবিচ্ছিন্ন। এটা এ কারণে যে, তারা এক কান্ডজ্ঞানহীণ সম্প্রদায়।</p>
+<p class="en-trans">They will not fight you all except within fortified cities or from behind walls. Their violence among themselves is severe. You think they are together, but their hearts are diverse. That is because they are a people who do not reason</p>
+</div>
+<div class="verse" id="v15">
+<div class="verse-no">আয়াত ১৫</div>
+<p class="arabic" dir="rtl" lang="ar">كَمَثَلِ ٱلَّذِينَ مِن قَبۡلِهِمۡ قَرِيبٗاۖ ذَاقُواْ وَبَالَ أَمۡرِهِمۡ وَلَهُمۡ عَذَابٌ أَلِيمٞ</p>
+<p class="bn-trans">তারা সেই লোকদের মত, যারা তাদের নিকট অতীতে নিজেদের কর্মের শাস্তিভোগ করেছে। তাদের জন্যে রয়েছে যন্ত্রণাদায়ক শাস্তি।</p>
+<p class="en-trans">[Theirs is] like the example of those shortly before them: they tasted the bad consequence of their affair, and they will have a painful punishment</p>
+</div>
+<div class="verse" id="v16">
+<div class="verse-no">আয়াত ১৬</div>
+<p class="arabic" dir="rtl" lang="ar">كَمَثَلِ ٱلشَّيۡطَٰنِ إِذۡ قَالَ لِلۡإِنسَٰنِ ٱكۡفُرۡ فَلَمَّا كَفَرَ قَالَ إِنِّي بَرِيٓءٞ مِّنكَ إِنِّيٓ أَخَافُ ٱللَّهَ رَبَّ ٱلۡعَٰلَمِينَ</p>
+<p class="bn-trans">তারা শয়তানের মত, যে মানুষকে কাফের হতে বলে। অতঃপর যখন সে কাফের হয়, তখন শয়তান বলেঃ তোমার সাথে আমার কোন সম্পর্ক নেই। আমি বিশ্বপালনকর্তা আল্লাহ তা’আলাকে ভয় করি।</p>
+<p class="en-trans">[The hypocrites are] like the example of Satan when he says to man, &quot;Disbelieve.&quot; But when he disbelieves, he says, &quot;Indeed, I am disassociated from you. Indeed, I fear Allah, Lord of the worlds</p>
+</div>
+<div class="verse" id="v17">
+<div class="verse-no">আয়াত ১৭</div>
+<p class="arabic" dir="rtl" lang="ar">فَكَانَ عَٰقِبَتَهُمَآ أَنَّهُمَا فِي ٱلنَّارِ خَٰلِدَيۡنِ فِيهَاۚ وَذَٰلِكَ جَزَـٰٓؤُاْ ٱلظَّـٰلِمِينَ</p>
+<p class="bn-trans">অতঃপর উভয়ের পরিণতি হবে এই যে, তারা জাহান্নামে যাবে এবং চিরকাল তথায় বসবাস করবে। এটাই জালেমদের শাস্তি।</p>
+<p class="en-trans">So the outcome for both of them is that they will be in the Fire, abiding eternally therein. And that is the recompense of the wrong-doers</p>
+</div>
+<div class="verse" id="v18">
+<div class="verse-no">আয়াত ১৮</div>
+<p class="arabic" dir="rtl" lang="ar">يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱتَّقُواْ ٱللَّهَ وَلۡتَنظُرۡ نَفۡسٞ مَّا قَدَّمَتۡ لِغَدٖۖ وَٱتَّقُواْ ٱللَّهَۚ إِنَّ ٱللَّهَ خَبِيرُۢ بِمَا تَعۡمَلُونَ</p>
+<p class="bn-trans">মুমিনগণ, তোমরা আল্লাহ তা’আলাকে ভয় কর। প্রত্যেক ব্যক্তির উচিত, আগামী কালের জন্যে সে কি প্রেরণ করে, তা চিন্তা করা। আল্লাহ তা’আলাকে ভয় করতে থাক। তোমরা যা কর, আল্লাহ তা’আলা সে সম্পর্কে খবর রাখেন।</p>
+<p class="en-trans">O you who have believed, fear Allah. And let every soul look to what it has put forth for tomorrow - and fear Allah. Indeed, Allah is Acquainted with what you do</p>
+</div>
+<div class="verse" id="v19">
+<div class="verse-no">আয়াত ১৯</div>
+<p class="arabic" dir="rtl" lang="ar">وَلَا تَكُونُواْ كَٱلَّذِينَ نَسُواْ ٱللَّهَ فَأَنسَىٰهُمۡ أَنفُسَهُمۡۚ أُوْلَـٰٓئِكَ هُمُ ٱلۡفَٰسِقُونَ</p>
+<p class="bn-trans">তোমরা তাদের মত হয়ো না, যারা আল্লাহ তা’আলাকে ভুলে গেছে। ফলে আল্লাহ তা’আলা তাদেরকে আত্ন বিস্মৃত করে দিয়েছেন। তারাই অবাধ্য।</p>
+<p class="en-trans">And be not like those who forgot Allah, so He made them forget themselves. Those are the defiantly disobedient</p>
+</div>
+<div class="verse" id="v20">
+<div class="verse-no">আয়াত ২০</div>
+<p class="arabic" dir="rtl" lang="ar">لَا يَسۡتَوِيٓ أَصۡحَٰبُ ٱلنَّارِ وَأَصۡحَٰبُ ٱلۡجَنَّةِۚ أَصۡحَٰبُ ٱلۡجَنَّةِ هُمُ ٱلۡفَآئِزُونَ</p>
+<p class="bn-trans">জাহান্নামের অধিবাসী এবং জান্নাতের অধিবাসী সমান হতে পারে না। যারা জান্নাতের অধিবাসী, তারাই সফলকাম।</p>
+<p class="en-trans">Not equal are the companions of the Fire and the companions of Paradise. The companions of Paradise - they are the attainers [of success]</p>
+</div>
+<div class="verse" id="v21">
+<div class="verse-no">আয়াত ২১</div>
+<p class="arabic" dir="rtl" lang="ar">لَوۡ أَنزَلۡنَا هَٰذَا ٱلۡقُرۡءَانَ عَلَىٰ جَبَلٖ لَّرَأَيۡتَهُۥ خَٰشِعٗا مُّتَصَدِّعٗا مِّنۡ خَشۡيَةِ ٱللَّهِۚ وَتِلۡكَ ٱلۡأَمۡثَٰلُ نَضۡرِبُهَا لِلنَّاسِ لَعَلَّهُمۡ يَتَفَكَّرُونَ</p>
+<p class="bn-trans">যদি আমি এই কোরআন পাহাড়ের উপর অবতীর্ণ করতাম, তবে তুমি দেখতে যে, পাহাড় বিনীত হয়ে আল্লাহ তা’আলার ভয়ে বিদীর্ণ হয়ে গেছে। আমি এসব দৃষ্টান্ত মানুষের জন্যে বর্ণনা করি, যাতে তারা চিন্তা-ভাবনা করে।</p>
+<p class="en-trans">If We had sent down this Qur&#x27;an upon a mountain, you would have seen it humbled and coming apart from fear of Allah. And these examples We present to the people that perhaps they will give thought</p>
+</div>
+<div class="verse" id="v22">
+<div class="verse-no">আয়াত ২২</div>
+<p class="arabic" dir="rtl" lang="ar">هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَۖ عَٰلِمُ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِۖ هُوَ ٱلرَّحۡمَٰنُ ٱلرَّحِيمُ</p>
+<p class="bn-trans">তিনিই আল্লাহ তা’আলা, তিনি ব্যতীত কোন উপাস্য নেই; তিনি দৃশ্য ও অদৃশ্যকে জানেন তিনি পরম দয়ালু, অসীম দাতা।</p>
+<p class="en-trans">He is Allah, other than whom there is no deity, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful</p>
+</div>
+<div class="verse" id="v23">
+<div class="verse-no">আয়াত ২৩</div>
+<p class="arabic" dir="rtl" lang="ar">هُوَ ٱللَّهُ ٱلَّذِي لَآ إِلَٰهَ إِلَّا هُوَ ٱلۡمَلِكُ ٱلۡقُدُّوسُ ٱلسَّلَٰمُ ٱلۡمُؤۡمِنُ ٱلۡمُهَيۡمِنُ ٱلۡعَزِيزُ ٱلۡجَبَّارُ ٱلۡمُتَكَبِّرُۚ سُبۡحَٰنَ ٱللَّهِ عَمَّا يُشۡرِكُونَ</p>
+<p class="bn-trans">তিনিই আল্লাহ তিনি ব্যতিত কোন উপাস্য নেই। তিনিই একমাত্র মালিক, পবিত্র, শান্তি ও নিরাপত্তাদাতা, আশ্রয়দাতা, পরাক্রান্ত, প্রতাপান্বিত, মাহাত্ন?486;ীল। তারা যাকে অংশীদার করে আল্লাহ তা’ আলা তা থেকে পবিত্র।</p>
+<p class="en-trans">He is Allah, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allah above whatever they associate with Him</p>
+</div>
+<div class="verse" id="v24">
+<div class="verse-no">আয়াত ২৪</div>
+<p class="arabic" dir="rtl" lang="ar">هُوَ ٱللَّهُ ٱلۡخَٰلِقُ ٱلۡبَارِئُ ٱلۡمُصَوِّرُۖ لَهُ ٱلۡأَسۡمَآءُ ٱلۡحُسۡنَىٰۚ يُسَبِّحُ لَهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِۖ وَهُوَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ</p>
+<p class="bn-trans">তিনিই আল্লাহ তা’আলা, স্রষ্টা, উদ্ভাবক, রূপদাতা, উত্তম নাম সমূহ তাঁরই। নভোমন্ডলে ও ভূমন্ডলে যা কিছু আছে, সবই তাঁর পবিত্রতা ঘোষণা করে। তিনি পরাক্রান্ত প্রজ্ঞাময়।</p>
+<p class="en-trans">He is Allah, the Creator, the Inventor, the Fashioner; to Him belong the best names. Whatever is in the heavens and earth is exalting Him. And He is the Exalted in Might, the Wise</p>
+</div>
+</div>
+<script>
+var vlist=document.getElementById("verses");var bBn=document.getElementById("btnBn");var bEn=document.getElementById("btnEn");bBn.addEventListener("click",function(){vlist.classList.remove("show-en");bBn.classList.add("active");bEn.classList.remove("active");});bEn.addEventListener("click",function(){vlist.classList.add("show-en");bEn.classList.add("active");bBn.classList.remove("active");});
+</script>
+<h2>প্রশ্নোত্তর</h2>
+<div class="faq"><h3>সূরা সমাবেশ-এ কয়টি আয়াত আছে?</h3><p>সূরা সমাবেশ (Al-Hashr)-এ মোট ২৪টি আয়াত আছে। এটি কুরআনের ৫৯ নম্বর সূরা।</p></div>
+<div class="faq"><h3>সূরা সমাবেশ কোথায় নাজিল হয়?</h3><p>সূরা সমাবেশ মদীনায় নাজিল হওয়া সূরা — অর্থাৎ এটি মাদানী সূরা।</p></div>
+<div class="faq"><h3>সূরা সমাবেশ অর্থসহ কীভাবে পড়বো?</h3><p>এই পাতায় প্রতিটি আয়াতের আরবি পাঠের নিচে বাংলা অনুবাদ দেওয়া আছে। উপরের বাংলা / English বোতামে ইংরেজি অনুবাদও দেখা যায়। ধীরে ধীরে, অর্থ বুঝে পড়ুন।</p></div>
+<div class="prevnext"><a href="https://noryvello.github.io/quran/surah-al-mujadila.html">← আগের সূরা: অনুযোগকারিণী (Al-Mujadila)</a><a href="https://noryvello.github.io/quran/surah-al-mumtahanah.html">পরের সূরা: নারী, যাকে পরীক্ষা করা হবে (Al-Mumtahanah)</a></div>
+<div class="links"><a href="https://noryvello.github.io/quran/">← সব সূরা (Quran Reader হাব)</a></div>
+<footer>
+  <div class="foot">
+    <a class="logo" href="../"><span class="logo-mark"></span>noryvello</a>
+    <nav><a href="https://noryvello.github.io/about/">About</a><a href="https://noryvello.github.io/contact/">Contact</a><a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a><a href="https://noryvello.github.io/disclaimer/">Disclaimer</a><a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></nav>
+    <small>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a></small>
+  </div>
+<p class="note quran-credits">আরবি পাঠ: উসমানি লিপি, The Noble Qur'an Encyclopedia (quranenc.com) থেকে · বাংলা অনুবাদ: মুহিউদ্দীন খান (tanzil.net) · ইংরেজি অনুবাদ: Umm Muhammad — Saheeh International (tanzil.net) · ডেটা: quran-json v3.1.2 (CC-BY-4.0)</p>
+</footer>
+</div>
+<script>
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){ menu.classList.toggle('open'); });
+  menu.addEventListener('click', function(e){ if(e.target.tagName === 'A') menu.classList.remove('open'); });
+</script>
+</body>
+</html>

@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark" />
+<title>সূরা হ়াজ্জ (Al-Hajj) | Noryvello</title>
+<meta name="description" content="সূরা হ়াজ্জ (Al-Hajj) — ৭৮ আয়াত। আরবি পাঠ, বাংলা ও ইংরেজি অনুবাদসহ পড়ুন।">
+<link rel="canonical" href="https://noryvello.github.io/quran/surah-al-hajj.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="সূরা হ়াজ্জ (Al-Hajj)">
+<meta property="og:description" content="সূরা হ়াজ্জ (Al-Hajj) — ৭৮ আয়াত। আরবি পাঠ, বাংলা ও ইংরেজি অনুবাদসহ পড়ুন।">
+<meta property="og:url" content="https://noryvello.github.io/quran/surah-al-hajj.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+  :root{
+    --bg:#060f0a; --bg2:#08160e; --panel:#0b1c12; --panel2:#0d2417;
+    --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.06);
+    --text:#f2f5f1; --muted:#9fb3a6; --muted2:#7d9486;
+    --green:#34e89a; --green2:#1fd67f; --green-dark:#0f3d26;
+    --amber:#ffb020;
+    --radius:24px;
+    --wrap:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  button,[role="button"]{min-height:2rem}
+  .mono{font-family:"JetBrains Mono",monospace}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px;position:relative;z-index:2}
+
+  /* ---------- background art: diagonal green line + glow, same as reference ---------- */
+  .bg-art{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+  .bg-art::before{content:"";position:absolute;top:-320px;right:-180px;width:760px;height:760px;background:radial-gradient(circle,rgba(28,120,70,.5),transparent 65%)}
+  .bg-art::after{content:"";position:absolute;bottom:-420px;left:-220px;width:700px;height:700px;background:radial-gradient(circle,rgba(20,90,55,.28),transparent 65%)}
+  .diag{position:absolute;top:-140px;right:16%;width:9px;height:1250px;background:linear-gradient(180deg,rgba(52,232,154,.0),rgba(52,232,154,.85) 18%,rgba(52,232,154,.85) 82%,rgba(52,232,154,0));transform:rotate(19deg);transform-origin:top center;box-shadow:0 0 44px rgba(52,232,154,.35);opacity:.75}
+  .diag.thin{right:calc(16% + 22px);width:2px;opacity:.35;height:1100px}
+  .dot{position:absolute;width:5px;height:5px;background:var(--amber);opacity:.75}
+  .star{position:absolute;width:2px;height:2px;border-radius:50%;background:#cfe8d8;opacity:.5}
+
+  /* ---------- pill nav: same size / shape as reference ---------- */
+  .nav-shell{position:sticky;top:12px;z-index:50;padding:12px 24px 0}
+  .nav{max-width:var(--wrap);margin:0 auto;height:62px;display:flex;align-items:center;gap:34px;padding:7px 7px 7px 14px;border-radius:999px;background:rgba(10,26,17,.78);border:1px solid var(--line);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em;white-space:nowrap}
+  .logo-mark{width:32px;height:32px;border-radius:9px;background:#0e2e1c;border:1px solid rgba(52,232,154,.35);display:grid;place-items:center;flex:none}
+  .logo-mark::after{content:"";width:15px;height:3px;border-radius:99px;background:var(--green)}
+  .nav-links{display:flex;gap:30px;margin-left:8px}
+  .nav-links a{font-size:14.5px;font-weight:600;color:#c6d4c9;padding:10px 2px}
+  .nav-links a:hover{color:#fff}
+  .nav-cta{margin-left:auto;background:linear-gradient(180deg,#46f2a6,#22cf82);color:#04160c;font-weight:800;font-size:14.5px;padding:0 22px;height:46px;display:inline-flex;align-items:center;border-radius:999px;white-space:nowrap;box-shadow:0 8px 24px rgba(34,207,130,.35)}
+  .burger{display:none;margin-left:auto;width:46px;height:46px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#fff;font-size:19px;cursor:pointer}
+  .mobile-menu{display:none;max-width:var(--wrap);margin:8px auto 0;background:rgba(10,26,17,.96);border:1px solid var(--line);border-radius:20px;padding:10px}
+  .mobile-menu a{display:block;padding:13px 14px;font-weight:700;border-radius:12px}
+  .mobile-menu.open{display:block}
+
+  /* ---------- hero: same proportions ---------- */
+  .hero{position:relative;padding:118px 0 84px}
+  .hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:44px;align-items:start}
+  .eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+  .eyebrow::before{content:"";width:20px;height:2px;background:var(--green);border-radius:99px;flex:none}
+  h1{font-size:clamp(58px,7.6vw,106px);line-height:.98;letter-spacing:-.045em;font-weight:800;margin:26px 0 0}
+  h1 .u{position:relative;display:inline-block}
+  h1 .u::after{content:"";position:absolute;left:2px;right:2px;bottom:2px;height:9px;border-radius:99px;background:var(--green)}
+  .hero-sub{margin:30px 0 0;font-size:19.5px;line-height:1.55;color:#b9c9bd;max-width:560px;font-weight:500}
+  .hero-btns{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:12px;height:54px;padding:0 28px;border-radius:999px;font-weight:800;font-size:15.5px}
+  .btn-green{background:linear-gradient(180deg,#46f2a6,#22cf82);color:#04160c;box-shadow:0 14px 34px rgba(34,207,130,.32)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.22);color:#fff;background:rgba(255,255,255,.03)}
+  .btn .dash{width:18px;height:2.5px;background:currentColor;border-radius:99px;display:inline-block}
+
+  .hero-cards{display:flex;flex-direction:column;gap:18px;padding-top:118px}
+  .stat-card{border-radius:var(--radius);padding:26px 28px 22px;border:1px solid rgba(52,232,154,.28);background:linear-gradient(150deg,#11452a 0%,#0a2717 58%,#081b10 100%);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+  .stat-card .lbl{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.2em;color:var(--green);text-transform:uppercase}
+  .stat-big{font-size:74px;font-weight:800;letter-spacing:-.04em;line-height:1;margin:14px 0 8px}
+  .stat-big .x{color:var(--amber);font-size:52px;vertical-align:top}
+  .stat-card p{margin:0;color:#a9bfae;font-size:14.5px;font-weight:600}
+  .spark{margin-top:20px;width:100%;height:44px;display:block}
+  .live-card{border-radius:var(--radius);padding:22px 24px;border:1px solid var(--line);background:rgba(13,30,20,.82);backdrop-filter:blur(8px)}
+  .live-card .lbl{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.18em;color:var(--green);text-transform:uppercase;display:flex;align-items:center;gap:8px}
+  .live-card .lbl i{width:7px;height:7px;border-radius:50%;background:var(--amber);display:inline-block}
+  .live-card h3{margin:12px 0 14px;font-size:19px;letter-spacing:-.01em}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:#d7e4da;font-weight:700}
+
+  /* ---------- trusted / platforms strips ---------- */
+  .strip{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);padding:30px 0}
+  .strip .lbl{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.22em;color:var(--muted2);text-transform:uppercase;text-align:center}
+  .brands{display:flex;justify-content:space-between;align-items:center;gap:22px;flex-wrap:wrap;margin-top:20px}
+  .brands span{font-size:21px;font-weight:800;letter-spacing:-.02em;color:rgba(235,244,237,.62);white-space:nowrap}
+  .platforms{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .platforms span{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.06em;padding:9px 16px;border:1px solid var(--line);border-radius:999px;color:#cfe0d3;font-weight:600}
+
+  /* ---------- generic section ---------- */
+  section{padding:92px 0 0}
+  .sec-head{max-width:640px}
+  .sec-head.center{margin:0 auto;text-align:center}
+  .sec-head.center .eyebrow{justify-content:center}
+  .sec-head.center .eyebrow::after{content:"";width:20px;height:2px;background:var(--green);border-radius:99px}
+  h2{font-size:clamp(34px,4.2vw,50px);line-height:1.08;letter-spacing:-.035em;font-weight:800;margin:20px 0 0}
+  .sec-sub{margin:18px 0 0;font-size:17.5px;line-height:1.6;color:var(--muted);font-weight:500}
+
+  /* ---------- why: 5 items, same count as reference ---------- */
+  .why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+  .why-list{display:flex;flex-direction:column}
+  .why-item{display:flex;gap:18px;padding:24px 4px;border-bottom:1px solid var(--line2)}
+  .why-item:first-child{padding-top:6px}
+  .why-item .n{width:38px;height:38px;flex:none;border-radius:12px;background:var(--panel2);border:1px solid rgba(52,232,154,.25);display:grid;place-items:center;color:var(--green);font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700}
+  .why-item h3{margin:2px 0 6px;font-size:18.5px;letter-spacing:-.01em}
+  .why-item p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.55}
+
+  /* ---------- services: 10 cards, same count as reference ---------- */
+  .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:46px}
+  .svc{border:1px solid var(--line2);background:linear-gradient(160deg,#0c1f13,#08160d);border-radius:20px;padding:28px;transition:border-color .2s, transform .2s}
+  .svc:hover{border-color:rgba(52,232,154,.4);transform:translateY(-2px)}
+  .svc .tag{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+  .svc h3{margin:14px 0 8px;font-size:23px;letter-spacing:-.02em}
+  .svc p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.6;min-height:50px}
+  .svc a{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:800;font-size:14.5px;color:#fff}
+  .svc a i{font-style:normal;color:var(--green)}
+  .full-link{margin-top:22px;border:1px dashed rgba(52,232,154,.35);border-radius:20px;padding:22px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .full-link b{font-size:17px}
+  .full-link span{color:var(--muted);font-size:14.5px;display:block;margin-top:3px}
+
+  /* ---------- stats bar: 4 stats, same as reference ---------- */
+  .stats{margin-top:92px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);padding:44px 0}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:26px}
+  .stat b{font-size:54px;letter-spacing:-.04em;font-weight:800;display:block;line-height:1}
+  .stat b em{font-style:normal;color:var(--green)}
+  .stat span{display:block;margin-top:10px;color:var(--muted);font-size:14.5px;font-weight:600}
+
+  /* ---------- work: 3 projects, same as reference ---------- */
+  .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:46px}
+  .work{border:1px solid var(--line2);border-radius:22px;overflow:hidden;background:var(--panel)}
+  .work.wide{grid-column:1 / -1;display:grid;grid-template-columns:1.05fr .95fr}
+  .work-art{min-height:230px;position:relative;overflow:hidden}
+  .work.wide .work-art{min-height:300px}
+  .art1{background:radial-gradient(600px 300px at 20% 0%,rgba(52,232,154,.4),transparent 60%),linear-gradient(140deg,#123d24,#081a0f)}
+  .art2{background:radial-gradient(500px 260px at 80% 0%,rgba(255,176,32,.32),transparent 60%),linear-gradient(140deg,#2b2410,#12100a)}
+  .art3{background:radial-gradient(500px 260px at 20% 0%,rgba(80,180,255,.3),transparent 60%),linear-gradient(140deg,#12283d,#0a141f)}
+  .work-art .glyph{position:absolute;inset:0;display:grid;place-items:center;font-family:"JetBrains Mono",monospace;font-size:13px;letter-spacing:.3em;color:rgba(255,255,255,.55);text-transform:uppercase;text-align:center;padding:20px}
+  .work-art .ring{position:absolute;width:280px;height:280px;border:1.5px solid rgba(255,255,255,.16);border-radius:50%;right:-70px;bottom:-120px}
+  .work-art .ring2{position:absolute;width:180px;height:180px;border:1.5px solid rgba(255,255,255,.12);border-radius:50%;right:-20px;bottom:-70px}
+  .work-body{padding:28px}
+  .work-body .tags{display:flex;gap:8px;flex-wrap:wrap}
+  .work-body h3{margin:16px 0 8px;font-size:27px;letter-spacing:-.02em}
+  .work-body p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.6}
+  .metrics{display:flex;gap:30px;margin-top:22px;flex-wrap:wrap}
+  .metrics div b{font-size:25px;letter-spacing:-.02em;display:block}
+  .metrics div span{font-size:12.5px;color:var(--muted2);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+
+  /* ---------- process: 4 steps, same as reference ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px;position:relative}
+  .steps::before{content:"";position:absolute;top:27px;left:4%;right:4%;height:2px;background:linear-gradient(90deg,transparent,rgba(52,232,154,.5),rgba(52,232,154,.5),transparent)}
+  .step{padding:0 6px;position:relative}
+  .step .num{width:54px;height:54px;border-radius:50%;background:var(--bg);border:1.5px solid rgba(52,232,154,.55);display:grid;place-items:center;font-family:"JetBrains Mono",monospace;font-weight:700;font-size:14px;color:var(--green);position:relative;z-index:1}
+  .step h3{margin:20px 0 8px;font-size:20px}
+  .step p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
+
+  /* ---------- CTA + footer ---------- */
+  .cta{margin:100px 0 0;border:1px solid rgba(52,232,154,.25);border-radius:28px;padding:64px 40px;text-align:center;background:radial-gradient(700px 320px at 50% -10%,rgba(52,232,154,.22),transparent 65%),linear-gradient(160deg,#0d2718,#08160d);position:relative;overflow:hidden}
+  .cta h2{font-size:clamp(36px,5vw,58px)}
+  .cta p{margin:18px auto 0;color:var(--muted);font-size:17.5px;max-width:520px;line-height:1.6}
+  .cta .btn{margin-top:32px}
+  footer{margin-top:80px;border-top:1px solid var(--line2);padding:38px 0 44px}
+  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+  .foot nav{display:flex;gap:26px;flex-wrap:wrap}
+  .foot nav a{font-size:14px;font-weight:600;color:var(--muted);padding:8px 0}
+  .foot small{color:var(--muted2);font-size:13px}
+
+  @media (max-width:900px){
+    .diag{right:-30px;opacity:.32}
+    .diag.thin{display:none}
+    .nav-links{display:none}
+    .nav-cta{display:none}
+    .burger{display:grid;place-items:center}
+    .hero{padding:64px 0 56px}
+    .hero-grid{grid-template-columns:1fr}
+    .hero-cards{padding-top:6px}
+    .why-grid{grid-template-columns:1fr;gap:28px}
+    .svc-grid{grid-template-columns:1fr}
+    .stats-grid{grid-template-columns:1fr 1fr}
+    .work-grid{grid-template-columns:1fr}
+    .work.wide{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr;gap:34px 16px}
+    .steps::before{display:none}
+    .brands{justify-content:center}
+    section{padding:64px 0 0}
+    .cta{padding:48px 24px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* =====================================================================
+   Noryvello theme — extension (part 2 of theme.css)
+   Part 1 above is Suraiya's demo CSS, verbatim, byte for byte — the
+   Greenline-style dark premium theme: same tokens, same components,
+   same sizes and proportions.
+   This part adapts those same tokens to the live site's two page types:
+   - body.hub     — the homepage (1120px, sections, cards)
+   - body.content — every article/tool page (760px reading width)
+   Nothing here changes any page's content — only its look. Page-specific
+   rules from a page's own extra <style> block (buttons, countdowns)
+   keep working: they come after this block and only their colours were
+   remapped to these tokens.
+   ===================================================================== */
+
+/* ---------- shared content components (every page) ---------- */
+.answer{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:18px 20px;font-size:17px;line-height:1.6;margin:16px 0}
+.byline{font-size:14px;color:var(--muted);margin:6px 0 0}
+.calc{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:20px;margin:16px 0}
+.calc label{display:block;font-weight:600;margin:12px 0 6px;font-size:14.5px}
+.calc input,.calc select,.calc textarea{width:100%;min-height:56px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:16px;background:#08160e;color:var(--text)}
+.calc input:focus,.calc select:focus,.calc textarea:focus{outline:none;border-color:rgba(52,232,154,.55);box-shadow:0 0 0 3px rgba(52,232,154,.18)}
+.calc button,.copy-btn{min-height:56px;padding:14px 20px;font-size:16px;font-weight:800;border:0;border-radius:999px;background:linear-gradient(180deg,#46f2a6,#22cf82);color:#04160c;cursor:pointer;width:100%;margin-top:14px;box-shadow:0 8px 24px rgba(34,207,130,.3)}
+.calc button.secondary,.clear-btn{background:rgba(255,255,255,.04);color:var(--green);border:1px solid rgba(52,232,154,.4);box-shadow:none}
+.calc .out{font-size:20px;font-weight:800;margin-top:16px}
+.calc .steps{font-size:15px;color:var(--muted);margin-top:8px;white-space:pre-line}
+.calc .msg{font-size:15px;margin-top:10px;color:var(--muted)}
+.warn{background:rgba(255,176,32,.07);border:1px solid rgba(255,176,32,.35);border-radius:20px;padding:16px 20px;margin:16px 0;font-size:15.5px;line-height:1.6}
+.faq{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:18px 20px;margin:12px 0}
+.faq h3{font-size:17.5px;margin-bottom:6px;letter-spacing:-.01em}
+.faq p{color:var(--muted);font-size:15.5px;line-height:1.6}
+.links{margin-top:20px}
+.links a{color:var(--green);font-weight:600}
+.note{font-size:14px;color:var(--muted2)}
+.countdown{font-size:26px;font-weight:800;text-align:center;margin:8px 0}
+code{background:rgba(52,232,154,.12);color:#b7f5d3;padding:1px 6px;border-radius:6px;font-family:"JetBrains Mono",monospace;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+th,td{border:1px solid var(--line2);padding:10px 12px;text-align:left}
+th{background:var(--panel2);color:var(--green);font-weight:700}
+ol,ul{margin:10px 0 10px 22px}
+li{margin:6px 0}
+li::marker{color:var(--green)}
+input[type="checkbox"]{width:22px;height:22px;accent-color:var(--green2)}
+p a,li a,td a,h2 a,h3 a{color:var(--green)}
+.hide{display:none!important}
+
+/* ---------- content pages (articles + tools) ---------- */
+body.content{--wrap:760px}
+body.content .wrap{padding:24px 16px 48px}
+body.content section{padding:0}
+body.content h1{font-size:clamp(34px,4.6vw,48px);line-height:1.12;letter-spacing:-.035em;margin:18px 0 12px}
+body.content h2{font-size:24px;line-height:1.3;letter-spacing:-.02em;margin:28px 0 10px}
+body.content footer{margin-top:40px;padding:32px 0 0}
+
+/* ---------- hub ---------- */
+body.hub .wrap{padding:0 24px 48px}
+body.hub .hero{background:linear-gradient(150deg,#11452a 0%,#0a2717 58%,#081b10 100%);border:1px solid rgba(52,232,154,.28);border-radius:var(--radius);padding:32px 28px 28px;margin:26px 0 18px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+body.hub .hero h1{font-size:clamp(34px,4.6vw,48px);line-height:1.1;letter-spacing:-.035em;margin:0 0 10px}
+body.hub .hero .tag{font-size:17.5px;line-height:1.6;color:#b9c9bd;max-width:640px}
+body.hub .hero .chips{margin-top:16px}
+body.hub .search{margin-top:18px}
+body.hub .search label{display:block;font-size:14px;font-weight:600;color:var(--muted);margin-bottom:6px}
+body.hub .search input{width:100%;padding:14px 20px;border:1px solid var(--line);border-radius:999px;font-size:16px;background:rgba(255,255,255,.06);color:var(--text);outline:0}
+body.hub .search input::placeholder{color:var(--muted2)}
+body.hub .search input:focus{border-color:rgba(52,232,154,.55);box-shadow:0 0 0 3px rgba(52,232,154,.18)}
+body.hub #resultCount{font-size:13.5px;color:var(--muted);margin-top:8px;min-height:18px}
+body.hub #noResults{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-radius:20px;padding:20px;text-align:center;margin-top:22px;font-size:16px;color:var(--muted)}
+body.hub .note{margin-top:22px}
+body.hub .cats{position:sticky;top:86px;z-index:40;display:flex;gap:8px;overflow-x:auto;padding:10px 2px;margin-bottom:6px;scrollbar-width:none;background:rgba(10,26,17,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:999px}
+body.hub .cats::-webkit-scrollbar{display:none}
+body.hub .cats a{white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;color:#c6d4c9;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+body.hub .cats a:hover{background:rgba(52,232,154,.14);color:#fff;border-color:rgba(52,232,154,.4)}
+body.hub section.toolsec{padding:0;margin-top:28px;scroll-margin-top:160px}
+body.hub #faqsec{padding:0;margin-top:40px;scroll-margin-top:160px}
+body.hub section.toolsec h2,body.hub #faqsec h2{font-size:26px;line-height:1.25;letter-spacing:-.02em;margin:0 0 4px}
+body.hub .cnt{display:inline-block;vertical-align:middle;background:rgba(52,232,154,.14);color:var(--green);border-radius:999px;font-size:12.5px;font-weight:700;padding:2px 9px;margin-left:8px}
+body.hub .secdesc{font-size:14.5px;color:var(--muted);margin-bottom:12px}
+body.hub .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+body.hub .card{background:linear-gradient(160deg,#0c1f13,#08160d);border:1px solid var(--line2);border-top:3px solid rgba(52,232,154,.45);border-radius:20px;padding:16px;transition:border-color .2s,transform .2s}
+body.hub .card:hover{transform:translateY(-2px);border-color:rgba(52,232,154,.4);border-top-color:var(--green)}
+body.hub .card h3{font-size:17px;line-height:1.35}
+body.hub .card h3 a{color:#fff;text-decoration:none}
+body.hub .card h3 a:hover{color:var(--green)}
+body.hub .card p{font-size:14.5px;color:var(--muted);margin-top:5px}
+body.hub footer{margin-top:48px;padding:32px 0 0}
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "সূরা হ়াজ্জ-এ কয়টি আয়াত আছে?", "acceptedAnswer": {"@type": "Answer", "text": "সূরা হ়াজ্জ (Al-Hajj)-এ মোট ৭৮টি আয়াত আছে। এটি কুরআনের ২২ নম্বর সূরা।"}}, {"@type": "Question", "name": "সূরা হ়াজ্জ কোথায় নাজিল হয়?", "acceptedAnswer": {"@type": "Answer", "text": "সূরা হ়াজ্জ মদীনায় নাজিল হওয়া সূরা — অর্থাৎ এটি মাদানী সূরা।"}}, {"@type": "Question", "name": "সূরা হ়াজ্জ অর্থসহ কীভাবে পড়বো?", "acceptedAnswer": {"@type": "Answer", "text": "এই পাতায় প্রতিটি আয়াতের আরবি পাঠের নিচে বাংলা অনুবাদ দেওয়া আছে। উপরের বাংলা / English বোতামে ইংরেজি অনুবাদও দেখা যায়। ধীরে ধীরে, অর্থ বুঝে পড়ুন।"}}]}</script>
+</head>
+<body class="content">
+
+<div class="bg-art" aria-hidden="true">
+  <div class="diag"></div><div class="diag thin"></div>
+  <span class="dot" style="top:120px;left:52%"></span>
+  <span class="dot" style="top:330px;right:12%"></span>
+  <span class="dot" style="top:520px;right:22%"></span>
+  <span class="star" style="top:180px;left:12%"></span>
+  <span class="star" style="top:420px;left:6%"></span>
+  <span class="star" style="top:260px;right:30%"></span>
+  <span class="star" style="top:640px;left:20%"></span>
+</div>
+
+<div class="nav-shell">
+  <header class="nav">
+    <a class="logo" href="../"><span class="logo-mark"></span>noryvello</a>
+    <nav class="nav-links">
+      <a href="../#calculators">Tools</a>
+      <a href="../#everyday-guides-checklists">Guides</a>
+      <a href="../#ai-guides">AI Guides</a>
+      <a href="../#new-guides">New</a>
+    </nav>
+    <a class="nav-cta" href="../#calculators">Explore tools</a>
+    <button class="burger" id="burger" aria-label="Open menu">☰</button>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="../#calculators">Tools</a><a href="../#everyday-guides-checklists">Guides</a><a href="../#ai-guides">AI Guides</a><a href="../#new-guides">New</a><a href="../#calculators">Explore tools</a>
+  </div>
+</div>
+
+<div class="wrap">
+
+<h1>সূরা হ়াজ্জ (Al-Hajj)<span class="surah-arabic" dir="rtl" lang="ar">الحج</span></h1>
+<p class="byline">সূরা ২২ · মাদানী · ৭৮ আয়াত</p>
+<p>সূরা হ়াজ্জ (Al-Hajj) পবিত্র কুরআনের ২২ নম্বর সূরা। এটি মাদানী সূরা, অর্থাৎ মদীনায় নাজিল হয়েছে। সূরাটিতে মোট ৭৮টি আয়াত আছে। নামের অর্থ “হ়াজ্জ”। মাঝারি আকারের সূরা — এক বসায় অর্থসহ পড়া যায়, চাইলে কয়েক ভাগে ভাগ করেও পড়া যায়।</p>
+<p>এই পাতায় সূরার প্রতিটি আয়াত আরবি পাঠসহ দেওয়া আছে, আর প্রতিটি আয়াতের ঠিক নিচে আছে বাংলা অনুবাদ। ইংরেজি অনুবাদ দেখতে চাইলে আয়াতের উপরের বাংলা / English বোতাম ব্যবহার করুন। শুধু আরবি পড়ে যাওয়ার চেয়ে অর্থ বুঝে পড়লে আয়াতের শিক্ষা মনে থাকে বেশি, তাই তাড়াহুড়ো না করে ধীরে ধীরে পড়ুন। কোনো আয়াত কঠিন মনে হলে সেটি আবার পড়ুন, আর প্রয়োজনে নির্ভরযোগ্য তাফসীর দেখুন।</p>
+<p>পড়া শেষ হলে নিচের লিংক থেকে আগের বা পরের সূরায় যেতে পারবেন, আর সব সূরার তালিকা থেকে যেকোনো সূরা বেছে নিতে পারবেন। প্রতিদিন অল্প অল্প করে হলেও নিয়মিত কুরআন পড়ার অভ্যাস গড়ে তোলাই সবচেয়ে বড় কথা — অর্থ বুঝে পড়া সেই অভ্যাসকে আরও গভীর করে।</p>
+<div class="facts"><div><span>সূরা নম্বর</span><b>২২</b></div><div><span>অবতীর্ণ</span><b>মাদানী</b></div><div><span>আয়াত</span><b>৭৮</b></div></div>
+<h2>আয়াতসমূহ</h2>
+<div class="lang-toggle"><button id="btnBn" class="active" type="button">বাংলা</button><button id="btnEn" type="button">English</button></div>
+<div class="verses" id="verses">
+<div class="verse" id="v1">
+<div class="verse-no">আয়াত ১</div>
+<p class="arabic" dir="rtl" lang="ar">يَـٰٓأَيُّهَا ٱلنَّاسُ ٱتَّقُواْ رَبَّكُمۡۚ إِنَّ زَلۡزَلَةَ ٱلسَّاعَةِ شَيۡءٌ عَظِيمٞ</p>
+<p class="bn-trans">হে লোক সকল! তোমাদের পালনকর্তাকে ভয় কর। নিশ্চয় কেয়ামতের প্রকম্পন একটি ভয়ংকর ব্যাপার।</p>
+<p class="en-trans">O mankind, fear your Lord. Indeed, the convulsion of the [final] Hour is a terrible thing</p>
+</div>
+<div class="verse" id="v2">
+<div class="verse-no">আয়াত ২</div>
+<p class="arabic" dir="rtl" lang="ar">يَوۡمَ تَرَوۡنَهَا تَذۡهَلُ كُلُّ مُرۡضِعَةٍ عَمَّآ أَرۡضَعَتۡ وَتَضَعُ كُلُّ ذَاتِ حَمۡلٍ حَمۡلَهَا وَتَرَى ٱلنَّاسَ سُكَٰرَىٰ وَمَا هُم بِسُكَٰرَىٰ وَلَٰكِنَّ عَذَابَ ٱللَّهِ شَدِيدٞ</p>
+<p class="bn-trans">যেদিন তোমরা তা প্রত্যক্ষ করবে, সেদিন প্রত্যেক স্তন্যধাত্রী তার দুধের শিশুকে বিস্মৃত হবে এবং প্রত্যেক গর্ভবতী তার গর্ভপাত করবে এবং মানুষকে তুমি দেখবে মাতাল; অথচ তারা মাতাল নয় বস্তুতঃ আল্লাহর আযাব সুকঠিন।</p>
+<p class="en-trans">On the Day you see it every nursing mother will be distracted from that [child] she was nursing, and every pregnant woman will abort her pregnancy, and you will see the people [appearing] intoxicated while they are not intoxicated; but the punishment of Allah is severe</p>
+</div>
+<div class="verse" id="v3">
+<div class="verse-no">আয়াত ৩</div>
+<p class="arabic" dir="rtl" lang="ar">وَمِنَ ٱلنَّاسِ مَن يُجَٰدِلُ فِي ٱللَّهِ بِغَيۡرِ عِلۡمٖ وَيَتَّبِعُ كُلَّ شَيۡطَٰنٖ مَّرِيدٖ</p>
+<p class="bn-trans">কতক মানুষ অজ্ঞানতাবশতঃ আল্লাহ সম্পꦣ2503;ক বিতর্ক করে এবং প্রত্যেক অবাধ্য শয়তানের অনুসরণ করে।</p>
+<p class="en-trans">And of the people is he who disputes about Allah without knowledge and follows every rebellious devil</p>
+</div>
+<div class="verse" id="v4">
+<div class="verse-no">আয়াত ৪</div>
+<p class="arabic" dir="rtl" lang="ar">كُتِبَ عَلَيۡهِ أَنَّهُۥ مَن تَوَلَّاهُ فَأَنَّهُۥ يُضِلُّهُۥ وَيَهۡدِيهِ إِلَىٰ عَذَابِ ٱلسَّعِيرِ</p>
+<p class="bn-trans">শয়তান সম্পর্কে লিখে দেয়া হয়েছে যে, যে কেউ তার সাথী হবে, সে তাকে বিভ্রান্ত করবে এবং দোযখের আযাবের দিকে পরিচালিত করবে।</p>
+<p class="en-trans">It has been decreed for every devil that whoever turns to him - he will misguide him and will lead him to the punishment of the Blaze</p>
+</div>
+<div class="verse" id="v5">
+<div class="verse-no">আয়াত ৫</div>
+<p class="arabic" dir="rtl" lang="ar">يَـٰٓأَيُّهَا ٱلنَّاسُ إِن كُنتُمۡ فِي رَيۡبٖ مِّنَ ٱلۡبَعۡثِ فَإِنَّا خَلَقۡنَٰكُم مِّن تُرَابٖ ثُمَّ مِن نُّطۡفَةٖ ثُمَّ مِنۡ عَلَقَةٖ ثُمَّ مِن مُّضۡغَةٖ مُّخَلَّقَةٖ وَغَيۡرِ مُخَلَّقَةٖ لِّنُبَيِّنَ لَكُمۡۚ وَنُقِرُّ فِي ٱلۡأَرۡحَامِ مَا نَشَآءُ إِلَىٰٓ أَجَلٖ مُّسَمّٗى ثُمَّ نُخۡرِجُكُمۡ طِفۡلٗا ثُمَّ لِتَبۡلُغُوٓاْ أَشُدَّكُمۡۖ وَمِنكُم مَّن يُتَوَفَّىٰ وَمِنكُم مَّن يُرَدُّ إِلَىٰٓ أَرۡذَلِ ٱلۡعُمُرِ لِكَيۡلَا يَعۡلَمَ مِنۢ بَعۡدِ عِلۡمٖ شَيۡـٔٗاۚ وَتَرَى ٱلۡأَرۡضَ هَامِدَةٗ فَإِذَآ أَنزَلۡنَا عَلَيۡهَا ٱلۡمَآءَ ٱهۡتَزَّتۡ وَرَبَتۡ وَأَنۢبَتَتۡ مِن كُلِّ زَوۡجِۭ بَهِيجٖ</p>
+<p class="bn-trans">হে লোকসকল! যদি তোমরা পুনরুত্থানের ব্যাপারে সন্দিগ্ধ হও, তবে (ভেবে দেখ-) আমি তোমাদেরকে মৃত্তিকা থেকে সৃষ্টি করেছি। এরপর বীর্য থেকে, এরপর জমাট রক্ত থেকে, এরপর পূর্ণাকৃতিবিশিষ্ট ও অপূর্ণাকৃতিবিশিষ্ট মাংসপিন্ড থেকে, তোমাদের কাছে ব্যক্ত করার জন্যে। আর আমি এক নির্দিষ্ট কালের জন্যে মাতৃগর্ভে যা ইচ্ছা রেখে দেই, এরপর আমি তোমাদেরকে শিশু অবস্থায় বের করি; তারপর যাতে তোমরা যৌবনে পদার্পণ কর। তোমাদের মধ্যে কেউ কেউ মৃত্যুমুখে পতিত হয় এবং তোমাদের মধ্যে কাউকে নিষ্কর্মা বয়স পর্যন্ত পৌছানো হয়, যাতে সে জানার পর জ্ঞাত বিষয় সম্পর্কে সজ্ঞান থাকে না। তুমি ভূমিকে পতিত দেখতে পাও, অতঃপর আমি যখন তাতে বৃষ্টি বর্ষণ করি, তখন তা সতেজ ও স্ফীত হয়ে যায় এবং সর্বপ্রকার সুদৃশ্য উদ্ভিদ উৎপন্ন করে।</p>
+<p class="en-trans">O People, if you should be in doubt about the Resurrection, then [consider that] indeed, We created you from dust, then from a sperm-drop, then from a clinging clot, and then from a lump of flesh, formed and unformed - that We may show you. And We settle in the wombs whom We will for a specified term, then We bring you out as a child, and then [We develop you] that you may reach your [time of] maturity. And among you is he who is taken in [early] death, and among you is he who is returned to the most decrepit [old] age so that he knows, after [once having] knowledge, nothing. And you see the earth barren, but when We send down upon it rain, it quivers and swells and grows [something] of every beautiful kind</p>
+</div>
+<div class="verse" id="v6">
+<div class="verse-no">আয়াত ৬</div>
+<p class="arabic" dir="rtl" lang="ar">ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلۡحَقُّ وَأَنَّهُۥ يُحۡيِ ٱلۡمَوۡتَىٰ وَأَنَّهُۥ عَلَىٰ كُلِّ شَيۡءٖ قَدِيرٞ</p>
+<p class="bn-trans">এগুলো এ কারণে যে, আল্লাহ সত্য এবং তিনি মৃতকে জীবিত করেন এবং তিনি সবকিছুর উপর ক্ষমতাবান।</p>
+<p class="en-trans">That is because Allah is the Truth and because He gives life to the dead and because He is over all things competent</p>
+</div>
+<div class="verse" id="v7">
+<div class="verse-no">আয়াত ৭</div>
+<p class="arabic" dir="rtl" lang="ar">وَأَنَّ ٱلسَّاعَةَ ءَاتِيَةٞ لَّا رَيۡبَ فِيهَا وَأَنَّ ٱللَّهَ يَبۡعَثُ مَن فِي ٱلۡقُبُورِ</p>
+<p class="bn-trans">এবং এ কারণে যে, কেয়ামত অবশ্যম্ভাবী, এতে সন্দেহ নেই এবং এ কারণে যে, কবরে যারা আছে, আল্লাহ তাদেরকে পুনরুত্থিত করবেন।</p>
+<p class="en-trans">And [that they may know] that the Hour is coming - no doubt about it - and that Allah will resurrect those in the graves</p>
+</div>
+<div class="verse" id="v8">
+<div class="verse-no">আয়াত ৮</div>
+<p class="arabic" dir="rtl" lang="ar">وَمِنَ ٱلنَّاسِ مَن يُجَٰدِلُ فِي ٱللَّهِ بِغَيۡرِ عِلۡمٖ وَلَا هُدٗى وَلَا كِتَٰبٖ مُّنِيرٖ</p>
+<p class="bn-trans">কতক মানুষ জ্ঞান; প্রমাণ ও উজ্জ্বল কিতাব ছাড়াই আল্লাহ সম্পর্কে বিতর্ক করে।</p>
+<p class="en-trans">And of the people is he who disputes about Allah without knowledge or guidance or an enlightening book [from Him]</p>
+</div>
+<div class="verse" id="v9">
+<div class="verse-no">আয়াত ৯</div>
+<p class="arabic" dir="rtl" lang="ar">ثَانِيَ عِطۡفِهِۦ لِيُضِلَّ عَن سَبِيلِ ٱللَّهِۖ لَهُۥ فِي ٱلدُّنۡيَا خِزۡيٞۖ وَنُذِيقُهُۥ يَوۡمَ ٱلۡقِيَٰمَةِ عَذَابَ ٱلۡحَرِيقِ</p>
+<p class="bn-trans">সে পার্শ্ব পরিবর্তন করে বিতর্ক করে, যাতে আল্লাহর পথ থেকে বিভ্রান্ত করে দেয়। তার জন্যে দুনিয়াতে লাঞ্ছনা আছে এবং কেয়ামতের দিন আমি তাকে দহন-যন্ত্রণা আস্বাদন করাব।</p>
+<p class="en-trans">Twisting his neck [in arrogance] to mislead [people] from the way of Allah. For him in the world is disgrace, and We will make him taste on the Day of Resurrection the punishment of the Burning Fire [while it is said]</p>
+</div>
+<div class="verse" id="v10">
+<div class="verse-no">আয়াত ১০</div>
+<p class="arabic" dir="rtl" lang="ar">ذَٰلِكَ بِمَا قَدَّمَتۡ يَدَاكَ وَأَنَّ ٱللَّهَ لَيۡسَ بِظَلَّـٰمٖ لِّلۡعَبِيدِ</p>
+<p class="bn-trans">এটা তোমার দুই হাতের কর্মের কারণে, আল্লাহ বান্দাদের প্রতি জুলুম করেন না।</p>
+<p class="en-trans">That is for what your hands have put forth and because Allah is not ever unjust to [His] servants</p>
+</div>
+<div class="verse" id="v11">
+<div class="verse-no">আয়াত ১১</div>
+<p class="arabic" dir="rtl" lang="ar">وَمِنَ ٱلنَّاسِ مَن يَعۡبُدُ ٱللَّهَ عَلَىٰ حَرۡفٖۖ فَإِنۡ أَصَابَهُۥ خَيۡرٌ ٱطۡمَأَنَّ بِهِۦۖ وَإِنۡ أَصَابَتۡهُ فِتۡنَةٌ ٱنقَلَبَ عَلَىٰ وَجۡهِهِۦ خَسِرَ ٱلدُّنۡيَا وَٱلۡأٓخِرَةَۚ ذَٰلِكَ هُوَ ٱلۡخُسۡرَانُ ٱلۡمُبِينُ</p>
+<p class="bn-trans">মানুষের মধ্যে কেউ কেউ দ্বিধা-দ্বন্দ্বে জড়িত হয়ে আল্লাহর এবাদত করে। যদি সে কল্যাণ প্রাপ্ত হয়, তবে এবাদতের উপর কায়েম থাকে এবং যদি কোন পরীক্ষায় পড়ে, তবে পূর্বাবস্থায় ফিরে যায়। সে ইহকালে ও পরকালে ক্ষতিগ্রস্ত। এটাই প্রকাশ্য ক্ষতি</p>
+<p class="en-trans">And of the people is he who worships Allah on an edge. If he is touched by good, he is reassured by it; but if he is struck by trial, he turns on his face [to the other direction]. He has lost [this] world and the Hereafter. That is what is the manifest loss</p>
+</div>
+<div class="verse" id="v12">
+<div class="verse-no">আয়াত ১২</div>
+<p class="arabic" dir="rtl" lang="ar">يَدۡعُواْ مِن دُونِ ٱللَّهِ مَا لَا يَضُرُّهُۥ وَمَا لَا يَنفَعُهُۥۚ ذَٰلِكَ هُوَ ٱلضَّلَٰلُ ٱلۡبَعِيدُ</p>
+<p class="bn-trans">সে আল্লাহর পরিবর্তে এমন কিছুকে ডাকে, যে তার অপকার করতে পারে না এবং উপকারও করতে পারে না। এটাই চরম পথভ্রষ্টতা।</p>
+<p class="en-trans">He invokes instead of Allah that which neither harms him nor benefits him. That is what is the extreme error</p>
+</div>
+<div class="verse" id="v13">
+<div class="verse-no">আয়াত ১৩</div>
+<p class="arabic" dir="rtl" lang="ar">يَدۡعُواْ لَمَن ضَرُّهُۥٓ أَقۡرَبُ مِن نَّفۡعِهِۦۚ لَبِئۡسَ ٱلۡمَوۡلَىٰ وَلَبِئۡسَ ٱلۡعَشِيرُ</p>
+<p class="bn-trans">সে এমন কিছুকে ডাকে, যার অপকার উপকারের আগে পৌছে। কত মন্দ এই বন্ধু এবং কত মন্দ এই সঙ্গী।</p>
+<p class="en-trans">He invokes one whose harm is closer than his benefit - how wretched the protector and how wretched the associate</p>
+</div>
+<div class="verse" id="v14">
+<div class="verse-no">আয়াত ১৪</div>
+<p class="arabic" dir="rtl" lang="ar">إِنَّ ٱللَّهَ يُدۡخِلُ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ جَنَّـٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُۚ إِنَّ ٱللَّهَ يَفۡعَلُ مَا يُرِيدُ</p>
+<p class="bn-trans">যারা বিশ্বাস স্থাপন করে ও সৎকর্ম সম্পাদন করে, আল্লাহ তাদেরকে জান্নাতে দাখিল করবেন, যার তলদেশ দিয়ে নির্ঝরণীসমূহ প্রবাহিত হয়। আল্লাহ যা ইচ্ছা তাই করেন।</p>
+<p class="en-trans">Indeed, Allah will admit those who believe and do righteous deeds to gardens beneath which rivers flow. Indeed, Allah does what He intends</p>
+</div>
+<div class="verse" id="v15">
+<div class="verse-no">আয়াত ১৫</div>
+<p class="arabic" dir="rtl" lang="ar">مَن كَانَ يَظُنُّ أَن لَّن يَنصُرَهُ ٱللَّهُ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِ فَلۡيَمۡدُدۡ بِسَبَبٍ إِلَى ٱلسَّمَآءِ ثُمَّ لۡيَقۡطَعۡ فَلۡيَنظُرۡ هَلۡ يُذۡهِبَنَّ كَيۡدُهُۥ مَا يَغِيظُ</p>
+<p class="bn-trans">সে ধারণা করে যে, আল্লাহ কখনই ইহকালে ও পরকালে রাসূলকে সাহায্য করবেন না, সে একটি রশি আকাশ পর্যন্ত ঝুলিয়ে নিক; এরপর কেটে দিক; অতঃপর দেখুক তার এই কৌশল তার আক্রোশ দূর করে কিনা।</p>
+<p class="en-trans">Whoever should think that Allah will not support [Prophet Muhammad] in this world and the Hereafter - let him extend a rope to the ceiling, then cut off [his breath], and let him see: will his effort remove that which enrages [him]</p>
+</div>
+<div class="verse" id="v16">
+<div class="verse-no">আয়াত ১৬</div>
+<p class="arabic" dir="rtl" lang="ar">وَكَذَٰلِكَ أَنزَلۡنَٰهُ ءَايَٰتِۭ بَيِّنَٰتٖ وَأَنَّ ٱللَّهَ يَهۡدِي مَن يُرِيدُ</p>
+<p class="bn-trans">এমনিভাবে আমি সুস্পষ্ট আয়াত রূপে কোরআন নাযিল করেছি এবং আল্লাহ-ই যাকে ইচ্ছা হেদায়েত করেন।</p>
+<p class="en-trans">And thus have We sent the Qur&#x27;an down as verses of clear evidence and because Allah guides whom He intends</p>
+</div>
+<div class="verse" id="v17">
+<div class="verse-no">আয়াত ১৭</div>
+<p class="arabic" dir="rtl" lang="ar">إِنَّ ٱلَّذِينَ ءَامَنُواْ وَٱلَّذِينَ هَادُواْ وَٱلصَّـٰبِـِٔينَ وَٱلنَّصَٰرَىٰ وَٱلۡمَجُوسَ وَٱلَّذِينَ أَشۡرَكُوٓاْ إِنَّ ٱللَّهَ يَفۡصِلُ بَيۡنَهُمۡ يَوۡمَ ٱلۡقِيَٰمَةِۚ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَيۡءٖ شَهِيدٌ</p>
+<p class="bn-trans">যারা মুসলমান, যারা ইহুদী, সাবেয়ী, খ্রীষ্টান, অগ্নিপুজক এবং যারা মুশরেক, কেয়ামতের দিন আল্লাহ অবশ্যই তাদের মধ্যে ফায়সালা করে দেবেন। সবকিছুই আল্লাহর দৃষ্টির সামনে।</p>
+<p class="en-trans">Indeed, those who have believed and those who were Jews and the Sabeans and the Christians and the Magians and those who associated with Allah - Allah will judge between them on the Day of Resurrection. Indeed Allah is, over all things, Witness</p>
+</div>
+<div class="verse" id="v18">
+<div class="verse-no">আয়াত ১৮</div>
+<p class="arabic" dir="rtl" lang="ar">أَلَمۡ تَرَ أَنَّ ٱللَّهَ يَسۡجُدُۤ لَهُۥۤ مَن فِي ٱلسَّمَٰوَٰتِ وَمَن فِي ٱلۡأَرۡضِ وَٱلشَّمۡسُ وَٱلۡقَمَرُ وَٱلنُّجُومُ وَٱلۡجِبَالُ وَٱلشَّجَرُ وَٱلدَّوَآبُّ وَكَثِيرٞ مِّنَ ٱلنَّاسِۖ وَكَثِيرٌ حَقَّ عَلَيۡهِ ٱلۡعَذَابُۗ وَمَن يُهِنِ ٱللَّهُ فَمَا لَهُۥ مِن مُّكۡرِمٍۚ إِنَّ ٱللَّهَ يَفۡعَلُ مَا يَشَآءُ۩</p>
+<p class="bn-trans">তুমি কি দেখনি যে, আল্লাহকে সেজদা করে যা কিছু আছে নভোমন্ডলে, যা কিছু আছে ভুমন্ডলে, সূর্য, চন্দ্র, তারকারাজি পর্বতরাজি বৃক্ষলতা, জীবজন্তু এবং অনেক মানুষ। আবার অনেকের উপর অবধারিত হয়েছে শাস্তি। আল্লাহ যাকে ইচ্ছা লাঞ্ছিত করেন, তাকে কেউ সম্মান দিতে পারে না। আল্লাহ যা ইচ্ছা তাই করেন</p>
+<p class="en-trans">Do you not see that to Allah prostrates whoever is in the heavens and whoever is on the earth and the sun, the moon, the stars, the mountains, the trees, the moving creatures and many of the people? But upon many the punishment has been justified. And he whom Allah humiliates - for him there is no bestower of honor. Indeed, Allah does what He wills</p>
+</div>
+<div class="verse" id="v19">
+<div class="verse-no">আয়াত ১৯</div>
+<p class="arabic" dir="rtl" lang="ar">۞هَٰذَانِ خَصۡمَانِ ٱخۡتَصَمُواْ فِي رَبِّهِمۡۖ فَٱلَّذِينَ كَفَرُواْ قُطِّعَتۡ لَهُمۡ ثِيَابٞ مِّن نَّارٖ يُصَبُّ مِن فَوۡقِ رُءُوسِهِمُ ٱلۡحَمِيمُ</p>
+<p class="bn-trans">এই দুই বাদী বিবাদী, তারা তাদের পালনকর্তা সম্পর্কে বিতর্ক করে। অতএব যারা কাফের, তাদের জন্যে আগুনের পোশাক তৈরী করা হয়েছে। তাদের মাথার উপর ফুটন্ত পানি ঢেলে দেয়া হবে।</p>
+<p class="en-trans">These are two adversaries who have disputed over their Lord. But those who disbelieved will have cut out for them garments of fire. Poured upon their heads will be scalding water</p>
+</div>
+<div class="verse" id="v20">
+<div class="verse-no">আয়াত ২০</div>
+<p class="arabic" dir="rtl" lang="ar">يُصۡهَرُ بِهِۦ مَا فِي بُطُونِهِمۡ وَٱلۡجُلُودُ</p>
+<p class="bn-trans">ফলে তাদের পেটে যা আছে, তা এবং চর্ম গলে বের হয়ে যাবে।</p>
+<p class="en-trans">By which is melted that within their bellies and [their] skins</p>
+</div>
+<div class="verse" id="v21">
+<div class="verse-no">আয়াত ২১</div>
+<p class="arabic" dir="rtl" lang="ar">وَلَهُم مَّقَٰمِعُ مِنۡ حَدِيدٖ</p>
+<p class="bn-trans">তাদের জন্যে আছে লোহার হাতুড়ি।</p>
+<p class="en-trans">And for [striking] them are maces of iron</p>
+</div>
+<div class="verse" id="v22">
+<div class="verse-no">আয়াত ২২</div>
+<p class="arabic" dir="rtl" lang="ar">كُلَّمَآ أَرَادُوٓاْ أَن يَخۡرُجُواْ مِنۡهَا مِنۡ غَمٍّ أُعِيدُواْ فِيهَا وَذُوقُواْ عَذَابَ ٱلۡحَرِيقِ</p>
+<p class="bn-trans">তারা যখনই যন্ত্রনায় অতিষ্ঠ হয়ে জাহান্নাম থেকে বের হতে চাইবে, তখনই তাদেরকে তাতে ফিরিয়ে দেয়া হবে। বলা হবেঃ দহন শাস্তি আস্বাদন কর।</p>
+<p class="en-trans">Every time they want to get out of Hellfire from anguish, they will be returned to it, and [it will be said], &quot;Taste the punishment of the Burning Fire</p>
+</div>
+<div class="verse" id="v23">
+<div class="verse-no">আয়াত ২৩</div>
+<p class="arabic" dir="rtl" lang="ar">إِنَّ ٱللَّهَ يُدۡخِلُ ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ جَنَّـٰتٖ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ يُحَلَّوۡنَ فِيهَا مِنۡ أَسَاوِرَ مِن ذَهَبٖ وَلُؤۡلُؤٗاۖ وَلِبَاسُهُمۡ فِيهَا حَرِيرٞ</p>
+<p class="bn-trans">নিশ্চয় যারা বিশ্বাস স্থাপন করে এবং সৎকর্ম করে, আল্লাহ তাদেরকে দাখিল করবেন উদ্যান সমূহে, যার তলদেশ দিয়ে নির্ঝরিণীসমূহ প্রবাহিত হবে। তাদেরকে তথায় স্বর্ণ-কংকন ও মুক্তা দ্বারা অলংকৃত করা হবে এবং তথায় তাদের পোশাক হবে রেশমী।</p>
+<p class="en-trans">Indeed, Allah will admit those who believe and do righteous deeds to gardens beneath which rivers flow. They will be adorned therein with bracelets of gold and pearl, and their garments therein will be silk</p>
+</div>
+<div class="verse" id="v24">
+<div class="verse-no">আয়াত ২৪</div>
+<p class="arabic" dir="rtl" lang="ar">وَهُدُوٓاْ إِلَى ٱلطَّيِّبِ مِنَ ٱلۡقَوۡلِ وَهُدُوٓاْ إِلَىٰ صِرَٰطِ ٱلۡحَمِيدِ</p>
+<p class="bn-trans">তারা পথপ্রদর্শিত হয়েছিল সৎবাক্যের দিকে এবং পরিচালিত হয়েছিল প্রশংসিত আল্লাহর পথপানে।</p>
+<p class="en-trans">And they had been guided [in worldly life] to good speech, and they were guided to the path of the Praiseworthy</p>
+</div>
+<div class="verse" id="v25">
+<div class="verse-no">আয়াত ২৫</div>
+<p class="arabic" dir="rtl" lang="ar">إِنَّ ٱلَّذِينَ كَفَرُواْ وَيَصُدُّونَ عَن سَبِيلِ ٱللَّهِ وَٱلۡمَسۡجِدِ ٱلۡحَرَامِ ٱلَّذِي جَعَلۡنَٰهُ لِلنَّاسِ سَوَآءً ٱلۡعَٰكِفُ فِيهِ وَٱلۡبَادِۚ وَمَن يُرِدۡ فِيهِ بِإِلۡحَادِۭ بِظُلۡمٖ نُّذِقۡهُ مِنۡ عَذَابٍ أَلِيمٖ</p>
+<p class="bn-trans">যারা কুফর করে ও আল্লাহর পথে বাধা সৃষ্টি করে এবং সেই মসজিদে হারাম থেকে বাধা দেয়, যাকে আমি প্রস্তুত করেছি স্থানীয় ও বহিরাগত সকল মানুষের জন্যে সমভাবে এবং যে মসজিদে হারামে অন্যায়ভাবে কোন ধর্মদ্রোহী কাজ করার ইচছা করে, আমি তাদেরকে যন্ত্রানাদায়ক শাস্তি আস্বাদন করাব।</p>
+<p class="en-trans">Indeed, those who have disbelieved and avert [people] from the way of Allah and [from] al-Masjid al-Haram, which We made for the people - equal are the resident therein and one from outside; and [also] whoever intends [a deed] therein of deviation [in religion] or wrongdoing - We will make him taste of a painful punishment</p>
+</div>
+<div class="verse" id="v26">
+<div class="verse-no">আয়াত ২৬</div>
+<p class="arabic" dir="rtl" lang="ar">وَإِذۡ بَوَّأۡنَا لِإِبۡرَٰهِيمَ مَكَانَ ٱلۡبَيۡتِ أَن لَّا تُشۡرِكۡ بِي شَيۡـٔٗا وَطَهِّرۡ بَيۡتِيَ لِلطَّآئِفِينَ وَٱلۡقَآئِمِينَ وَٱلرُّكَّعِ ٱلسُّجُودِ</p>
+<p class="bn-trans">যখন আমি ইব্রাহীমকে বায়তুল্লাহর স্থান ঠিক করে দিয়েছিলাম যে, আমার সাথে কাউকে শরীক করো না এবং আমার গৃহকে পবিত্র রাখ তাওয়াফকারীদের জন্যে, নামাযে দন্ডায়মানদের জন্যে এবং রকু সেজদাকারীদের জন্যে।</p>
+<p class="en-trans">And [mention, O Muhammad], when We designated for Abraham the site of the House, [saying], &quot;Do not associate anything with Me and purify My House for those who perform Tawaf and those who stand [in prayer] and those who bow and prostrate</p>
+</div>
+<div class="verse" id="v27">
+<div class="verse-no">আয়াত ২৭</div>
+<p class="arabic" dir="rtl" lang="ar">وَأَذِّن فِي ٱلنَّاسِ بِٱلۡحَجِّ يَأۡتُوكَ رِجَالٗا وَعَلَىٰ كُلِّ ضَامِرٖ يَأۡتِينَ مِن كُلِّ فَجٍّ عَمِيقٖ</p>
+<p class="bn-trans">এবং মানুষের মধ্যে হজ্বের জন্যে ঘোষণা প্রচার কর। তারা তোমার কাছে আসবে পায়ে হেঁটে এবং সর্বপ্রকার কৃশকায় উটের পিঠে সওয়ার হয়ে দূর-দূরান্ত থেকে।</p>
+<p class="en-trans">And proclaim to the people the Hajj [pilgrimage]; they will come to you on foot and on every lean camel; they will come from every distant pass</p>
+</div>
+<div class="verse" id="v28">
+<div class="verse-no">আয়াত ২৮</div>
+<p class="arabic" dir="rtl" lang="ar">لِّيَشۡهَدُواْ مَنَٰفِعَ لَهُمۡ وَيَذۡكُرُواْ ٱسۡمَ ٱللَّهِ فِيٓ أَيَّامٖ مَّعۡلُومَٰتٍ عَلَىٰ مَا رَزَقَهُم مِّنۢ بَهِيمَةِ ٱلۡأَنۡعَٰمِۖ فَكُلُواْ مِنۡهَا وَأَطۡعِمُواْ ٱلۡبَآئِسَ ٱلۡفَقِيرَ</p>
+<p class="bn-trans">যাতে তারা তাদের কল্যাণের স্থান পর্যন্ত পৌছে এবং নির্দিষ্ট দিনগুলোতে আল্লাহর নাম স্মরণ করে তাঁর দেয়া চতুস্পদ জন্তু যবেহ করার সময়। অতঃপর তোমরা তা থেকে আহার কর এবং দুঃস্থ-অভাবগ্রস্থকে আহার করাও।</p>
+<p class="en-trans">That they may witness benefits for themselves and mention the name of Allah on known days over what He has provided for them of [sacrificial] animals. So eat of them and feed the miserable and poor</p>
+</div>
+<div class="verse" id="v29">
+<div class="verse-no">আয়াত ২৯</div>
+<p class="arabic" dir="rtl" lang="ar">ثُمَّ لۡيَقۡضُواْ تَفَثَهُمۡ وَلۡيُوفُواْ نُذُورَهُمۡ وَلۡيَطَّوَّفُواْ بِٱلۡبَيۡتِ ٱلۡعَتِيقِ</p>
+<p class="bn-trans">এরপর তারা যেন দৈহিক ময়লা দূর করে দেয়, তাদের মানত পূর্ণ করে এবং এই সুসংরক্ষিত গৃহের তাওয়াফ করে।</p>
+<p class="en-trans">Then let them end their untidiness and fulfill their vows and perform Tawaf around the ancient House</p>
+</div>
+<div class="verse" id="v30">
+<div class="verse-no">আয়াত ৩০</div>
+<p class="arabic" dir="rtl" lang="ar">ذَٰلِكَۖ وَمَن يُعَظِّمۡ حُرُمَٰتِ ٱللَّهِ فَهُوَ خَيۡرٞ لَّهُۥ عِندَ رَبِّهِۦۗ وَأُحِلَّتۡ لَكُمُ ٱلۡأَنۡعَٰمُ إِلَّا مَا يُتۡلَىٰ عَلَيۡكُمۡۖ فَٱجۡتَنِبُواْ ٱلرِّجۡسَ مِنَ ٱلۡأَوۡثَٰنِ وَٱجۡتَنِبُواْ قَوۡلَ ٱلزُّورِ</p>
+<p class="bn-trans">এটা শ্রবণযোগ্য। আর কেউ আল্লাহর সম্মানযোগ্য বিধানাবলীর প্রতি সম্মান প্রদর্শন করলে পালনকর্তার নিকট তা তার জন্যে উত্তম। উল্লেখিত ব্যতিক্রমগুলো ছাড়া তোমাদের জন্যে চতুস্পদ জন্তু হালাল করা হয়েছে। সুতরাং তোমরা মূর্তিদের অপবিত্রতা থেকে বেঁচে থাক এবং মিথ্যা কথন থেকে দূরে সরে থাক</p>
+<p class="en-trans">That [has been commanded], and whoever honors the sacred ordinances of Allah - it is best for him in the sight of his Lord. And permitted to you are the grazing livestock, except what is recited to you. So avoid the uncleanliness of idols and avoid false statement</p>
+</div>
+<div class="verse" id="v31">
+<div class="verse-no">আয়াত ৩১</div>
+<p class="arabic" dir="rtl" lang="ar">حُنَفَآءَ لِلَّهِ غَيۡرَ مُشۡرِكِينَ بِهِۦۚ وَمَن يُشۡرِكۡ بِٱللَّهِ فَكَأَنَّمَا خَرَّ مِنَ ٱلسَّمَآءِ فَتَخۡطَفُهُ ٱلطَّيۡرُ أَوۡ تَهۡوِي بِهِ ٱلرِّيحُ فِي مَكَانٖ سَحِيقٖ</p>
+<p class="bn-trans">আল্লাহর দিকে একনিষ্ট হয়ে, তাঁর সাথে শরীক না করে; এবং যে কেউ আল্লাহর সাথে শরীক করল; সে যেন আকাশ থেকে ছিটকে পড়ল, অতঃপর মৃতভোজী পাখী তাকে ছোঁ মেরে নিয়ে গেল অথবা বাতাস তাকে উড়িয়ে নিয়ে কোন দূরবর্তী স্থানে নিক্ষেপ করল।</p>
+<p class="en-trans">Inclining [only] to Allah, not associating [anything] with Him. And he who associates with Allah - it is as though he had fallen from the sky and was snatched by the birds or the wind carried him down into a remote place</p>
+</div>
+<div class="verse" id="v32">
+<div class="verse-no">আয়াত ৩২</div>
+<p class="arabic" dir="rtl" lang="ar">ذَٰلِكَۖ وَمَن يُعَظِّمۡ شَعَـٰٓئِرَ ٱللَّهِ فَإِنَّهَا مِن تَقۡوَى ٱلۡقُلُوبِ</p>
+<p class="bn-trans">এটা শ্রবণযোগ্য কেউ আল্লাহর নামযুক্ত বস্তুসমুহের প্রতি সম্মান প্রদর্শন করলে তা তো তার হৃদয়ের আল্লাহভীতি প্রসূত।</p>
+<p class="en-trans">That [is so]. And whoever honors the symbols of Allah - indeed, it is from the piety of hearts</p>
+</div>
+<div class="verse" id="v33">
+<div class="verse-no">আয়াত ৩৩</div>
+<p class="arabic" dir="rtl" lang="ar">لَكُمۡ فِيهَا مَنَٰفِعُ إِلَىٰٓ أَجَلٖ مُّسَمّٗى ثُمَّ مَحِلُّهَآ إِلَى ٱلۡبَيۡتِ ٱلۡعَتِيقِ</p>
+<p class="bn-trans">চতুস্পদ জন্তুসমূহের মধ্যে তোমাদের জন্যে নির্দিষ্টকাল পর্যন্ত উপকার রয়েছে। অতঃপর এগুলোকে পৌছাতে হবে মুক্ত গৃহ পর্যন্ত।</p>
+<p class="en-trans">For you the animals marked for sacrifice are benefits for a specified term; then their place of sacrifice is at the ancient House</p>
+</div>
+<div class="verse" id="v34">
+<div class="verse-no">আয়াত ৩৪</div>
+<p class="arabic" dir="rtl" lang="ar">وَلِكُلِّ أُمَّةٖ جَعَلۡنَا مَنسَكٗا لِّيَذۡكُرُواْ ٱسۡمَ ٱللَّهِ عَلَىٰ مَا رَزَقَهُم مِّنۢ بَهِيمَةِ ٱلۡأَنۡعَٰمِۗ فَإِلَٰهُكُمۡ إِلَٰهٞ وَٰحِدٞ فَلَهُۥٓ أَسۡلِمُواْۗ وَبَشِّرِ ٱلۡمُخۡبِتِينَ</p>
+<p class="bn-trans">আমি প্রত্যেক উম্মতের জন্যে কোরবানী নির্ধারণ করেছি, যাতে তারা আল্লাহর দেয়া চতুস্পদ জন্তু যবেহ কারার সময় আল্লাহর নাম উচ্চারণ করে। অতএব তোমাদের আল্লাহ তো একমাত্র আল্লাহ সুতরাং তাঁরই আজ্ঞাধীন থাক এবং বিনয়ীগণকে সুসংবাদ দাও</p>
+<p class="en-trans">And for all religion We have appointed a rite [of sacrifice] that they may mention the name of Allah over what He has provided for them of [sacrificial] animals. For your god is one God, so to Him submit. And, [O Muhammad], give good tidings to the humble [before their Lord]</p>
+</div>
+<div class="verse" id="v35">
+<div class="verse-no">আয়াত ৩৫</div>
+<p class="arabic" dir="rtl" lang="ar">ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتۡ قُلُوبُهُمۡ وَٱلصَّـٰبِرِينَ عَلَىٰ مَآ أَصَابَهُمۡ وَٱلۡمُقِيمِي ٱلصَّلَوٰةِ وَمِمَّا رَزَقۡنَٰهُمۡ يُنفِقُونَ</p>
+<p class="bn-trans">যাদের অন্তর আল্লাহর নাম স্মরণ করা হলে ভীত হয় এবং যারা তাদের বিপদাপদে ধৈর্য্যধারণ করে এবং যারা নামায কায়েম করে ও আমি যা দিয়েছি, তা থেকে ব্যয় করে।</p>
+<p class="en-trans">Who, when Allah is mentioned, their hearts are fearful, and [to] the patient over what has afflicted them, and the establishers of prayer and those who spend from what We have provided them</p>
+</div>
+<div class="verse" id="v36">
+<div class="verse-no">আয়াত ৩৬</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱلۡبُدۡنَ جَعَلۡنَٰهَا لَكُم مِّن شَعَـٰٓئِرِ ٱللَّهِ لَكُمۡ فِيهَا خَيۡرٞۖ فَٱذۡكُرُواْ ٱسۡمَ ٱللَّهِ عَلَيۡهَا صَوَآفَّۖ فَإِذَا وَجَبَتۡ جُنُوبُهَا فَكُلُواْ مِنۡهَا وَأَطۡعِمُواْ ٱلۡقَانِعَ وَٱلۡمُعۡتَرَّۚ كَذَٰلِكَ سَخَّرۡنَٰهَا لَكُمۡ لَعَلَّكُمۡ تَشۡكُرُونَ</p>
+<p class="bn-trans">এবং কা’বার জন্যে উৎসর্গীকৃত উটকে আমি তোমাদের জন্যে আল্লাহর অন্যতম নিদর্শন করেছি। এতে তোমাদের জন্যে মঙ্গল রয়েছে। সুতরাং সারিবদ্ধভাবে বাঁধা অবস্থায় তাদের যবেহ করার সময় তোমরা আল্লাহর নাম উচ্চারণ কর। অতঃপর যখন তারা কাত হয়ে পড়ে যায় তখন তা থেকে তোমরা আহার কর এবং আহার করাও যে কিছু যাচ্ঞা করে না তাকে এবং যে যাচ্ঞা করে তাকে। এমনিভাবে আমি এগুলোকে তোমাদের বশীভূত করে দিয়েছি, যাতে তোমরা কৃতজ্ঞতা প্রকাশ কর।</p>
+<p class="en-trans">And the camels and cattle We have appointed for you as among the symbols of Allah; for you therein is good. So mention the name of Allah upon them when lined up [for sacrifice]; and when they are [lifeless] on their sides, then eat from them and feed the needy and the beggar. Thus have We subjected them to you that you may be grateful</p>
+</div>
+<div class="verse" id="v37">
+<div class="verse-no">আয়াত ৩৭</div>
+<p class="arabic" dir="rtl" lang="ar">لَن يَنَالَ ٱللَّهَ لُحُومُهَا وَلَا دِمَآؤُهَا وَلَٰكِن يَنَالُهُ ٱلتَّقۡوَىٰ مِنكُمۡۚ كَذَٰلِكَ سَخَّرَهَا لَكُمۡ لِتُكَبِّرُواْ ٱللَّهَ عَلَىٰ مَا هَدَىٰكُمۡۗ وَبَشِّرِ ٱلۡمُحۡسِنِينَ</p>
+<p class="bn-trans">এগুলোর গোশত ও রক্ত আল্লাহর কাছে পৌঁছে না, কিন্তু পৌঁছে তাঁর কাছে তোমাদের মনের তাকওয়া। এমনিভাবে তিনি এগুলোকে তোমাদের বশ করে দিয়েছেন, যাতে তোমরা আল্লাহর মহত্ত্ব ঘোষণা কর এ কারণে যে, তিনি তোমাদের পথ প্রদর্শন করেছেন। সুতরাং সৎকর্মশীলদের সুসংবাদ শুনিয়ে দিন।</p>
+<p class="en-trans">Their meat will not reach Allah, nor will their blood, but what reaches Him is piety from you. Thus have We subjected them to you that you may glorify Allah for that [to] which He has guided you; and give good tidings to the doers of good</p>
+</div>
+<div class="verse" id="v38">
+<div class="verse-no">আয়াত ৩৮</div>
+<p class="arabic" dir="rtl" lang="ar">۞إِنَّ ٱللَّهَ يُدَٰفِعُ عَنِ ٱلَّذِينَ ءَامَنُوٓاْۗ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ خَوَّانٖ كَفُورٍ</p>
+<p class="bn-trans">আল্লাহ মুমিনদের থেকে শত্রুদেরকে হটিয়ে দেবেন। আল্লাহ কোন বিশ্বাসঘাতক অকৃতজ্ঞকে পছন্দ করেন না।</p>
+<p class="en-trans">Indeed, Allah defends those who have believed. Indeed, Allah does not like everyone treacherous and ungrateful</p>
+</div>
+<div class="verse" id="v39">
+<div class="verse-no">আয়াত ৩৯</div>
+<p class="arabic" dir="rtl" lang="ar">أُذِنَ لِلَّذِينَ يُقَٰتَلُونَ بِأَنَّهُمۡ ظُلِمُواْۚ وَإِنَّ ٱللَّهَ عَلَىٰ نَصۡرِهِمۡ لَقَدِيرٌ</p>
+<p class="bn-trans">যুদ্ধে অনুমতি দেয়া হল তাদেরকে যাদের সাথে কাফেররা যুদ্ধ করে; কারণ তাদের প্রতি অত্যাচার করা হয়েছে। আল্লাহ তাদেরকে সাহায্য করতে অবশ্যই সক্ষম।</p>
+<p class="en-trans">Permission [to fight] has been given to those who are being fought, because they were wronged. And indeed, Allah is competent to give them victory</p>
+</div>
+<div class="verse" id="v40">
+<div class="verse-no">আয়াত ৪০</div>
+<p class="arabic" dir="rtl" lang="ar">ٱلَّذِينَ أُخۡرِجُواْ مِن دِيَٰرِهِم بِغَيۡرِ حَقٍّ إِلَّآ أَن يَقُولُواْ رَبُّنَا ٱللَّهُۗ وَلَوۡلَا دَفۡعُ ٱللَّهِ ٱلنَّاسَ بَعۡضَهُم بِبَعۡضٖ لَّهُدِّمَتۡ صَوَٰمِعُ وَبِيَعٞ وَصَلَوَٰتٞ وَمَسَٰجِدُ يُذۡكَرُ فِيهَا ٱسۡمُ ٱللَّهِ كَثِيرٗاۗ وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ</p>
+<p class="bn-trans">যাদেরকে তাদের ঘর-বাড়ী থেকে অন্যায়ভাবে বহিস্কার করা হয়েছে শুধু এই অপরাধে যে, তারা বলে আমাদের পালনকর্তা আল্লাহ। আল্লাহ যদি মানবজাতির একদলকে অপর দল দ্বারা প্রতিহত না করতেন, তবে (খ্রীষ্টানদের) নির্ঝন গির্জা, এবাদত খানা, (ইহুদীদের) উপাসনালয় এবং মসজিদসমূহ বিধ্বস্ত হয়ে যেত, যেগুলাতে আল্লাহর নাম অধিক স্মরণ করা হয়। আল্লাহ নিশ্চয়ই তাদেরকে সাহায্য করবেন, যারা আল্লাহর সাহায্য করে। নিশ্চয়ই আল্লাহ পরাক্রমশালী শক্তিধর।</p>
+<p class="en-trans">[They are] those who have been evicted from their homes without right - only because they say, &quot;Our Lord is Allah.&quot; And were it not that Allah checks the people, some by means of others, there would have been demolished monasteries, churches, synagogues, and mosques in which the name of Allah is much mentioned. And Allah will surely support those who support Him. Indeed, Allah is Powerful and Exalted in Might</p>
+</div>
+<div class="verse" id="v41">
+<div class="verse-no">আয়াত ৪১</div>
+<p class="arabic" dir="rtl" lang="ar">ٱلَّذِينَ إِن مَّكَّنَّـٰهُمۡ فِي ٱلۡأَرۡضِ أَقَامُواْ ٱلصَّلَوٰةَ وَءَاتَوُاْ ٱلزَّكَوٰةَ وَأَمَرُواْ بِٱلۡمَعۡرُوفِ وَنَهَوۡاْ عَنِ ٱلۡمُنكَرِۗ وَلِلَّهِ عَٰقِبَةُ ٱلۡأُمُورِ</p>
+<p class="bn-trans">তারা এমন লোক যাদেরকে আমি পৃথিবীতে শক্তি-সামর্থ?2470;ান করলে তারা নামায কায়েম করবে, যাকাত দেবে এবং সৎকাজে আদেশ ও অসৎকাজে নিষেধ করবে। প্রত্যেক কর্মের পরিণাম আল্লাহর এখতিয়ারভূক্ত।</p>
+<p class="en-trans">[And they are] those who, if We give them authority in the land, establish prayer and give zakah and enjoin what is right and forbid what is wrong. And to Allah belongs the outcome of [all] matters</p>
+</div>
+<div class="verse" id="v42">
+<div class="verse-no">আয়াত ৪২</div>
+<p class="arabic" dir="rtl" lang="ar">وَإِن يُكَذِّبُوكَ فَقَدۡ كَذَّبَتۡ قَبۡلَهُمۡ قَوۡمُ نُوحٖ وَعَادٞ وَثَمُودُ</p>
+<p class="bn-trans">তারা যদি আপনাকে মিথ্যাবাদী বলে, তবে তাদের পূর্বে মিথ্যাবাদী বলেছে কওমে নূহ, আদ, সামুদ</p>
+<p class="en-trans">And if they deny you, [O Muhammad] - so, before them, did the people of Noah and &#x27;Aad and Thamud deny [their prophets]</p>
+</div>
+<div class="verse" id="v43">
+<div class="verse-no">আয়াত ৪৩</div>
+<p class="arabic" dir="rtl" lang="ar">وَقَوۡمُ إِبۡرَٰهِيمَ وَقَوۡمُ لُوطٖ</p>
+<p class="bn-trans">ইব্রাহীম ও লূতের সম্প্রদায়ও।</p>
+<p class="en-trans">And the people of Abraham and the people of Lot</p>
+</div>
+<div class="verse" id="v44">
+<div class="verse-no">আয়াত ৪৪</div>
+<p class="arabic" dir="rtl" lang="ar">وَأَصۡحَٰبُ مَدۡيَنَۖ وَكُذِّبَ مُوسَىٰۖ فَأَمۡلَيۡتُ لِلۡكَٰفِرِينَ ثُمَّ أَخَذۡتُهُمۡۖ فَكَيۡفَ كَانَ نَكِيرِ</p>
+<p class="bn-trans">এবং মাদইয়ানের অধিবাসীরা এবং মিথ্যাবাদী বলা হয়েছিল মূসাকেও। অতঃপর আমি কাফেরদেরকে সুযোগ দিয়েছিলাম এরপর তাদেরকে পাকড়াও করেছিলাম অতএব কি ভীষণ ছিল আমাকে অস্বীকৃতির পরিণাম।</p>
+<p class="en-trans">And the inhabitants of Madyan. And Moses was denied, so I prolonged enjoyment for the disbelievers; then I seized them, and how [terrible] was My reproach</p>
+</div>
+<div class="verse" id="v45">
+<div class="verse-no">আয়াত ৪৫</div>
+<p class="arabic" dir="rtl" lang="ar">فَكَأَيِّن مِّن قَرۡيَةٍ أَهۡلَكۡنَٰهَا وَهِيَ ظَالِمَةٞ فَهِيَ خَاوِيَةٌ عَلَىٰ عُرُوشِهَا وَبِئۡرٖ مُّعَطَّلَةٖ وَقَصۡرٖ مَّشِيدٍ</p>
+<p class="bn-trans">আমি কত জনপদ ধ্বংস করেছি এমতাবস্থায় যে, তারা ছিল গোনাহগার। এই সব জনপদ এখন ধ্বংসস্তুপে পরিণত হয়েছে এবং কত কূপ পরিত্যক্ত হয়েছে ও কত সুদৃঢ় প্রাসাদ ধ্বংস হয়েছে।</p>
+<p class="en-trans">And how many a city did We destroy while it was committing wrong - so it is [now] fallen into ruin - and [how many] an abandoned well and [how many] a lofty palace</p>
+</div>
+<div class="verse" id="v46">
+<div class="verse-no">আয়াত ৪৬</div>
+<p class="arabic" dir="rtl" lang="ar">أَفَلَمۡ يَسِيرُواْ فِي ٱلۡأَرۡضِ فَتَكُونَ لَهُمۡ قُلُوبٞ يَعۡقِلُونَ بِهَآ أَوۡ ءَاذَانٞ يَسۡمَعُونَ بِهَاۖ فَإِنَّهَا لَا تَعۡمَى ٱلۡأَبۡصَٰرُ وَلَٰكِن تَعۡمَى ٱلۡقُلُوبُ ٱلَّتِي فِي ٱلصُّدُورِ</p>
+<p class="bn-trans">তারা কি এই উদ্দেশ্যে দেশ ভ্রমণ করেনি, যাতে তারা সমঝদার হৃদয় ও শ্রবণ শক্তি সম্পন্ন কর্ণের অধিকারী হতে পারে? বস্তুতঃ চক্ষু তো অন্ধ হয় না, কিন্তু বক্ষ স্থিত অন্তরই অন্ধ হয়।</p>
+<p class="en-trans">So have they not traveled through the earth and have hearts by which to reason and ears by which to hear? For indeed, it is not eyes that are blinded, but blinded are the hearts which are within the breasts</p>
+</div>
+<div class="verse" id="v47">
+<div class="verse-no">আয়াত ৪৭</div>
+<p class="arabic" dir="rtl" lang="ar">وَيَسۡتَعۡجِلُونَكَ بِٱلۡعَذَابِ وَلَن يُخۡلِفَ ٱللَّهُ وَعۡدَهُۥۚ وَإِنَّ يَوۡمًا عِندَ رَبِّكَ كَأَلۡفِ سَنَةٖ مِّمَّا تَعُدُّونَ</p>
+<p class="bn-trans">তারা আপনাকে আযাব ত্বরান্বিত করতে বলে। অথচ আল্লাহ কখনও তাঁর ওয়াদা ভঙ্গ করেন না। আপনার পালনকর্তার কাছে একদিন তোমাদের গণনার এক হাজার বছরের সমান।</p>
+<p class="en-trans">And they urge you to hasten the punishment. But Allah will never fail in His promise. And indeed, a day with your Lord is like a thousand years of those which you count</p>
+</div>
+<div class="verse" id="v48">
+<div class="verse-no">আয়াত ৪৮</div>
+<p class="arabic" dir="rtl" lang="ar">وَكَأَيِّن مِّن قَرۡيَةٍ أَمۡلَيۡتُ لَهَا وَهِيَ ظَالِمَةٞ ثُمَّ أَخَذۡتُهَا وَإِلَيَّ ٱلۡمَصِيرُ</p>
+<p class="bn-trans">এবং আমি কত জনপদকে অবকাশ দিয়েছি এমতাবস্থায় যে, তারা গোনাহগার ছিল। এরপর তাদেরকে পাকড়াও করেছি এবং আমার কাছেই প্রত্যাবর্তন করতে হবে।</p>
+<p class="en-trans">And for how many a city did I prolong enjoyment while it was committing wrong. Then I seized it, and to Me is the [final] destination</p>
+</div>
+<div class="verse" id="v49">
+<div class="verse-no">আয়াত ৪৯</div>
+<p class="arabic" dir="rtl" lang="ar">قُلۡ يَـٰٓأَيُّهَا ٱلنَّاسُ إِنَّمَآ أَنَا۠ لَكُمۡ نَذِيرٞ مُّبِينٞ</p>
+<p class="bn-trans">বলুনঃ হে লোক সকল! আমি তো তোমাদের জন্যে স্পষ্ট ভাষায় সতর্ককারী।</p>
+<p class="en-trans">Say, &quot;O people, I am only to you a clear warner</p>
+</div>
+<div class="verse" id="v50">
+<div class="verse-no">আয়াত ৫০</div>
+<p class="arabic" dir="rtl" lang="ar">فَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ لَهُم مَّغۡفِرَةٞ وَرِزۡقٞ كَرِيمٞ</p>
+<p class="bn-trans">সুতরাং যারা বিশ্বাস স্থাপন করেছে এবং সৎকর্ম করেছে, তাদের জন্যে আছে পাপ মার্জনা এবং সম্মানজনক রুযী।</p>
+<p class="en-trans">And those who have believed and done righteous deeds - for them is forgiveness and noble provision</p>
+</div>
+<div class="verse" id="v51">
+<div class="verse-no">আয়াত ৫১</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱلَّذِينَ سَعَوۡاْ فِيٓ ءَايَٰتِنَا مُعَٰجِزِينَ أُوْلَـٰٓئِكَ أَصۡحَٰبُ ٱلۡجَحِيمِ</p>
+<p class="bn-trans">এবং যারা আমার আয়াতসমূহকে ব্যর্থ করার জন্যে চেষ্টা করে, তারাই দোযখের অধিবাসী।</p>
+<p class="en-trans">But the ones who strove against Our verses, [seeking] to cause failure - those are the companions of Hellfire</p>
+</div>
+<div class="verse" id="v52">
+<div class="verse-no">আয়াত ৫২</div>
+<p class="arabic" dir="rtl" lang="ar">وَمَآ أَرۡسَلۡنَا مِن قَبۡلِكَ مِن رَّسُولٖ وَلَا نَبِيٍّ إِلَّآ إِذَا تَمَنَّىٰٓ أَلۡقَى ٱلشَّيۡطَٰنُ فِيٓ أُمۡنِيَّتِهِۦ فَيَنسَخُ ٱللَّهُ مَا يُلۡقِي ٱلشَّيۡطَٰنُ ثُمَّ يُحۡكِمُ ٱللَّهُ ءَايَٰتِهِۦۗ وَٱللَّهُ عَلِيمٌ حَكِيمٞ</p>
+<p class="bn-trans">আমি আপনার পূর্বে যে সমস্ত রাসূল ও নবী প্রেরণ করেছি, তারা যখনই কিছু কল্পনা করেছে, তখনই শয়তান তাদের কল্পনায় কিছু মিশ্রণ করে দিয়েছে। অতঃপর আল্লাহ দূর করে দেন শয়তান যা মিশ্রণ করে। এরপর আল্লাহ তাঁর আয়াতসমূহকে সু-প্রতিষ্ঠিত করেন এবং আল্লাহ জ্ঞানময়, প্রজ্ঞাময়।</p>
+<p class="en-trans">And We did not send before you any messenger or prophet except that when he spoke [or recited], Satan threw into it [some misunderstanding]. But Allah abolishes that which Satan throws in; then Allah makes precise His verses. And Allah is Knowing and Wise</p>
+</div>
+<div class="verse" id="v53">
+<div class="verse-no">আয়াত ৫৩</div>
+<p class="arabic" dir="rtl" lang="ar">لِّيَجۡعَلَ مَا يُلۡقِي ٱلشَّيۡطَٰنُ فِتۡنَةٗ لِّلَّذِينَ فِي قُلُوبِهِم مَّرَضٞ وَٱلۡقَاسِيَةِ قُلُوبُهُمۡۗ وَإِنَّ ٱلظَّـٰلِمِينَ لَفِي شِقَاقِۭ بَعِيدٖ</p>
+<p class="bn-trans">এ কারণে যে, শয়তান যা মিশ্রণ করে, তিনি তা পরীক্ষাস্বরূপ করে দেন, তাদের জন্যে, যাদের অন্তরে রোগ আছে এবং যারা পাষাণহৃদয়। গোনাহগাররা দূরবর্তী বিরোধিতায় লিপ্ত আছে।</p>
+<p class="en-trans">[That is] so He may make what Satan throws in a trial for those within whose hearts is disease and those hard of heart. And indeed, the wrongdoers are in extreme dissension</p>
+</div>
+<div class="verse" id="v54">
+<div class="verse-no">আয়াত ৫৪</div>
+<p class="arabic" dir="rtl" lang="ar">وَلِيَعۡلَمَ ٱلَّذِينَ أُوتُواْ ٱلۡعِلۡمَ أَنَّهُ ٱلۡحَقُّ مِن رَّبِّكَ فَيُؤۡمِنُواْ بِهِۦ فَتُخۡبِتَ لَهُۥ قُلُوبُهُمۡۗ وَإِنَّ ٱللَّهَ لَهَادِ ٱلَّذِينَ ءَامَنُوٓاْ إِلَىٰ صِرَٰطٖ مُّسۡتَقِيمٖ</p>
+<p class="bn-trans">এবং এ কারণেও যে, যাদেরকে জ্ঞানদান করা হয়েছে; তারা যেন জানে যে এটা আপনার পালনকর্তার পক্ষ থেকে সত্য; অতঃপর তারা যেন এতে বিশ্বাস স্তাপন করে এবং তাদের অন্তর যেন এর প্রতি বিজয়ী হয়। আল্লাহই বিশ্বাস স্থাপনকারীকে সরল পথ প্রদর্শন করেন।</p>
+<p class="en-trans">And so those who were given knowledge may know that it is the truth from your Lord and [therefore] believe in it, and their hearts humbly submit to it. And indeed is Allah the Guide of those who have believed to a straight path</p>
+</div>
+<div class="verse" id="v55">
+<div class="verse-no">আয়াত ৫৫</div>
+<p class="arabic" dir="rtl" lang="ar">وَلَا يَزَالُ ٱلَّذِينَ كَفَرُواْ فِي مِرۡيَةٖ مِّنۡهُ حَتَّىٰ تَأۡتِيَهُمُ ٱلسَّاعَةُ بَغۡتَةً أَوۡ يَأۡتِيَهُمۡ عَذَابُ يَوۡمٍ عَقِيمٍ</p>
+<p class="bn-trans">কাফেররা সর্বদাই সন্দেহ পোষন করবে যে পর্যন্ত না তাদের কাছে আকস্মিকভাবে কেয়ামত এসে পড়ে অথবা এসে পড়ে তাদের কাছে এমন দিবসের শাস্তি যা থেকে রক্ষার উপায় নেই।</p>
+<p class="en-trans">But those who disbelieve will not cease to be in doubt of it until the Hour comes upon them unexpectedly or there comes to them the punishment of a barren Day</p>
+</div>
+<div class="verse" id="v56">
+<div class="verse-no">আয়াত ৫৬</div>
+<p class="arabic" dir="rtl" lang="ar">ٱلۡمُلۡكُ يَوۡمَئِذٖ لِّلَّهِ يَحۡكُمُ بَيۡنَهُمۡۚ فَٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ فِي جَنَّـٰتِ ٱلنَّعِيمِ</p>
+<p class="bn-trans">রাজত্ব সেদিন আল্লাহরই; তিনিই তাদের বিচার করবেন। অতএব যারা বিশ্বাস স্থাপন করে এবং সৎকর্ম সম্পাদন করে তারা নেয়ামত পূর্ণ কাননে থাকবে।</p>
+<p class="en-trans">[All] sovereignty that Day is for Allah; He will judge between them. So they who believed and did righteous deeds will be in the Gardens of Pleasure</p>
+</div>
+<div class="verse" id="v57">
+<div class="verse-no">আয়াত ৫৭</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱلَّذِينَ كَفَرُواْ وَكَذَّبُواْ بِـَٔايَٰتِنَا فَأُوْلَـٰٓئِكَ لَهُمۡ عَذَابٞ مُّهِينٞ</p>
+<p class="bn-trans">এবং যারা কুফরি করে এবং আমার আয়াত সমূহকে মিথ্যা বলে তাদের জন্যে লাঞ্ছনাকর শাস্তি রয়েছে।</p>
+<p class="en-trans">And they who disbelieved and denied Our signs - for those there will be a humiliating punishment</p>
+</div>
+<div class="verse" id="v58">
+<div class="verse-no">আয়াত ৫৮</div>
+<p class="arabic" dir="rtl" lang="ar">وَٱلَّذِينَ هَاجَرُواْ فِي سَبِيلِ ٱللَّهِ ثُمَّ قُتِلُوٓاْ أَوۡ مَاتُواْ لَيَرۡزُقَنَّهُمُ ٱللَّهُ رِزۡقًا حَسَنٗاۚ وَإِنَّ ٱللَّهَ لَهُوَ خَيۡرُ ٱلرَّـٰزِقِينَ</p>
+<p class="bn-trans">যারা আল্লাহর পথে গৃহ ত্যাগ করেছে, এরপর নিহত হয়েছে অথবা মরে গেছে; আল্লাহ তাদেরকে অবশ্যই উৎকৃষ্ট জীবিকা দান করবেন এবং আল্লাহ সর্বোৎকৃষ্ট রিযিক দাতা।</p>
+<p class="en-trans">And those who emigrated for the cause of Allah and then were killed or died - Allah will surely provide for them a good provision. And indeed, it is Allah who is the best of providers</p>
+</div>
+<div class="verse" id="v59">
+<div class="verse-no">আয়াত ৫৯</div>
+<p class="arabic" dir="rtl" lang="ar">لَيُدۡخِلَنَّهُم مُّدۡخَلٗا يَرۡضَوۡنَهُۥۚ وَإِنَّ ٱللَّهَ لَعَلِيمٌ حَلِيمٞ</p>
+<p class="bn-trans">তাদেরকে অবশ্যই এমন এক স্থানে পৌছাবেন, যাকে তারা পছন্দ করবে এবং আল্লাহ জ্ঞানময়, সহনশীল।</p>
+<p class="en-trans">He will surely cause them to enter an entrance with which they will be pleased, and indeed, Allah is Knowing and Forbearing</p>
+</div>
+<div class="verse" id="v60">
+<div class="verse-no">আয়াত ৬০</div>
+<p class="arabic" dir="rtl" lang="ar">۞ذَٰلِكَۖ وَمَنۡ عَاقَبَ بِمِثۡلِ مَا عُوقِبَ بِهِۦ ثُمَّ بُغِيَ عَلَيۡهِ لَيَنصُرَنَّهُ ٱللَّهُۚ إِنَّ ٱللَّهَ لَعَفُوٌّ غَفُورٞ</p>
+<p class="bn-trans">এ তো শুনলে, যে ব্যক্তি নিপীড়িত হয়ে নিপীড়ন পরিমাণে প্রতিশোধ গ্রহণ করে এবং পুনরায় সে নিপীড়িত হয়, আল্লাহ অবশ্যই তাকে সাহায্য করবেন। নিশ্চয় আল্লাহ মার্জনাকারী ক্ষমাশীল।</p>
+<p class="en-trans">That [is so]. And whoever responds [to injustice] with the equivalent of that with which he was harmed and then is tyrannized - Allah will surely aid him. Indeed, Allah is Pardoning and Forgiving</p>
+</div>
+<div class="verse" id="v61">
+<div class="verse-no">আয়াত ৬১</div>
+<p class="arabic" dir="rtl" lang="ar">ذَٰلِكَ بِأَنَّ ٱللَّهَ يُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَيُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِ وَأَنَّ ٱللَّهَ سَمِيعُۢ بَصِيرٞ</p>
+<p class="bn-trans">এটা এ জন্যে যে, আল্লাহ রাত্রিকে দিনের মধ্যে এবং দিনকে রাত্রির মধ্য দাখিল করে দেন এবং আল্লাহ সবকিছু শোনেন, দেখেন।</p>
+<p class="en-trans">That is because Allah causes the night to enter the day and causes the day to enter the night and because Allah is Hearing and Seeing</p>
+</div>
+<div class="verse" id="v62">
+<div class="verse-no">আয়াত ৬২</div>
+<p class="arabic" dir="rtl" lang="ar">ذَٰلِكَ بِأَنَّ ٱللَّهَ هُوَ ٱلۡحَقُّ وَأَنَّ مَا يَدۡعُونَ مِن دُونِهِۦ هُوَ ٱلۡبَٰطِلُ وَأَنَّ ٱللَّهَ هُوَ ٱلۡعَلِيُّ ٱلۡكَبِيرُ</p>
+<p class="bn-trans">এটা এ কারণেও যে, আল্লাহই সত্য; আর তাঁর পরিবর্তে তারা যাকে ডাকে, তা অসত্য এবং আল্লাহই সবার উচ্চে, মহান।</p>
+<p class="en-trans">That is because Allah is the Truth, and that which they call upon other than Him is falsehood, and because Allah is the Most High, the Grand</p>
+</div>
+<div class="verse" id="v63">
+<div class="verse-no">আয়াত ৬৩</div>
+<p class="arabic" dir="rtl" lang="ar">أَلَمۡ تَرَ أَنَّ ٱللَّهَ أَنزَلَ مِنَ ٱلسَّمَآءِ مَآءٗ فَتُصۡبِحُ ٱلۡأَرۡضُ مُخۡضَرَّةًۚ إِنَّ ٱللَّهَ لَطِيفٌ خَبِيرٞ</p>
+<p class="bn-trans">তুমি কি দেখ না যে, আল্লাহ আকাশ থেকে পানি বর্ষণ করেন, অতঃপর ভূপৃষ্ট সবুজ-শ্যামল হয়ে উঠে। নিশ্চয় আল্লাহ সুক্ষদর্শী, সর্ববিষয়ে খবরদার।</p>
+<p class="en-trans">Do you not see that Allah has sent down rain from the sky and the earth becomes green? Indeed, Allah is Subtle and Acquainted</p>
+</div>
+<div class="verse" id="v64">
+<div class="verse-no">আয়াত ৬৪</div>
+<p class="arabic" dir="rtl" lang="ar">لَّهُۥ مَا فِي ٱلسَّمَٰوَٰتِ وَمَا فِي ٱلۡأَرۡضِۚ وَإِنَّ ٱللَّهَ لَهُوَ ٱلۡغَنِيُّ ٱلۡحَمِيدُ</p>
+<p class="bn-trans">নভোমন্ডল ও ভুপৃষ্ঠে যা কিছু আছে, সব তাঁরই এবং আল্লাহই অভাবমুক্ত প্রশংসার অধিকারী।</p>
+<p class="en-trans">To Him belongs what is in the heavens and what is on the earth. And indeed, Allah is the Free of need, the Praiseworthy</p>
+</div>
+<div class="verse" id="v65">
+<div class="verse-no">আয়াত ৬৫</div>
+<p class="arabic" dir="rtl" lang="ar">أَلَمۡ تَرَ أَنَّ ٱللَّهَ سَخَّرَ لَكُم مَّا فِي ٱلۡأَرۡضِ وَٱلۡفُلۡكَ تَجۡرِي فِي ٱلۡبَحۡرِ بِأَمۡرِهِۦ وَيُمۡسِكُ ٱلسَّمَآءَ أَن تَقَعَ عَلَى ٱلۡأَرۡضِ إِلَّا بِإِذۡنِهِۦٓۚ إِنَّ ٱللَّهَ بِٱلنَّاسِ لَرَءُوفٞ رَّحِيمٞ</p>
+<p class="bn-trans">তুমি কি দেখ না যে, ভূপৃষ্টে যা আছে এবং সমুদ্রে চলমান নৌকা তৎসমুদয়কে আল্লাহ নিজ আদেশে তোমাদের অধীন করে দিয়েছেন এবং তিনি আকাশ স্থির রাখেন, যাতে তাঁর আদেশ ব্যতীত ভূপৃষ্টে পতিত না হয়। নিশ্চয় আল্লাহ মানুষের প্রতি করুণাশীল, দয়াবান।</p>
+<p class="en-trans">Do you not see that Allah has subjected to you whatever is on the earth and the ships which run through the sea by His command? And He restrains the sky from falling upon the earth, unless by His permission. Indeed Allah, to the people, is Kind and Merciful</p>
+</div>
+<div class="verse" id="v66">
+<div class="verse-no">আয়াত ৬৬</div>
+<p class="arabic" dir="rtl" lang="ar">وَهُوَ ٱلَّذِيٓ أَحۡيَاكُمۡ ثُمَّ يُمِيتُكُمۡ ثُمَّ يُحۡيِيكُمۡۗ إِنَّ ٱلۡإِنسَٰنَ لَكَفُورٞ</p>
+<p class="bn-trans">তিনিই তোমাদেরকে জীবিত করেছেন, অতঃপর তিনিই তোমাদেরকে মৃত্যুদান করবেন ও পুনরায় জীবিত করবেন। নিশ্চয় মানুষ বড় অকৃতজ্ঞ।</p>
+<p class="en-trans">And He is the one who gave you life; then He causes you to die and then will [again] give you life. Indeed, mankind is ungrateful</p>
+</div>
+<div class="verse" id="v67">
+<div class="verse-no">আয়াত ৬৭</div>
+<p class="arabic" dir="rtl" lang="ar">لِّكُلِّ أُمَّةٖ جَعَلۡنَا مَنسَكًا هُمۡ نَاسِكُوهُۖ فَلَا يُنَٰزِعُنَّكَ فِي ٱلۡأَمۡرِۚ وَٱدۡعُ إِلَىٰ رَبِّكَۖ إِنَّكَ لَعَلَىٰ هُدٗى مُّسۡتَقِيمٖ</p>
+<p class="bn-trans">আমি প্রত্যেক উম্মতের জন্যে এবাদতের একটি নিয়ম-কানুন নির্ধারণ করে দিয়েছি, যা তারা পালন করে। অতএব তারা যেন এ ব্যাপারে আপনার সাথে বিতর্ক না করে। আপনি তাদেরকে পালনকর্তার দিকে আহবান করুন। নিশ্চয় আপনি সরল পথেই আছেন।</p>
+<p class="en-trans">For every religion We have appointed rites which they perform. So, [O Muhammad], let the disbelievers not contend with you over the matter but invite them to your Lord. Indeed, you are upon straight guidance</p>
+</div>
+<div class="verse" id="v68">
+<div class="verse-no">আয়াত ৬৮</div>
+<p class="arabic" dir="rtl" lang="ar">وَإِن جَٰدَلُوكَ فَقُلِ ٱللَّهُ أَعۡلَمُ بِمَا تَعۡمَلُونَ</p>
+<p class="bn-trans">তারা যদি আপনার সাথে বিতর্ক করে, তবে বলে দিন, তোমরা যা কর, সে সর্ম্পকে আল্লাহ অধিক জ্ঞাত।</p>
+<p class="en-trans">And if they dispute with you, then say, &quot;Allah is most knowing of what you do</p>
+</div>
+<div class="verse" id="v69">
+<div class="verse-no">আয়াত ৬৯</div>
+<p class="arabic" dir="rtl" lang="ar">ٱللَّهُ يَحۡكُمُ بَيۡنَكُمۡ يَوۡمَ ٱلۡقِيَٰمَةِ فِيمَا كُنتُمۡ فِيهِ تَخۡتَلِفُونَ</p>
+<p class="bn-trans">তোমরা যে বিষয়ে মতবিরোধ করছ, আল্লাহ কিয়ামতের দিন সেই বিষয়ে তোমাদের মধ্যে ফায়সালা করবেন।</p>
+<p class="en-trans">Allah will judge between you on the Day of Resurrection concerning that over which you used to differ</p>
+</div>
+<div class="verse" id="v70">
+<div class="verse-no">আয়াত ৭০</div>
+<p class="arabic" dir="rtl" lang="ar">أَلَمۡ تَعۡلَمۡ أَنَّ ٱللَّهَ يَعۡلَمُ مَا فِي ٱلسَّمَآءِ وَٱلۡأَرۡضِۚ إِنَّ ذَٰلِكَ فِي كِتَٰبٍۚ إِنَّ ذَٰلِكَ عَلَى ٱللَّهِ يَسِيرٞ</p>
+<p class="bn-trans">তুমি কি জান না যে, আল্লাহ জানেন যা কিছু আকাশে ও ভুমন্ডলে আছে এসব কিতাবে লিখিত আছে। এটা আল্লাহর কাছে সহজ।</p>
+<p class="en-trans">Do you not know that Allah knows what is in the heaven and earth? Indeed, that is in a Record. Indeed that, for Allah, is easy</p>
+</div>
+<div class="verse" id="v71">
+<div class="verse-no">আয়াত ৭১</div>
+<p class="arabic" dir="rtl" lang="ar">وَيَعۡبُدُونَ مِن دُونِ ٱللَّهِ مَا لَمۡ يُنَزِّلۡ بِهِۦ سُلۡطَٰنٗا وَمَا لَيۡسَ لَهُم بِهِۦ عِلۡمٞۗ وَمَا لِلظَّـٰلِمِينَ مِن نَّصِيرٖ</p>
+<p class="bn-trans">তারা আল্লাহর পরিবর্তে এমন কিছুর পূজা করে, যার কোন সনদ নাযিল করা হয়নি এবং সে সম্পর্কে তাদের কোন জ্ঞান নেই। বস্তুতঃ জালেমদের কোন সাহায্যকারী নেই।</p>
+<p class="en-trans">And they worship besides Allah that for which He has not sent down authority and that of which they have no knowledge. And there will not be for the wrongdoers any helper</p>
+</div>
+<div class="verse" id="v72">
+<div class="verse-no">আয়াত ৭২</div>
+<p class="arabic" dir="rtl" lang="ar">وَإِذَا تُتۡلَىٰ عَلَيۡهِمۡ ءَايَٰتُنَا بَيِّنَٰتٖ تَعۡرِفُ فِي وُجُوهِ ٱلَّذِينَ كَفَرُواْ ٱلۡمُنكَرَۖ يَكَادُونَ يَسۡطُونَ بِٱلَّذِينَ يَتۡلُونَ عَلَيۡهِمۡ ءَايَٰتِنَاۗ قُلۡ أَفَأُنَبِّئُكُم بِشَرّٖ مِّن ذَٰلِكُمُۚ ٱلنَّارُ وَعَدَهَا ٱللَّهُ ٱلَّذِينَ كَفَرُواْۖ وَبِئۡسَ ٱلۡمَصِيرُ</p>
+<p class="bn-trans">যখন তাদের কাছে আমার সুস্পষ্ট আয়াতসমূহ আবৃত্তি করা হয়, তখন তুমি কাফেরদের চোখে মুখে অসন্তোষের লক্ষণ প্রত্যক্ষ করতে পারবে। যারা তাদের কাছে আমার আয়াত সমূহ পাঠ করে, তারা তাদের প্রতি মার মুখো হয়ে উঠে। বলুন, আমি কি তোমাদেরকে তদপেক্ষা মন্দ কিছুর সংবাদ দেব? তা আগুন; আল্লাহ কাফেরদেরকে এর ওয়াদা দিয়েছেন। এটা কতই না নিকৃষ্ট প্রত্যাবর্তনস্থল।</p>
+<p class="en-trans">And when Our verses are recited to them as clear evidences, you recognize in the faces of those who disbelieve disapproval. They are almost on the verge of assaulting those who recite to them Our verses. Say, &quot;Then shall I inform you of [what is] worse than that? [It is] the Fire which Allah has promised those who disbelieve, and wretched is the destination</p>
+</div>
+<div class="verse" id="v73">
+<div class="verse-no">আয়াত ৭৩</div>
+<p class="arabic" dir="rtl" lang="ar">يَـٰٓأَيُّهَا ٱلنَّاسُ ضُرِبَ مَثَلٞ فَٱسۡتَمِعُواْ لَهُۥٓۚ إِنَّ ٱلَّذِينَ تَدۡعُونَ مِن دُونِ ٱللَّهِ لَن يَخۡلُقُواْ ذُبَابٗا وَلَوِ ٱجۡتَمَعُواْ لَهُۥۖ وَإِن يَسۡلُبۡهُمُ ٱلذُّبَابُ شَيۡـٔٗا لَّا يَسۡتَنقِذُوهُ مِنۡهُۚ ضَعُفَ ٱلطَّالِبُ وَٱلۡمَطۡلُوبُ</p>
+<p class="bn-trans">হে লোক সকল! একটি উপমা বর্ণনা করা হলো, অতএব তোমরা তা মনোযোগ দিয়ে শোন; তোমরা আল্লাহর পরিবর্তে যাদের পূজা কর, তারা কখনও একটি মাছি সৃষ্টি করতে পারবে না, যদিও তারা সকলে একত্রিত হয়। আর মাছি যদি তাদের কাছ থেকে কোন কিছু ছিনিয়ে নেয়, তবে তারা তার কাছ থেকে তা উদ্ধার করতে পারবে না, প্রার্থনাকারী ও যার কাছে প্রার্থনা করা হয়, উভয়েই শক্তিহীন।</p>
+<p class="en-trans">O people, an example is presented, so listen to it. Indeed, those you invoke besides Allah will never create [as much as] a fly, even if they gathered together for that purpose. And if the fly should steal away from them a [tiny] thing, they could not recover it from him. Weak are the pursuer and pursued</p>
+</div>
+<div class="verse" id="v74">
+<div class="verse-no">আয়াত ৭৪</div>
+<p class="arabic" dir="rtl" lang="ar">مَا قَدَرُواْ ٱللَّهَ حَقَّ قَدۡرِهِۦٓۚ إِنَّ ٱللَّهَ لَقَوِيٌّ عَزِيزٌ</p>
+<p class="bn-trans">তারা আল্লাহর যথাযোগ্য মর্যাদা বোঝেনি। নিশ্চয় আল্লাহ শক্তিধর, মহাপরাক্রমশীল।</p>
+<p class="en-trans">They have not appraised Allah with true appraisal. Indeed, Allah is Powerful and Exalted in Might</p>
+</div>
+<div class="verse" id="v75">
+<div class="verse-no">আয়াত ৭৫</div>
+<p class="arabic" dir="rtl" lang="ar">ٱللَّهُ يَصۡطَفِي مِنَ ٱلۡمَلَـٰٓئِكَةِ رُسُلٗا وَمِنَ ٱلنَّاسِۚ إِنَّ ٱللَّهَ سَمِيعُۢ بَصِيرٞ</p>
+<p class="bn-trans">আল্লাহ ফেরেশতা ও মানুষের মধ্য থেকে রাসূল মনোনীত করেন। আল্লাহ সর্বশ্রোতা, সর্ব দ্রষ্টা</p>
+<p class="en-trans">Allah chooses from the angels messengers and from the people. Indeed, Allah is Hearing and Seeing</p>
+</div>
+<div class="verse" id="v76">
+<div class="verse-no">আয়াত ৭৬</div>
+<p class="arabic" dir="rtl" lang="ar">يَعۡلَمُ مَا بَيۡنَ أَيۡدِيهِمۡ وَمَا خَلۡفَهُمۡۚ وَإِلَى ٱللَّهِ تُرۡجَعُ ٱلۡأُمُورُ</p>
+<p class="bn-trans">তিনি জানেন যা তাদের সামনে আছে এবং যা পশ্চাতে আছে এবং সবকিছু আল্লাহর দিকে প্রত্যাবর্তিত হবে।</p>
+<p class="en-trans">He knows what is [presently] before them and what will be after them. And to Allah will be returned [all] matters</p>
+</div>
+<div class="verse" id="v77">
+<div class="verse-no">আয়াত ৭৭</div>
+<p class="arabic" dir="rtl" lang="ar">يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ ٱرۡكَعُواْ وَٱسۡجُدُواْۤ وَٱعۡبُدُواْ رَبَّكُمۡ وَٱفۡعَلُواْ ٱلۡخَيۡرَ لَعَلَّكُمۡ تُفۡلِحُونَ۩</p>
+<p class="bn-trans">হে মুমিনগণ! তোমরা রুকু কর, সেজদা কর, তোমাদের পালনকর্তার এবাদত কর এবং সৎকাজ সম্পাদন কর, যাতে তোমরা সফলকাম হতে পার।</p>
+<p class="en-trans">O you who have believed, bow and prostrate and worship your Lord and do good - that you may succeed</p>
+</div>
+<div class="verse" id="v78">
+<div class="verse-no">আয়াত ৭৮</div>
+<p class="arabic" dir="rtl" lang="ar">وَجَٰهِدُواْ فِي ٱللَّهِ حَقَّ جِهَادِهِۦۚ هُوَ ٱجۡتَبَىٰكُمۡ وَمَا جَعَلَ عَلَيۡكُمۡ فِي ٱلدِّينِ مِنۡ حَرَجٖۚ مِّلَّةَ أَبِيكُمۡ إِبۡرَٰهِيمَۚ هُوَ سَمَّىٰكُمُ ٱلۡمُسۡلِمِينَ مِن قَبۡلُ وَفِي هَٰذَا لِيَكُونَ ٱلرَّسُولُ شَهِيدًا عَلَيۡكُمۡ وَتَكُونُواْ شُهَدَآءَ عَلَى ٱلنَّاسِۚ فَأَقِيمُواْ ٱلصَّلَوٰةَ وَءَاتُواْ ٱلزَّكَوٰةَ وَٱعۡتَصِمُواْ بِٱللَّهِ هُوَ مَوۡلَىٰكُمۡۖ فَنِعۡمَ ٱلۡمَوۡلَىٰ وَنِعۡمَ ٱلنَّصِيرُ</p>
+<p class="bn-trans">তোমরা আল্লাহর জন্যে শ্রম স্বীকার কর যেভাবে শ্রম স্বীকার করা উচিত। তিনি তোমাদেরকে পছন্দ করেছেন এবং ধর্মের ব্যাপারে তোমাদের উপর কোন সংকীর্ণতা রাখেননি। তোমরা তোমাদের পিতা ইব্রাহীমের ধর্মে কায়েম থাক। তিনিই তোমাদের নাম মুসলমান রেখেছেন পূর্বেও এবং এই কোরআনেও, যাতে রসূল তোমাদের জন্যে সাক্ষ্যদাতা এবং তোমরা সাক্ষ্যদাতা হও মানবমন্ডলির জন্যে। সুতরাং তোমরা নামায কায়েম কর, যাকাত দাও এবং আল্লাহকে শক্তভাবে ধারণ কর। তিনিই তোমাদের মালিক। অতএব তিনি কত উত্তম মালিক এবং কত উত্তম সাহায্যকারী।</p>
+<p class="en-trans">And strive for Allah with the striving due to Him. He has chosen you and has not placed upon you in the religion any difficulty. [It is] the religion of your father, Abraham. Allah named you &quot;Muslims&quot; before [in former scriptures] and in this [revelation] that the Messenger may be a witness over you and you may be witnesses over the people. So establish prayer and give zakah and hold fast to Allah. He is your protector; and excellent is the protector, and excellent is the helper</p>
+</div>
+</div>
+<script>
+var vlist=document.getElementById("verses");var bBn=document.getElementById("btnBn");var bEn=document.getElementById("btnEn");bBn.addEventListener("click",function(){vlist.classList.remove("show-en");bBn.classList.add("active");bEn.classList.remove("active");});bEn.addEventListener("click",function(){vlist.classList.add("show-en");bEn.classList.add("active");bBn.classList.remove("active");});
+</script>
+<h2>প্রশ্নোত্তর</h2>
+<div class="faq"><h3>সূরা হ়াজ্জ-এ কয়টি আয়াত আছে?</h3><p>সূরা হ়াজ্জ (Al-Hajj)-এ মোট ৭৮টি আয়াত আছে। এটি কুরআনের ২২ নম্বর সূরা।</p></div>
+<div class="faq"><h3>সূরা হ়াজ্জ কোথায় নাজিল হয়?</h3><p>সূরা হ়াজ্জ মদীনায় নাজিল হওয়া সূরা — অর্থাৎ এটি মাদানী সূরা।</p></div>
+<div class="faq"><h3>সূরা হ়াজ্জ অর্থসহ কীভাবে পড়বো?</h3><p>এই পাতায় প্রতিটি আয়াতের আরবি পাঠের নিচে বাংলা অনুবাদ দেওয়া আছে। উপরের বাংলা / English বোতামে ইংরেজি অনুবাদও দেখা যায়। ধীরে ধীরে, অর্থ বুঝে পড়ুন।</p></div>
+<div class="prevnext"><a href="https://noryvello.github.io/quran/surah-al-anbya.html">← আগের সূরা: নবীগণ (Al-Anbya)</a><a href="https://noryvello.github.io/quran/surah-al-muminun.html">পরের সূরা: বিশ্বাসী (Al-Mu&#x27;minun)</a></div>
+<div class="links"><a href="https://noryvello.github.io/quran/">← সব সূরা (Quran Reader হাব)</a></div>
+<footer>
+  <div class="foot">
+    <a class="logo" href="../"><span class="logo-mark"></span>noryvello</a>
+    <nav><a href="https://noryvello.github.io/about/">About</a><a href="https://noryvello.github.io/contact/">Contact</a><a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a><a href="https://noryvello.github.io/disclaimer/">Disclaimer</a><a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></nav>
+    <small>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a></small>
+  </div>
+<p class="note quran-credits">আরবি পাঠ: উসমানি লিপি, The Noble Qur'an Encyclopedia (quranenc.com) থেকে · বাংলা অনুবাদ: মুহিউদ্দীন খান (tanzil.net) · ইংরেজি অনুবাদ: Umm Muhammad — Saheeh International (tanzil.net) · ডেটা: quran-json v3.1.2 (CC-BY-4.0)</p>
+</footer>
+</div>
+<script>
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){ menu.classList.toggle('open'); });
+  menu.addEventListener('click', function(e){ if(e.target.tagName === 'A') menu.classList.remove('open'); });
+</script>
+</body>
+</html>
