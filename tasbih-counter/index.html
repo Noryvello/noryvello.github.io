@@ -93,10 +93,25 @@ section.prose h2{font-size:24px;margin:18px 0 8px}section.prose p,section.prose 
 .grid a b{color:var(--green2)}.grid a span{display:block;color:var(--muted);font-size:15px;margin-top:2px}
 footer{color:var(--muted);font-size:15px;text-align:center;margin-top:30px}
 footer a{color:var(--muted)}
+/* Counter opens directly over the page when a dhikr card is tapped — no scrolling down */
+body.counter-open{overflow:hidden}
+.counter-overlay{position:fixed;inset:0;z-index:1000;background:radial-gradient(900px 600px at 88% -10%,rgba(24,120,66,.35),transparent 60%),var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;padding:14px 16px 34px}
+.counter-overlay[hidden]{display:none!important}
+.counter-shell{max-width:860px;margin:0 auto}
+.counter-topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:2px 0 14px}
+.counter-topbar b{font-size:21px}
+.counter-actions{display:flex;align-items:center;gap:10px}
+#counterBack,#pronBtn{appearance:none;border:1px solid rgba(47,227,138,.55);background:rgba(47,227,138,.1);color:var(--text);border-radius:999px;padding:13px 22px;font-size:19px;font-weight:800;cursor:pointer;min-height:56px;font-family:inherit}
+#counterBack:active,#pronBtn:active{transform:scale(.98)}
+#pronBtn[aria-pressed="false"]{opacity:.72;border-color:var(--line);background:rgba(255,255,255,.04)}
+.counter-overlay .card{margin:0}
+@media(max-width:560px){.counter-overlay{padding:10px 12px 28px}.counter-topbar b{display:none}#counterBack,#pronBtn{padding:12px 16px;font-size:17px}}
 /* theme-inner.css paints every button bright green — restore card/tap look */
 body button.dcard{background:linear-gradient(180deg,var(--panel2),var(--panel))!important;color:var(--text)!important;border:1px solid var(--line)!important;font-weight:400}
 body button.dcard[aria-pressed="true"]{border-color:var(--green)!important;box-shadow:0 0 0 2px rgba(47,227,138,.5)}
 body button#tap{background:radial-gradient(circle at 35% 30%,#123c26,#07130c 72%)!important;color:var(--text)!important;border:0!important}
+body button#counterBack,body button#pronBtn{background:rgba(47,227,138,.1)!important;color:var(--text)!important;border:1px solid rgba(47,227,138,.55)!important}
+body button#pronBtn[aria-pressed="false"]{background:rgba(255,255,255,.04)!important;border-color:var(--line)!important}
 </style>
 <link rel="stylesheet" href="../theme-inner.css?v=20261216c">
 </head>
@@ -114,7 +129,7 @@ body button#tap{background:radial-gradient(circle at 35% 30%,#123c26,#07130c 72%
 <p class="sub" id="installHint">বোতামে কাজ না হলে: Chrome-এর ⋮ মেনু → “Install app” / “Add to Home screen”। iPhone-এ: Share → “Add to Home Screen”।</p>
 
 <h2 class="big">জিকিরের লিস্ট · Choose your dhikr</h2>
-<p class="sub">যেটা পড়তে চান, সেটায় চাপ দিন — নিচে কাউন্টার তৈরি হয়ে যাবে।</p>
+<p class="sub">যেটা পড়তে চান, সেটায় চাপ দিন — ওই জিকিরের কাউন্টার সরাসরি খুলে যাবে।</p>
 <div class="dgrid" id="dhikrList" role="group" aria-label="Choose dhikr"></div>
 <noscript><p>SubhanAllah · Alhamdulillah · Allahu Akbar · Astaghfirullah · La ilaha illallah — কাউন্টার চালাতে JavaScript চালু করুন।</p></noscript>
 
@@ -222,6 +237,19 @@ body button#tap{background:radial-gradient(circle at 35% 30%,#123c26,#07130c 72%
 </footer>
 </main>
 
+<div class="counter-overlay" id="counterOverlay" role="dialog" aria-modal="true" aria-labelledby="dname" hidden>
+  <div class="counter-shell">
+    <div class="counter-topbar">
+      <button id="counterBack" type="button">← ফিরে যান · Back</button>
+      <div class="counter-actions">
+        <button id="pronBtn" type="button" aria-pressed="true">🔊 উচ্চারণ চালু</button>
+        <b>তসবি · Tasbih</b>
+      </div>
+    </div>
+    <div id="counterSlot"></div>
+  </div>
+</div>
+
 <script>
 (function(){
 "use strict";
@@ -247,6 +275,61 @@ try{var raw=localStorage.getItem(KEY);if(raw){var p=JSON.parse(raw);for(var k in
 if(S.day!==todayKey){S.day=todayKey;S.today=0;}
 var $=function(id){return document.getElementById(id);};
 var list=$("dhikrList");
+var counterEl=$("counter"),counterHome=counterEl.parentNode,counterNext=counterEl.nextSibling;
+var overlay=$("counterOverlay"),counterSlot=$("counterSlot"),lastCard=null;
+var PRON_KEY="tb-tasbih-pronunciation",pronOn=true;
+try{pronOn=localStorage.getItem(PRON_KEY)!=="0";}catch(e){}
+function drawPron(){
+ var b=$("pronBtn");
+ b.setAttribute("aria-pressed",pronOn?"true":"false");
+ b.textContent=pronOn?"🔊 উচ্চারণ চালু":"🔇 উচ্চারণ বন্ধ";
+}
+function stopPron(){try{if(window.speechSynthesis)window.speechSynthesis.cancel();}catch(e){}}
+function speakDhikr(d){
+ if(!pronOn||!d)return;
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){msg("এই ফোনে উচ্চারণ শোনার ব্যবস্থা নেই।");return;}
+ stopPron();
+ var voices=[];
+ try{voices=window.speechSynthesis.getVoices()||[];}catch(e){}
+ var arVoice=null,bnVoice=null;
+ voices.forEach(function(v){
+   var lang=(v.lang||"").toLowerCase();
+   if(!arVoice&&lang.indexOf("ar")===0)arVoice=v;
+   if(!bnVoice&&lang.indexOf("bn")===0)bnVoice=v;
+ });
+ var u;
+ if(arVoice||!voices.length){u=new SpeechSynthesisUtterance(d.ar);u.lang="ar-SA";if(arVoice){try{u.voice=arVoice;}catch(e){}}}
+ else if(bnVoice){u=new SpeechSynthesisUtterance(d.bn);u.lang="bn-BD";try{u.voice=bnVoice;}catch(e){}}
+ else{u=new SpeechSynthesisUtterance(d.name);u.lang="en-US";}
+ u.rate=.72;u.pitch=1;
+ window.speechSynthesis.speak(u);
+}
+drawPron();
+$("pronBtn").onclick=function(){
+ pronOn=!pronOn;
+ try{localStorage.setItem(PRON_KEY,pronOn?"1":"0");}catch(e){}
+ drawPron();
+ if(pronOn)speakDhikr(cur());
+ else{stopPron();msg("উচ্চারণ বন্ধ করা হলো।");}
+};
+function openCounter(card){
+ lastCard=card||lastCard;
+ counterSlot.appendChild(counterEl);
+ overlay.hidden=false;
+ document.body.classList.add("counter-open");
+ overlay.scrollTop=0;
+ $("counterBack").focus({preventScroll:true});
+}
+function closeCounter(){
+ if(overlay.hidden)return;
+ stopPron();
+ counterHome.insertBefore(counterEl,counterNext);
+ overlay.hidden=true;
+ document.body.classList.remove("counter-open");
+ if(lastCard)lastCard.focus({preventScroll:true});
+}
+$("counterBack").onclick=closeCounter;
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeCounter();});
 DHIKR.forEach(function(d){
  var b=document.createElement("button");b.type="button";b.className="dcard";b.dataset.id=d.id;
  b.setAttribute("aria-pressed",d.id===S.dhikr?"true":"false");
@@ -259,7 +342,8 @@ DHIKR.forEach(function(d){
  b.onclick=function(){
    if(S.dhikr!==d.id){S.dhikr=d.id;S.count=0;S.rounds=0;S.target=d.target;}
    save();draw();msg("");
-   $("counterTitle").scrollIntoView({behavior:"smooth",block:"start"});
+   openCounter(b);
+   speakDhikr(d);
  };
  list.appendChild(b);
 });
