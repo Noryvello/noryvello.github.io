@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-title" content="Tasbih">
 <meta name="color-scheme" content="dark">
 <title>Online Tasbih Counter — Free Digital Dhikr Counter &amp; Masnun Dua | Noryvello</title>
-<meta name="description" content="Free online tasbih counter for dhikr: tap to count SubhanAllah, Alhamdulillah and Allahu Akbar with 33, 99 or 100 targets, rounds, vibration and auto-save. No app, no sign-up.">
+<meta name="description" content="Free online tasbih counter with beautiful Arabic pronunciation, prayer times, Qibla direction, Hijri date, Quran, hadith and daily masnun dua. Tap to count SubhanAllah, Alhamdulillah, Allahu Akbar. No sign-up.">
 <link rel="canonical" href="https://noryvello.github.io/tasbih-counter/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="alternate" hreflang="en" href="https://noryvello.github.io/tasbih-counter/">
@@ -229,6 +229,112 @@ body button.dcard[aria-pressed="true"]{border-color:var(--gold)!important;box-sh
  .dcard .symbol{width:72px;height:72px;font-size:35px}
  .dcard .bn{font-size:30px}
 }
+
+/* ===== Compact app home: small cards, one glance ===== */
+main{max-width:960px;padding-top:12px}
+.hero{padding:20px 20px 16px;border-radius:26px}
+.hero h1{font-size:clamp(30px,6vw,44px);margin:10px 0 6px}
+.hero .lede{font-size:16.5px;margin-bottom:12px}
+.hero-chips{margin-bottom:12px}.hero-chips span{font-size:13.5px;padding:6px 11px}
+.hero .install{padding:12px 14px}.hero .install b{font-size:17px}.hero .install span{font-size:14px}
+#installBtn{padding:11px 20px;font-size:16px;min-height:48px}
+.hero #installHint{font-size:13.5px;margin-top:9px}
+.infostrip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 0}
+.infostrip>div{background:linear-gradient(150deg,rgba(22,66,42,.55),rgba(7,28,17,.6));border:1px solid rgba(92,242,166,.4);border-radius:16px;padding:9px 10px;text-align:center;min-width:0}
+.infostrip small{display:block;color:var(--muted);font-size:12px;font-weight:800}
+.infostrip b{display:block;font-size:15.5px;line-height:1.35;color:#fff;overflow-wrap:anywhere}
+.featgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 2px}
+.featgrid a{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;text-decoration:none;color:var(--text);background:linear-gradient(150deg,rgba(22,66,42,.52),rgba(7,28,17,.58));border:1.5px solid rgba(92,242,166,.42);border-radius:18px;padding:12px 4px 10px;font-weight:900;font-size:14.5px;box-shadow:0 0 16px rgba(47,227,138,.14),0 10px 24px rgba(0,0,0,.3)}
+.featgrid a span{font-size:25px;line-height:1.15;color:var(--gold)}
+.featgrid a small{color:var(--muted);font-size:11px;font-weight:700}
+.section-head{margin:24px 0 12px;gap:11px}
+.sec-icon{width:44px;height:44px;border-radius:15px;font-size:22px}
+.section-head h2.big{font-size:clamp(21px,4.5vw,27px)}
+.section-head .sub{font-size:14.5px;margin-top:2px}
+/* dhikr cards: small, 3 across on phone, 4 on desktop */
+.dgrid{grid-template-columns:repeat(4,1fr);gap:7px}
+@media(min-width:700px){.dgrid{grid-template-columns:repeat(4,1fr);gap:10px}}
+.dcard{border-radius:17px;padding:8px 6px 9px;min-height:0;display:flex;flex-direction:column;align-items:center}
+.dcard .card-top{width:100%;margin-bottom:2px}
+.dcard .num{width:19px;height:19px;border-radius:7px;font-size:11px}
+.dcard .open{padding:2px 6px;font-size:11px}
+.dcard .symbol{width:28px;height:28px;font-size:14px;margin:1px auto 4px;border-width:1.2px;box-shadow:0 0 0 3px rgba(47,227,138,.1),0 0 16px rgba(255,207,107,.3)}
+.dcard .ar{font-size:clamp(12.5px,3.6vw,16px);line-height:1.5;padding:3px 2px 0;border-radius:12px;width:100%}
+.dcard .bn{font-size:clamp(11px,3.2vw,13.5px);line-height:1.28;margin-top:5px}
+.dcard .en,.dcard .mn{display:none}
+.dcard .rc{margin-top:auto;padding:1px 7px;font-size:10.5px}
+.dcard .bn{margin-bottom:7px}
+@media(min-width:700px){.dcard{padding:14px 10px 14px}.dcard .symbol{width:46px;height:46px;font-size:23px}.dcard .ar{font-size:23px}.dcard .bn{font-size:17.5px}}
+/* dua cards compact */
+.dua{border-radius:18px;padding:13px 15px 12px 18px;margin-bottom:9px}
+.dua h3{font-size:17.5px;margin-bottom:3px}.dua h3 span{font-size:13px}
+.dar{font-size:clamp(20px,5vw,26px);line-height:1.65;padding:9px 11px 5px;border-radius:13px}
+.dtr{font-size:15px}.dmean2{font-size:14.5px}.dmean2.en{font-size:13.5px}.dsrc{font-size:12px}
+/* prayer + qibla */
+.panel{background:linear-gradient(150deg,rgba(22,66,42,.5),rgba(7,28,17,.58));border:1.5px solid rgba(92,242,166,.42);border-radius:22px;padding:16px;box-shadow:0 0 20px rgba(47,227,138,.15),0 16px 36px rgba(0,0,0,.34);margin:0 0 12px}
+.panel h3{margin:0 0 4px;font-size:19px}
+.panel .note{color:var(--muted);font-size:13.5px;margin:8px 0 0}
+.praygrid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:12px 0 4px}
+.pray{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.09);border-radius:15px;padding:10px 3px;text-align:center;min-width:0}
+.pray small{display:block;color:var(--muted);font-size:12.5px;font-weight:900}
+.pray b{display:block;font-size:clamp(13px,3.8vw,17px);color:#fff;font-variant-numeric:tabular-nums}
+.pray.next{border-color:var(--gold);box-shadow:0 0 16px rgba(255,207,107,.35);background:rgba(255,207,107,.1)}
+.pray.next small{color:var(--gold)}
+.nextline{font-size:16px;font-weight:900;color:var(--green2);margin:8px 0 0}
+.locrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:11px}
+.locrow .where{color:var(--muted);font-size:14px;font-weight:700}
+.smallbtn{appearance:none;border:1px solid rgba(92,242,166,.55);background:rgba(47,227,138,.12);color:var(--text);border-radius:999px;padding:9px 16px;font-size:14.5px;font-weight:900;cursor:pointer;min-height:44px;font-family:inherit}
+.amal{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.amal label{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:7px 13px;font-size:14px;font-weight:800;cursor:pointer}
+.amal input{width:18px;height:18px;accent-color:#2fe38a}
+.qiblawrap{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.compass{position:relative;flex:0 0 auto;width:158px;height:158px;border-radius:50%;border:2px solid rgba(92,242,166,.55);background:radial-gradient(circle at 50% 42%,rgba(47,227,138,.16),rgba(4,22,12,.65) 72%);box-shadow:0 0 26px rgba(47,227,138,.25),inset 0 0 34px rgba(47,227,138,.12)}
+.compass .dir{position:absolute;font-size:12.5px;font-weight:900;color:var(--muted)}
+.compass .dn{top:7px;left:50%;transform:translateX(-50%);color:var(--gold)}
+.compass .ds{bottom:7px;left:50%;transform:translateX(-50%)}
+.compass .de{right:9px;top:50%;transform:translateY(-50%)}
+.compass .dw{left:9px;top:50%;transform:translateY(-50%)}
+#qiblaArrow{position:absolute;inset:0;display:grid;place-items:center;font-size:62px;color:var(--gold);text-shadow:0 0 18px rgba(255,207,107,.55);transition:transform .35s ease}
+.compass .kaaba{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:21px;background:rgba(4,22,12,.75);border-radius:50%;width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(255,207,107,.5)}
+.qiblainfo{flex:1;min-width:210px}
+.qiblainfo b.big{font-size:26px;color:#fff}
+.qiblainfo p{margin:4px 0;color:#dbe6dd;font-size:15px}
+/* quran / hadith / roza mini cards */
+.minigrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media(min-width:700px){.minigrid{grid-template-columns:repeat(4,1fr)}}
+.minicard{display:block;text-decoration:none;color:var(--text);background:linear-gradient(150deg,rgba(22,66,42,.5),rgba(7,28,17,.58));border:1.5px solid rgba(92,242,166,.4);border-radius:18px;padding:13px 12px;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.minicard span{font-size:24px;color:var(--gold);display:block;line-height:1.2}
+.minicard b{font-size:15.5px;display:block;margin-top:3px}
+.minicard small{color:var(--muted);font-size:12.5px;display:block;line-height:1.45}
+.hadith{margin-top:10px}
+.appnav{grid-template-columns:repeat(5,1fr)}
+.appnav a,.appnav-btn{font-size:12.5px;min-height:54px}
+.appnav a span,.appnav-btn span{font-size:20px}
+@media(max-width:640px){.hero{padding:17px 15px 14px}.panel{padding:14px 12px}.compass{width:140px;height:140px}#qiblaArrow{font-size:54px}}
+
+.datecard{margin:12px 0 0;background:linear-gradient(150deg,rgba(22,66,42,.6),rgba(7,28,17,.65));border:1.5px solid rgba(92,242,166,.45);border-radius:22px;padding:15px 16px;box-shadow:0 0 22px rgba(47,227,138,.16),0 16px 36px rgba(0,0,0,.34)}
+.datecard .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:flex-start}
+.datecard .hijri-big{font-size:clamp(21px,5.4vw,27px);font-weight:900;color:#fff;line-height:1.3}
+.datecard .greg{color:var(--muted);font-size:14px;font-weight:700;margin-top:2px}
+.datecard .loc{color:var(--green2);font-size:13.5px;font-weight:900;background:rgba(47,227,138,.12);border:1px solid rgba(92,242,166,.4);border-radius:999px;padding:6px 12px;white-space:nowrap}
+.datecard .times{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:13px}
+.datecard .times>div{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);border-radius:15px;padding:9px 6px;text-align:center;min-width:0}
+.datecard .times small{display:block;color:var(--muted);font-size:12px;font-weight:900}
+.datecard .times b{display:block;font-size:15px;color:#fff;overflow-wrap:anywhere}
+.hijrical{margin-top:14px;border-top:1px solid rgba(255,255,255,.09);padding-top:12px}
+.hijrical h3{margin:0 0 9px;font-size:16.5px}
+.hcal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.hcal-grid .wd{text-align:center;color:var(--muted);font-size:11.5px;font-weight:900;padding:2px 0}
+.hcal-grid .d{text-align:center;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:11px;padding:7px 0;font-size:13.5px;font-weight:800;color:#dbe6dd}
+.hcal-grid .d.blank{background:transparent;border:0}
+.hcal-grid .d.beez{border-color:rgba(92,242,166,.65);color:var(--green2)}
+.hcal-grid .d.today{background:linear-gradient(180deg,#7dffbc,var(--green));color:#04160c;border-color:var(--gold);box-shadow:0 0 14px rgba(255,207,107,.45)}
+.hcal-legend{color:var(--muted);font-size:12.5px;margin:9px 0 0;font-weight:700}
+.seclabel{display:flex;align-items:center;gap:9px;margin:22px 0 4px;font-size:19px;font-weight:900;color:#fff}
+.seclabel:before{content:"";width:5px;height:24px;border-radius:99px;background:linear-gradient(180deg,var(--green2),var(--green-mid))}
+.seclabel small{color:var(--muted);font-size:13px;font-weight:700}
+.featgrid a{padding:11px 3px 9px;font-size:13.5px}
+.featgrid a span{font-size:23px}
 </style>
 <link rel="stylesheet" href="../theme-inner.css?v=20261216c">
 </head>
@@ -241,7 +347,7 @@ body button.dcard[aria-pressed="true"]{border-color:var(--gold)!important;box-sh
   <h1>তসবি · Online Tasbih Counter</h1>
   <p class="lede">বড় লেখা, সহজ ব্যবহার — জিকির বেছে নিন, বড় গোল বোতামে চাপ দিন, গুনুন। <strong>SubhanAllah, Alhamdulillah, Allahu Akbar</strong> সহ সব জিকির, আর সময় অনুযায়ী সাজানো মাসনুন দোয়া। ফ্রি, সাইন-আপ নেই, সারা বিশ্বে চলবে।</p>
   <div class="hero-chips" aria-label="Features">
-    <span>☪ ১২টি জিকির</span><span>🔊 উচ্চারণ শোনা যায়</span><span>🤲 ১২টি মাসনুন দোয়া</span><span>💾 গোনা সেভ থাকে</span>
+    <span>☪ ১২টি জিকির</span><span>🔊 সুন্দর উচ্চারণ</span><span>🕌 নামাজের সময়</span><span>🧭 কিবলা</span><span>📖 কুরআন</span><span>🤲 মাসনুন দোয়া</span>
   </div>
   <div class="install" id="installBox">
     <div><b>ফোনে অ্যাপ হিসেবে রাখুন</b><span>Install this tasbih as an app — home screen থেকে এক চাপে খুলবে, ইন্টারনেট ছাড়াও চলবে।</span></div>
@@ -250,10 +356,52 @@ body button.dcard[aria-pressed="true"]{border-color:var(--gold)!important;box-sh
   <p class="sub" id="installHint">বোতামে কাজ না হলে: Chrome-এর ⋮ মেনু → “Install app” / “Add to Home screen”। iPhone-এ: Share → “Add to Home Screen”।</p>
 </section>
 
-<nav class="quicknav" aria-label="Quick menu">
-  <a href="#dhikrSection"><span>☪</span>জিকির<small>Dhikr list</small></a>
-  <a href="#counterTitle"><span>◉</span>কাউন্টার<small>Counter</small></a>
-  <a href="#duaTitle"><span>🤲</span>মাসনুন দোয়া<small>Daily dua</small></a>
+<section class="datecard" id="hijriCalCard" aria-label="Hijri calendar and today">
+  <div class="top">
+    <div>
+      <div class="hijri-big">🌙 <span id="hijriDate">…</span></div>
+      <div class="greg" id="gregDate">আজকের তারিখ</div>
+    </div>
+    <span class="loc">📍 <span id="locTop">ঢাকা</span></span>
+  </div>
+  <div class="times">
+    <div><small>🕌 পরের নামাজ</small><b id="nextPrayerTop">…</b></div>
+    <div><small>🌅 সাহরি শেষ</small><b id="sehriTime">…</b></div>
+    <div><small>🌇 ইফতার</small><b id="iftarTime">…</b></div>
+  </div>
+  <div class="hijrical">
+    <h3>📅 হিজরি ক্যালেন্ডার · <span id="hijriCalTitle">এই মাস</span></h3>
+    <div class="hcal-grid" id="hijriCal"></div>
+    <p class="hcal-legend">সবুজ ঘেরা ১৩–১৫ তারিখ = আইয়ামে বীযের রোযার দিন · সোনালি = আজ</p>
+  </div>
+</section>
+
+<h2 class="seclabel">ইলম ও আমল <small>শিখুন, আমল করুন</small></h2>
+<nav class="featgrid" aria-label="Ilm o Amal">
+  <a href="../quran/"><span>📖</span>কুরআন<small>Quran</small></a>
+  <a href="#hadithTitle"><span>📜</span>হাদিস<small>Hadith</small></a>
+  <a href="#prayerTitle"><span>🕌</span>নামাজের সময়<small>Prayer</small></a>
+  <a href="#dhikrSection"><span>☪</span>তসবি<small>Tasbih</small></a>
+  <a href="#duaTitle"><span>🤲</span>মাসনুন দোয়া<small>Dua</small></a>
+  <a href="#qiblaTitle"><span>🧭</span>কিবলা<small>Qibla</small></a>
+  <a href="#rozaTitle"><span>🌙</span>রোযা<small>Fasting</small></a>
+  <a href="#hijriCalCard"><span>📅</span>হিজরি তারিখ<small>Hijri</small></a>
+  <a href="../taraweeh-prayer-guide/"><span>🕋</span>তারাবি গাইড<small>Taraweeh</small></a>
+  <a href="../ramadan-countdown/"><span>🌙</span>রমজান<small>Ramadan</small></a>
+  <a href="../eid-al-fitr-greetings/"><span>🎉</span>ঈদের শুভেচ্ছা<small>Eid</small></a>
+  <a href="../discover/"><span>✦</span>আরো গাইড<small>Discover</small></a>
+</nav>
+
+<h2 class="seclabel">সেবা <small>প্রতিদিনের কাজে</small></h2>
+<nav class="featgrid" aria-label="Services">
+  <a href="#prayerTitle"><span>✅</span>আমল ট্র্যাকার<small>Daily amal</small></a>
+  <a href="https://www.google.com/maps/search/mosque+near+me" target="_blank" rel="noopener"><span>🕌</span>মসজিদ খুঁজি<small>Mosque near me</small></a>
+  <a href="#hijriCalCard"><span>🌅</span>সাহরি-ইফতার<small>Sehri-Iftar</small></a>
+  <a href="#qiblaTitle"><span>🧭</span>কিবলা কম্পাস<small>Compass</small></a>
+  <a href="#installBox"><span>📱</span>অ্যাপ ইনস্টল<small>Install app</small></a>
+  <a href="#dhikrSection"><span>📴</span>অফলাইন তসবি<small>Offline</small></a>
+  <a href="../ramadan-2027-calendar/"><span>📅</span>রমজান ক্যালেন্ডার<small>Calendar</small></a>
+  <a href="#" id="sebaShare"><span>↗</span>শেয়ার করুন<small>Share</small></a>
 </nav>
 
 <div class="section-head" id="dhikrSection">
@@ -263,6 +411,59 @@ body button.dcard[aria-pressed="true"]{border-color:var(--gold)!important;box-sh
 </div>
 <div class="dgrid" id="dhikrList" role="group" aria-label="Choose dhikr"></div>
 <noscript><p>SubhanAllah · Alhamdulillah · Allahu Akbar · Astaghfirullah · La ilaha illallah — কাউন্টার চালাতে JavaScript চালু করুন।</p></noscript>
+
+
+<div class="section-head" id="prayerTitle">
+  <span class="sec-icon" aria-hidden="true">🕌</span>
+  <div><h2 class="big">নামাজের সময় · Prayer Times</h2>
+  <p class="sub" id="prayerDateLine">আজকের ওয়াক্ত — পরের নামাজ সোনালি রঙে।</p></div>
+</div>
+<section class="panel" aria-label="Prayer times">
+  <div class="praygrid" id="prayGrid">
+    <div class="pray" data-p="Fajr"><small>ফজর</small><b>…</b></div>
+    <div class="pray" data-p="Dhuhr"><small>যোহর</small><b>…</b></div>
+    <div class="pray" data-p="Asr"><small>আসর</small><b>…</b></div>
+    <div class="pray" data-p="Maghrib"><small>মাগরিব</small><b>…</b></div>
+    <div class="pray" data-p="Isha"><small>ইশা</small><b>…</b></div>
+  </div>
+  <p class="nextline" id="nextPrayerLine"></p>
+  <div class="locrow">
+    <button class="smallbtn" id="locBtn" type="button">📍 আমার অবস্থান ব্যবহার করুন</button>
+    <span class="where" id="locWhere">ঢাকা, বাংলাদেশ (ডিফল্ট)</span>
+  </div>
+  <div class="amal" id="amalBox" aria-label="আজকের নামাজের হিসাব">
+    <label><input type="checkbox" data-amal="Fajr">ফজর</label>
+    <label><input type="checkbox" data-amal="Dhuhr">যোহর</label>
+    <label><input type="checkbox" data-amal="Asr">আসর</label>
+    <label><input type="checkbox" data-amal="Maghrib">মাগরিব</label>
+    <label><input type="checkbox" data-amal="Isha">ইশা</label>
+  </div>
+  <p class="note">আজ কোন নামাজ পড়লেন টিক দিয়ে রাখুন — হিসাব এই ফোনেই সেভ থাকবে। সময় হিসাব করা, মসজিদের জামাতের সময়ের সাথে মিলিয়ে নিন। · Times are calculated; please follow your local mosque for jamaat.</p>
+</section>
+
+<div class="section-head" id="qiblaTitle">
+  <span class="sec-icon" aria-hidden="true">🧭</span>
+  <div><h2 class="big">কিবলা কম্পাস · Qibla</h2>
+  <p class="sub">কাবার দিক — তীর যেদিকে, সেদিকেই কিবলা।</p></div>
+</div>
+<section class="panel" aria-label="Qibla compass">
+  <div class="qiblawrap">
+    <div class="compass" aria-hidden="true">
+      <span class="dir dn">উত্তর</span><span class="dir ds">দক্ষিণ</span><span class="dir de">পূর্ব</span><span class="dir dw">পশ্চিম</span>
+      <div id="qiblaArrow">➤</div>
+      <div class="kaaba">🕋</div>
+    </div>
+    <div class="qiblainfo">
+      <b class="big" id="qiblaDeg">…</b>
+      <p id="qiblaText">উত্তর দিক থেকে কিবলার অভিমুখ হিসাব হচ্ছে…</p>
+      <p id="qiblaDist"></p>
+      <div class="locrow">
+        <button class="smallbtn" id="compassBtn" type="button">🧭 ফোনের কম্পাস চালু করুন</button>
+      </div>
+      <p class="note">কম্পাস চালু করে ফোনটা সমতল ধরে আস্তে ঘোরান — তীর কাবার দিকে স্থির হবে। সঠিক দিকের জন্য ফোন উপর-নিচে, ডানে-বামে ঘুরিয়ে ক্যালিব্রেট করুন।</p>
+    </div>
+  </div>
+</section>
 
 <div class="section-head">
   <span class="sec-icon" aria-hidden="true">◉</span>
@@ -317,6 +518,46 @@ body button.dcard[aria-pressed="true"]{border-color:var(--gold)!important;box-sh
 <article class="dua"><h3>দুশ্চিন্তা ও কষ্টের সময় <span>· In worry and hardship</span></h3><p class="dar" lang="ar" dir="rtl">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ</p><p class="dtr">আল্লাহুম্মা ইন্নী আ'ঊযু বিকা মিনাল হাম্মি ওয়াল হাযান, ওয়াল আজযি ওয়াল কাসাল, ওয়াল বুখলি ওয়াল জুবন, ওয়া দালা'ইদ দাইনি ওয়া গালাবাতির রিজাল</p><p class="dmean2">হে আল্লাহ, আমি আপনার কাছে দুশ্চিন্তা-দুঃখ, অক্ষমতা-অলসতা, কৃপণতা-ভীরুতা, ঋণের বোঝা ও মানুষের জুলুম থেকে আশ্রয় চাই।</p><p class="dmean2 en">O Allah, I seek refuge with You from anxiety and sorrow, weakness and laziness, miserliness and cowardice, heavy debt and being overpowered by men.</p><p class="dsrc">Sahih al-Bukhari 6369</p></article>
 <article class="dua"><h3>বৃষ্টি দেখলে <span>· When it rains</span></h3><p class="dar" lang="ar" dir="rtl">اللَّهُمَّ صَيِّبًا نَافِعًا</p><p class="dtr">আল্লাহুম্মা সাইয়্যিবান নাফি'আ</p><p class="dmean2">হে আল্লাহ, উপকারী বৃষ্টি দিন।</p><p class="dmean2 en">O Allah, make it beneficial rain.</p><p class="dsrc">Sahih al-Bukhari 1032</p></article>
 <article class="dua"><h3>ঘুমানোর আগে <span>· Before sleeping</span></h3><p class="dar" lang="ar" dir="rtl">بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا</p><p class="dtr">বিসমিকাল্লাহুম্মা আমূতু ওয়া আহইয়া</p><p class="dmean2">হে আল্লাহ, আপনার নামেই আমি মরি (ঘুমাই) ও বাঁচি।</p><p class="dmean2 en">In Your name, O Allah, I die (sleep) and I live.</p><p class="dsrc">Sahih al-Bukhari 6324</p></article>
+
+<div class="section-head" id="quranTitle">
+  <span class="sec-icon" aria-hidden="true">📖</span>
+  <div><h2 class="big">কুরআন · Quran</h2>
+  <p class="sub">সূরা বেছে পড়ুন — আরবি ও অর্থসহ।</p></div>
+</div>
+<div class="minigrid">
+  <a class="minicard" href="../quran/"><span>📖</span><b>সব সূরা</b><small>কুরআন পড়ুন অর্থ বুঝে</small></a>
+  <a class="minicard" href="../quran/surah-al-fatiha.html"><span>✦</span><b>সূরা ফাতিহা</b><small>প্রতি রাকাতে পড়া হয়</small></a>
+  <a class="minicard" href="../quran/surah-al-kahf.html"><span>☾</span><b>সূরা কাহফ</b><small>জুমার দিনের আমল</small></a>
+  <a class="minicard" href="../quran/surah-ya-sin.html"><span>۞</span><b>সূরা ইয়াসীন</b><small>কুরআনের হৃদয়</small></a>
+  <a class="minicard" href="../quran/surah-ar-rahman.html"><span>❀</span><b>সূরা আর-রহমান</b><small>কোন নিয়ামত অস্বীকার করবে?</small></a>
+  <a class="minicard" href="../quran/surah-al-mulk.html"><span>★</span><b>সূরা মুলক</b><small>রাতে পড়ার সূরা</small></a>
+  <a class="minicard" href="../quran/surah-al-ikhlas.html"><span>☪</span><b>সূরা ইখলাস</b><small>কুরআনের এক-তৃতীয়াংশের সমান</small></a>
+  <a class="minicard" href="../quran/surah-al-baqarah.html"><span>✧</span><b>সূরা বাকারা</b><small>সবচেয়ে বড় সূরা</small></a>
+</div>
+
+<div class="section-head" id="hadithTitle">
+  <span class="sec-icon" aria-hidden="true">📜</span>
+  <div><h2 class="big">হাদিস · Hadith</h2>
+  <p class="sub">প্রতিদিনের জীবনের ছোট ছোট হাদিস, সূত্রসহ।</p></div>
+</div>
+<article class="dua hadith"><h3>নিয়তের উপর আমল</h3><p class="dmean2">“সব কাজ নিয়তের উপর নির্ভর করে, আর প্রত্যেক মানুষ তাই পাবে যা সে নিয়ত করেছে।”</p><p class="dmean2 en">Actions are but by intentions, and every person shall have only that which he intended.</p><p class="dsrc">Sahih al-Bukhari 1; Sahih Muslim 1907</p></article>
+<article class="dua hadith"><h3>পবিত্রতা ঈমানের অর্ধেক</h3><p class="dmean2">“পবিত্রতা ঈমানের অর্ধেক, আলহামদুলিল্লাহ মীযান পূর্ণ করে দেয়, সুবহানাল্লাহ ও আলহামদুলিল্লাহ আসমান-জমিনের মাঝখান পূর্ণ করে দেয়।”</p><p class="dmean2 en">Purity is half of faith, and Alhamdulillah fills the scale.</p><p class="dsrc">Sahih Muslim 223</p></article>
+<article class="dua hadith"><h3>ভাইয়ের জন্য ভালোবাসা</h3><p class="dmean2">“তোমাদের কেউ ততক্ষণ পূর্ণ ঈমানদার হতে পারবে না, যতক্ষণ না সে তার ভাইয়ের জন্য তাই পছন্দ করে যা নিজের জন্য পছন্দ করে।”</p><p class="dmean2 en">None of you truly believes until he loves for his brother what he loves for himself.</p><p class="dsrc">Sahih al-Bukhari 13; Sahih Muslim 45</p></article>
+<article class="dua hadith"><h3>সহজ করা, কঠিন না করা</h3><p class="dmean2">“সহজ করো, কঠিন করো না; সুসংবাদ দাও, মানুষকে দূরে সরিয়ে দিও না।”</p><p class="dmean2 en">Make things easy and do not make them difficult; give glad tidings and do not repel people.</p><p class="dsrc">Sahih al-Bukhari 69; Sahih Muslim 1734</p></article>
+
+<div class="section-head" id="rozaTitle">
+  <span class="sec-icon" aria-hidden="true">🌙</span>
+  <div><h2 class="big">রোযা · Fasting</h2>
+  <p class="sub" id="rozaLine">নফল রোযা ও রমজানের প্রস্তুতি।</p></div>
+</div>
+<div class="minigrid">
+  <a class="minicard" href="../ramadan-countdown/"><span>🌙</span><b>রমজান কাউন্টডাউন</b><small>রমজান আসতে কত দিন বাকি</small></a>
+  <a class="minicard" href="../ramadan-2027-calendar/"><span>📅</span><b>রমজান ক্যালেন্ডার</b><small>রমজানের গুরুত্বপূর্ণ তারিখ</small></a>
+  <a class="minicard" href="../ramadan-fasting-guide-for-beginners/"><span>✦</span><b>রোযার গাইড</b><small>নতুনদের জন্য সহজ করে</small></a>
+  <a class="minicard" href="../taraweeh-prayer-guide/"><span>🕌</span><b>তারাবির গাইড</b><small>তারাবি কীভাবে পড়তে হয়</small></a>
+</div>
+<p class="sub" style="margin-top:12px">প্রতি হিজরি মাসের ১৩, ১৪ ও ১৫ তারিখে রোযা রাখা সুন্নত (আইয়ামে বীয), আর সোম ও বৃহস্পতিবারের রোযাও নবী ﷺ রাখতেন।</p>
+
 <section class="prose">
 <h2>How to use this tasbih counter</h2>
 <ol>
@@ -388,7 +629,8 @@ body button.dcard[aria-pressed="true"]{border-color:var(--gold)!important;box-sh
 </div>
 
 <nav class="appnav" aria-label="Tasbih menu">
-  <a href="#dhikrSection"><span>☪</span>জিকির</a>
+  <a href="#dhikrSection"><span>☪</span>তসবি</a>
+  <a href="#prayerTitle"><span>🕌</span>নামাজ</a>
   <button class="appnav-btn" id="navCounter" type="button"><span>◉</span>কাউন্টার</button>
   <a href="#duaTitle"><span>🤲</span>দোয়া</a>
   <button class="appnav-btn" id="navShare" type="button"><span>↗</span>শেয়ার</button>
@@ -428,25 +670,30 @@ function drawPron(){
  b.setAttribute("aria-pressed",pronOn?"true":"false");
  b.textContent=pronOn?"🔊 উচ্চারণ চালু":"🔇 উচ্চারণ বন্ধ";
 }
-function stopPron(){try{if(window.speechSynthesis)window.speechSynthesis.cancel();}catch(e){}}
+var pronAudio=null;
+function stopPron(){
+ try{if(pronAudio){pronAudio.pause();pronAudio.currentTime=0;}}catch(e){}
+ try{if(window.speechSynthesis)window.speechSynthesis.cancel();}catch(e){}
+}
+function speakFallback(d){
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance)return;
+ var voices=[];try{voices=window.speechSynthesis.getVoices()||[];}catch(e){}
+ var ar=null;
+ voices.forEach(function(v){var l=(v.lang||"").toLowerCase();
+   if(l.indexOf("ar")===0&&(!ar||/google|microsoft|natural|neural|hoda|salma|amira|laila|zeina/i.test(v.name)))ar=v;});
+ if(!ar)return; /* no Arabic voice: silence is better than ugly mispronunciation */
+ var u=new SpeechSynthesisUtterance(d.ar);u.lang="ar-SA";u.voice=ar;u.rate=.82;u.pitch=.95;
+ window.speechSynthesis.speak(u);
+}
 function speakDhikr(d){
  if(!pronOn||!d)return;
- if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){msg("এই ফোনে উচ্চারণ শোনার ব্যবস্থা নেই।");return;}
  stopPron();
- var voices=[];
- try{voices=window.speechSynthesis.getVoices()||[];}catch(e){}
- var arVoice=null,bnVoice=null;
- voices.forEach(function(v){
-   var lang=(v.lang||"").toLowerCase();
-   if(!arVoice&&lang.indexOf("ar")===0)arVoice=v;
-   if(!bnVoice&&lang.indexOf("bn")===0)bnVoice=v;
- });
- var u;
- if(arVoice||!voices.length){u=new SpeechSynthesisUtterance(d.ar);u.lang="ar-SA";if(arVoice){try{u.voice=arVoice;}catch(e){}}}
- else if(bnVoice){u=new SpeechSynthesisUtterance(d.bn);u.lang="bn-BD";try{u.voice=bnVoice;}catch(e){}}
- else{u=new SpeechSynthesisUtterance(d.name);u.lang="en-US";}
- u.rate=.72;u.pitch=1;
- window.speechSynthesis.speak(u);
+ try{
+  pronAudio=new Audio("./audio/"+d.id+".mp3");
+  pronAudio.preload="auto";
+  var p=pronAudio.play();
+  if(p&&p.catch)p.catch(function(){speakFallback(d);});
+ }catch(e){speakFallback(d);}
 }
 drawPron();
 $("pronBtn").onclick=function(){
@@ -480,14 +727,15 @@ DHIKR.forEach(function(d,i){
  var b=document.createElement("button");b.type="button";b.className="dcard";b.dataset.id=d.id;
  b.setAttribute("aria-pressed",d.id===S.dhikr?"true":"false");
  b.setAttribute("aria-label",d.bn+" — কাউন্টার খুলুন");
- b.innerHTML='<span class="card-top"><span class="num"></span><span class="open">🔊 খুলুন ›</span></span><span class="symbol" aria-hidden="true"></span><span class="ar" lang="ar" dir="rtl"></span><span class="bn"></span><span class="en"></span><span class="mn"></span><span class="rc"></span>';
+ b.innerHTML='<span class="card-top"><span class="num"></span><span class="open">🔊</span></span><span class="symbol" aria-hidden="true"></span><span class="ar" lang="ar" dir="rtl"></span><span class="bn"></span><span class="en"></span><span class="mn"></span><span class="rc"></span>';
  b.querySelector(".num").textContent=BN_NUM[i]||String(i+1);
  b.querySelector(".symbol").textContent=SYMBOLS[i]||"☪";
  b.querySelector(".ar").textContent=d.ar;
- b.querySelector(".bn").textContent=d.bn;
+ var SHORT={"subhanallahil-azim":"সুবহানাল্লাহিল আজীম","la-hawla":"লা হাওলা ওয়ালা কুওয়াতা","hasbunallah":"হাসবুনাল্লাহ","durud":"দরুদ শরীফ","la-ilaha-illa-anta":"দোয়ায়ে ইউনুস (আ.)","raditu":"রাদীতু বিল্লাহ","subhanallahi-wa-bihamdihi":"সুবহানাল্লাহি ওয়া বিহামদিহি"};
+ b.querySelector(".bn").textContent=SHORT[d.id]||d.bn;
  b.querySelector(".en").textContent=d.name;
  b.querySelector(".mn").textContent=d.meanBn+" · "+d.mean;
- b.querySelector(".rc").textContent="পড়ুন: "+d.rec+" বার";
+ b.querySelector(".rc").textContent=/^[0-9]/.test(d.rec)?("পড়ুন: "+d.rec+" বার"):d.rec;
  b.onclick=function(){
    if(S.dhikr!==d.id){S.dhikr=d.id;S.count=0;S.rounds=0;S.target=d.target;}
    save();draw();msg("");
@@ -544,6 +792,152 @@ $("shareBtn").onclick=function(){
 $("navCounter").onclick=function(){openCounter(null);speakDhikr(cur());};
 $("navShare").onclick=function(){$("shareBtn").click();};
 save();draw();
+})();
+</script>
+
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id);};
+var BN="০১২৩৪৫৬৭৮৯";
+function bnNum(x){return String(x).replace(/[0-9]/g,function(c){return BN[+c];});}
+function fmt12(hm){
+ var p=hm.split(":"),h=+p[0],m=p[1],ap=h>=12?"PM":"AM";h=h%12||12;
+ return bnNum(h)+":"+bnNum(m)+" "+ap;
+}
+/* Hijri date */
+var hijriDay=null;
+try{
+ var parts=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).formatToParts(new Date());
+ var hd={},i;for(i=0;i<parts.length;i++)hd[parts[i].type]=parts[i].value;
+ hijriDay=parseInt(hd.day,10);
+ var months={Muharram:"মুহাররম",Safar:"সফর","Rabiʻ I":"রবিউল আউয়াল","Rabiʻ II":"রবিউস সানি","Jumada I":"জুমাদাল উলা","Jumada II":"জুমাদাস সানি",Rajab:"রজব","Shaʻban":"শাবান",Ramadan:"রমজান",Shawwal:"শাওয়াল","Dhuʻl-Qiʻdah":"জিলকদ","Dhuʻl-Hijjah":"জিলহজ"};
+ var mName=months[hd.month]||hd.month;
+ $("hijriDate").textContent=bnNum(hd.day)+" "+mName+" "+bnNum(hd.year)+" হি.";
+ if(hijriDay>=13&&hijriDay<=15)$("rozaLine").textContent="আজ হিজরি মাসের "+bnNum(hijriDay)+" তারিখ — আইয়ামে বীযের রোযার দিন।";
+}catch(e){$("hijriDate").textContent="হিজরি তারিখ পাওয়া যায়নি";}
+/* Location: saved, else Dhaka */
+var LOC_KEY="tb-tasbih-loc",loc={lat:23.8103,lon:90.4125,name:"ঢাকা, বাংলাদেশ (ডিফল্ট)"};
+try{var saved=JSON.parse(localStorage.getItem(LOC_KEY)||"null");if(saved&&saved.lat)loc=saved;}catch(e){}
+$("locWhere").textContent=loc.name;
+/* Qibla */
+var KAABA={lat:21.4225,lon:39.8262},qiblaBearing=0,heading=null;
+function rad(d){return d*Math.PI/180;}
+function calcQibla(){
+ var dLon=rad(KAABA.lon-loc.lon),lat1=rad(loc.lat),lat2=rad(KAABA.lat);
+ var y=Math.sin(dLon)*Math.cos(lat2);
+ var x=Math.cos(lat1)*Math.sin(lat2)-Math.sin(lat1)*Math.cos(lat2)*Math.cos(dLon);
+ qiblaBearing=(Math.atan2(y,x)*180/Math.PI+360)%360;
+ var R=6371,dLat=rad(KAABA.lat-loc.lat);
+ var a=Math.sin(dLat/2)*Math.sin(dLat/2)+Math.cos(lat1)*Math.cos(lat2)*Math.sin(dLon/2)*Math.sin(dLon/2);
+ var dist=Math.round(R*2*Math.atan2(Math.sqrt(a),Math.sqrt(1-a)));
+ $("qiblaDeg").textContent=bnNum(Math.round(qiblaBearing))+"°";
+ var qt=$("qiblaTop");if(qt)qt.textContent=bnNum(Math.round(qiblaBearing))+"°";
+ $("qiblaText").textContent="উত্তর দিক থেকে "+bnNum(Math.round(qiblaBearing))+"° অভিমুখে কিবলা ("+loc.name.replace(" (ডিফল্ট)","")+" থেকে)।";
+ $("qiblaDist").textContent="কাবা শরীফের দূরত্ব প্রায় "+bnNum(dist.toLocaleString("en-US"))+" কিলোমিটার।";
+ drawArrow();
+}
+function drawArrow(){
+ var rot=heading===null?qiblaBearing:qiblaBearing-heading;
+ /* ➤ points right (east) at 0deg, so subtract 90 to make 0 = north */
+ $("qiblaArrow").style.transform="rotate("+(rot-90)+"deg)";
+}
+calcQibla();
+function onOrient(e){
+ var h=null;
+ if(typeof e.webkitCompassHeading==="number")h=e.webkitCompassHeading;
+ else if(e.absolute&&typeof e.alpha==="number")h=360-e.alpha;
+ if(h!==null&&!isNaN(h)){heading=h;drawArrow();}
+}
+$("compassBtn").onclick=function(){
+ var start=function(){
+   window.addEventListener("deviceorientationabsolute",onOrient,true);
+   window.addEventListener("deviceorientation",onOrient,true);
+   $("compassBtn").textContent="🧭 কম্পাস চালু — ফোন ঘোরান";
+ };
+ if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==="function"){
+   DeviceOrientationEvent.requestPermission().then(function(r){if(r==="granted")start();}).catch(function(){});
+ }else start();
+};
+/* Prayer times via Aladhan (Karachi method, Hanafi Asr) */
+var NAMES={Fajr:"ফজর",Dhuhr:"যোহর",Asr:"আসর",Maghrib:"মাগরিব",Isha:"ইশা"};
+function loadPrayer(){
+ var ts=Math.floor(Date.now()/1000);
+ var url="https://api.aladhan.com/v1/timings/"+ts+"?latitude="+loc.lat+"&longitude="+loc.lon+"&method=1&school=1";
+ fetch(url).then(function(r){return r.json();}).then(function(j){
+  var t=j.data.timings,now=new Date(),next=null,nextAt=null;
+  Object.keys(NAMES).forEach(function(k){
+   var hm=t[k].slice(0,5),cell=document.querySelector('.pray[data-p="'+k+'"]');
+   if(cell){cell.querySelector("b").textContent=fmt12(hm);cell.classList.remove("next");}
+   var p=hm.split(":"),at=new Date(now);at.setHours(+p[0],+p[1],0,0);
+   if(at>now&&(!nextAt||at<nextAt)){next=k;nextAt=at;}
+  });
+  if(!next){next="Fajr";var p=t.Fajr.slice(0,5).split(":");nextAt=new Date(now);nextAt.setDate(nextAt.getDate()+1);nextAt.setHours(+p[0],+p[1],0,0);}
+  var cell=document.querySelector('.pray[data-p="'+next+'"]');if(cell)cell.classList.add("next");
+  var mins=Math.round((nextAt-now)/60000),hh=Math.floor(mins/60),mm=mins%60;
+  var left=hh>0?bnNum(hh)+" ঘণ্টা "+bnNum(mm)+" মিনিট":bnNum(mm)+" মিনিট";
+  $("nextPrayerLine").textContent="পরের নামাজ: "+NAMES[next]+" — "+fmt12(t[next].slice(0,5))+" (আর "+left+" বাকি)";
+  $("nextPrayerTop").textContent=NAMES[next]+" "+fmt12(t[next].slice(0,5));
+  if(t.Imsak)$("sehriTime").textContent=fmt12(t.Imsak.slice(0,5));
+  if(t.Maghrib)$("iftarTime").textContent=fmt12(t.Maghrib.slice(0,5));
+  try{$("prayerDateLine").textContent=new Intl.DateTimeFormat("bn-BD",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(now)+" · "+loc.name.replace(" (ডিফল্ট)","");}catch(e){}
+ }).catch(function(){
+  $("nextPrayerLine").textContent="নামাজের সময় আনতে ইন্টারনেট লাগবে — আবার চেষ্টা করুন।";
+  $("nextPrayerTop").textContent="ইন্টারনেট লাগবে";
+ });
+}
+loadPrayer();
+$("locBtn").onclick=function(){
+ if(!navigator.geolocation){$("locWhere").textContent="এই ফোনে অবস্থান পাওয়া যায় না";return;}
+ $("locWhere").textContent="অবস্থান খুঁজছি…";
+ navigator.geolocation.getCurrentPosition(function(pos){
+  loc={lat:+pos.coords.latitude.toFixed(4),lon:+pos.coords.longitude.toFixed(4),name:"আপনার অবস্থান"};
+  try{localStorage.setItem(LOC_KEY,JSON.stringify(loc));}catch(e){}
+  $("locWhere").textContent=loc.name;
+  calcQibla();loadPrayer();
+ },function(){$("locWhere").textContent="অবস্থান পাওয়া যায়নি — ঢাকার সময়ই দেখাচ্ছে";},{timeout:10000});
+};
+
+/* Gregorian date line */
+try{$("gregDate").textContent=new Intl.DateTimeFormat("bn-BD",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(new Date());}catch(e){}
+/* Hijri month calendar */
+(function(){
+ try{
+  var fmt=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"numeric",year:"numeric"});
+  function hp(d){var o={},ps=fmt.formatToParts(d);for(var i=0;i<ps.length;i++)o[ps[i].type]=parseInt(ps[i].value,10);return o;}
+  var now=new Date(),cur=hp(now),start=new Date(now);
+  start.setDate(start.getDate()-(cur.day-1));
+  var mNames=["মুহাররম","সফর","রবিউল আউয়াল","রবিউস সানি","জুমাদাল উলা","জুমাদাস সানি","রজব","শাবান","রমজান","শাওয়াল","জিলকদ","জিলহজ"];
+  $("hijriCalTitle").textContent=mNames[cur.month-1]+" "+bnNum(cur.year)+" হি.";
+  var html="",wd=["রবি","সোম","মঙ্গল","বুধ","বৃহঃ","শুক্র","শনি"],i;
+  for(i=0;i<7;i++)html+='<div class="wd">'+wd[i]+'</div>';
+  for(i=0;i<start.getDay();i++)html+='<div class="d blank"></div>';
+  for(i=0;i<31;i++){
+   var d=new Date(start);d.setDate(start.getDate()+i);
+   var h=hp(d);
+   if(h.month!==cur.month)break;
+   var cls="d"+(h.day>=13&&h.day<=15?" beez":"")+(h.day===cur.day?" today":"");
+   html+='<div class="'+cls+'">'+bnNum(h.day)+'</div>';
+  }
+  $("hijriCal").innerHTML=html;
+ }catch(e){}
+})();
+/* Seba share */
+var ss=$("sebaShare");
+if(ss)ss.onclick=function(ev){
+ ev.preventDefault();
+ var data={title:"তসবি · Online Tasbih Counter",text:"ফ্রি তসবি অ্যাপ — জিকির, নামাজের সময়, কিবলা, হিজরি ক্যালেন্ডার:",url:location.href};
+ if(navigator.share)navigator.share(data).catch(function(){});
+ else if(navigator.clipboard)navigator.clipboard.writeText(location.href);
+};
+/* Amal tracker */
+var AMAL_KEY="tb-tasbih-amal",today=new Date().toISOString().slice(0,10),amal={};
+try{amal=JSON.parse(localStorage.getItem(AMAL_KEY)||"{}");}catch(e){}
+if(amal.day!==today)amal={day:today};
+document.querySelectorAll("[data-amal]").forEach(function(box){
+ box.checked=!!amal[box.dataset.amal];
+ box.onchange=function(){amal[box.dataset.amal]=box.checked;try{localStorage.setItem(AMAL_KEY,JSON.stringify(amal));}catch(e){}};
+});
 })();
 </script>
 <script src="../ads-config.js"></script>

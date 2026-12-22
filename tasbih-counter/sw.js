@@ -1,14 +1,26 @@
 /* Tasbih app service worker — scope /tasbih-counter/ only.
    Page: network-first (fresh content + ads), cache fallback for offline.
    Never caches cross-origin requests or ads-config.js. */
-var VERSION = 'tasbih-v1';
+var VERSION = 'tasbih-v2';
 var CORE = [
   '/tasbih-counter/',
   '/tasbih-counter/manifest.webmanifest',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
   '/icons/maskable-512.png',
-  '/icons/apple-touch-icon.png'
+  '/icons/apple-touch-icon.png',
+  '/tasbih-counter/audio/subhanallah.mp3',
+  '/tasbih-counter/audio/alhamdulillah.mp3',
+  '/tasbih-counter/audio/allahu-akbar.mp3',
+  '/tasbih-counter/audio/astaghfirullah.mp3',
+  '/tasbih-counter/audio/la-ilaha-illallah.mp3',
+  '/tasbih-counter/audio/subhanallahi-wa-bihamdihi.mp3',
+  '/tasbih-counter/audio/subhanallahil-azim.mp3',
+  '/tasbih-counter/audio/la-hawla.mp3',
+  '/tasbih-counter/audio/hasbunallah.mp3',
+  '/tasbih-counter/audio/durud.mp3',
+  '/tasbih-counter/audio/la-ilaha-illa-anta.mp3',
+  '/tasbih-counter/audio/raditu.mp3'
 ];
 self.addEventListener('install', function (e) {
   e.waitUntil(
