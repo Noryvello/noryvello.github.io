@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discount Calculator — Sale Price, You Save & Stacked Discounts | Noryvello</title>
+<meta name="description" content="Free discount calculator: enter the original price and discount percent to get the sale price and amount saved, with support for a second stacked discount and tax.">
+<link rel="canonical" href="https://noryvello.github.io/discount-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Discount Calculator — Sale Price, You Save & Stacked Discounts">
+<meta property="og:description" content="Free discount calculator: enter the original price and discount percent to get the sale price and amount saved, with support for a second stacked discount and tax.">
+<meta property="og:url" content="https://noryvello.github.io/discount-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px;margin-right:8px}.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}.chk{display:inline-block;margin:8px 14px 0 0;font-weight:600}.chk input{width:auto}.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}code{background:#eef2ff;padding:1px 5px;border-radius:5px}@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate a discount?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the original price by the discount percentage and divide by 100 to get the amount saved, then subtract it from the price. 25% off 120 saves 30, so you pay 90."}}, {"@type": "Question", "name": "Is 25% off plus an extra 10% off equal to 35% off?", "acceptedAnswer": {"@type": "Answer", "text": "No. The second discount applies to the already-reduced price: 120 \u2192 90 \u2192 81, which is 32.5% off in total, not 35%."}}, {"@type": "Question", "name": "How do I find the discount percent from two prices?", "acceptedAnswer": {"@type": "Answer", "text": "Subtract the sale price from the original, divide by the original, and multiply by 100. From 120 to 81 is a 32.5% discount."}}, {"@type": "Question", "name": "Should tax be added before or after the discount?", "acceptedAnswer": {"@type": "Answer", "text": "In most places tax is charged on the discounted price you actually pay. The calculator adds tax last, matching a typical receipt."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Discount Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Enter the original price and the discount percentage to see the sale price and exactly how much you save. You can also stack a second discount (like an extra coupon) and add tax, so the final figure matches what you will actually pay.</div>
+<div class="calc">
+<label for="price">Original price</label><input id="price" type="number" step="any" min="0" placeholder="e.g. 120">
+<label for="d1">Discount (%)</label><input id="d1" type="number" step="any" min="0" max="100" placeholder="e.g. 25">
+<label for="d2">Extra stacked discount (%) — optional</label><input id="d2" type="number" step="any" min="0" max="100" placeholder="e.g. 10">
+<label for="tax">Tax on final price (%) — optional</label><input id="tax" type="number" step="any" min="0" placeholder="e.g. 8">
+<button type="button" onclick="calcDisc()">Calculate sale price</button>
+<div class="out" id="out"></div><div class="steps" id="steps"></div>
+</div>
+<h2>How a discount is worked out</h2>
+<p>A discount of 25% on 120 removes 120 × 25 ÷ 100 = 30, leaving a sale price of 90. The quick way to think about it: you pay 75% of the price, and 120 × 0.75 = 90. Every discount works the same way — the percentage you pay is simply 100 minus the percentage off.</p>
+<h2>Stacked discounts do not add up</h2>
+<p>This is the oldest trick in retail. "25% off, plus an extra 10% off at checkout" is not 35% off. The first discount takes 120 down to 90; the second takes 10% of 90, which is 9, leaving 81. Total saved is 39, an effective discount of 32.5%, not 35%. Each extra percentage applies to an already-reduced price, so stacked offers always deliver less than their headline sum. Enter both percentages above and the calculator shows the true effective discount.</p>
+<h2>Worked example</h2>
+<p>A jacket listed at 120 with 25% off, an extra 10% coupon, and 8% tax: after the first discount, 90. After the coupon, 81. Tax adds 81 × 8 ÷ 100 = 6.48, so you pay 87.48 at the till. Compared with the 120 ticket price you saved 39 before tax — worth knowing before the "sale ends tonight" pressure talks you into something you did not need.</p>
+<h2>Spotting a fake discount</h2>
+<ul>
+<li><strong>Inflated "was" prices</strong> — some shops raise the ticket price before a sale so the percentage looks heroic. Check the price history or compare the same item elsewhere.</li>
+<li><strong>"Up to 70% off"</strong> — usually means one rail at 70% and everything else at 10%. Judge the item in your hand, not the banner.</li>
+<li><strong>Buy-one-get-one</strong> — BOGO free is 50% off only if you genuinely need two and both cost the same; otherwise it is a way to sell you a second item.</li>
+<li><strong>Discount versus need</strong> — saving 40% on something you would not buy at full price is still spending 60%.</li>
+</ul>
+<h2>Reverse check: what discount did I actually get?</h2>
+<p>If you know the original and sale prices, the discount percent is (original − sale) ÷ original × 100. An item cut from 120 to 81 was discounted by 39 ÷ 120 × 100 = 32.5%. Our percentage calculator handles that mode too, and it is the fastest way to test whether a shop's claimed percentage is honest.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How do I calculate a discount?</h3><p>Multiply the original price by the discount percentage and divide by 100 to get the amount saved, then subtract it from the price. 25% off 120 saves 30, so you pay 90.</p><h3>Is 25% off plus an extra 10% off equal to 35% off?</h3><p>No. The second discount applies to the already-reduced price: 120 → 90 → 81, which is 32.5% off in total, not 35%.</p><h3>How do I find the discount percent from two prices?</h3><p>Subtract the sale price from the original, divide by the original, and multiply by 100. From 120 to 81 is a 32.5% discount.</p><h3>Should tax be added before or after the discount?</h3><p>In most places tax is charged on the discounted price you actually pay. The calculator adds tax last, matching a typical receipt.</p></div>
+<p class="links"><strong>Related tools:</strong> <a href="../percentage-calculator/">Percentage Calculator</a> · <a href="../sales-tax-calculator/">Sales Tax Calculator</a> · <a href="../tip-calculator/">Tip Calculator</a></p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function calcDisc(){var p=parseFloat(document.getElementById('price').value),d1=parseFloat(document.getElementById('d1').value)||0,d2=parseFloat(document.getElementById('d2').value)||0,tax=parseFloat(document.getElementById('tax').value)||0;var out=document.getElementById('out'),st=document.getElementById('steps');if(!(p>=0)||isNaN(p)){out.textContent='Enter the original price.';st.textContent='';return;}function m(n){return n.toFixed(2);}var after1=p*(1-d1/100),after2=after1*(1-d2/100),total=after2*(1+tax/100);var eff=p>0?(p-after2)/p*100:0;out.textContent='You pay '+m(total)+(tax?' (including tax)':'')+'.';st.textContent='After '+d1+'% off: '+m(after1)+(d2?'\nAfter extra '+d2+'% off: '+m(after2):'')+(tax?'\nTax '+tax+'%: +'+m(total-after2):'')+'\nYou save '+m(p-after2)+' before tax — an effective discount of '+eff.toFixed(1)+'%.';}
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

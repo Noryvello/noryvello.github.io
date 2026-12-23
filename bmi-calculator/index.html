@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMI Calculator — Body Mass Index for Adults (Metric & Imperial) | Noryvello</title>
+<meta name="description" content="Free BMI calculator: enter height and weight in metric or imperial units to get your body mass index, weight category and healthy weight range for your height.">
+<link rel="canonical" href="https://noryvello.github.io/bmi-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="BMI Calculator — Body Mass Index for Adults (Metric & Imperial)">
+<meta property="og:description" content="Free BMI calculator: enter height and weight in metric or imperial units to get your body mass index, weight category and healthy weight range for your height.">
+<meta property="og:url" content="https://noryvello.github.io/bmi-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px;margin-right:8px}.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}.chk{display:inline-block;margin:8px 14px 0 0;font-weight:600}.chk input{width:auto}.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}code{background:#eef2ff;padding:1px 5px;border-radius:5px}@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is BMI calculated?", "acceptedAnswer": {"@type": "Answer", "text": "BMI equals weight in kilograms divided by height in metres squared. In imperial units the same formula is 703 \u00d7 weight in pounds \u00f7 height in inches squared. The calculator handles both."}}, {"@type": "Question", "name": "What is a healthy BMI?", "acceptedAnswer": {"@type": "Answer", "text": "For most adults, 18.5 to 24.9. Some guidelines use 18.5 to 22.9 as the healthy band for South and East Asian populations because health risk rises at lower values."}}, {"@type": "Question", "name": "Is BMI accurate for muscular people?", "acceptedAnswer": {"@type": "Answer", "text": "Not very \u2014 muscle is denser than fat, so athletes and bodybuilders often score as overweight despite low body fat. Waist size and body-fat percentage give a fairer picture for them."}}, {"@type": "Question", "name": "Does BMI apply to children?", "acceptedAnswer": {"@type": "Answer", "text": "No. Children and teenagers are assessed with age- and sex-specific BMI percentiles, not the adult cut-offs used here."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>BMI Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Body mass index (BMI) is weight in kilograms divided by height in metres squared. Enter your height and weight below — metric or imperial — to get your BMI, the standard adult category it falls in, and the healthy weight range for your height.</div>
+<div class="calc">
+<label for="unit">Units</label><select id="unit" onchange="toggleU()"><option value="m">Metric (cm, kg)</option><option value="i">Imperial (inches, lb)</option></select>
+<label for="h" id="hl">Height (cm)</label><input id="h" type="number" step="0.1" placeholder="e.g. 170">
+<label for="w" id="wl">Weight (kg)</label><input id="w" type="number" step="0.1" placeholder="e.g. 68">
+<button type="button" onclick="calcBmi()">Calculate BMI</button>
+<div class="out" id="out"></div><div class="steps" id="steps"></div>
+</div>
+<h2>What BMI is — and what it is not</h2>
+<p>BMI is a screening number, not a diagnosis. It was designed for comparing populations, and it works reasonably well for most adults who are not highly muscular, pregnant, elderly with muscle loss, or still growing. It cannot tell muscle from fat, and it says nothing about where fat is stored — waist size often matters more for heart and diabetes risk than BMI alone. Use it as a first signal, then look at the fuller picture: waist circumference, blood pressure, blood sugar, fitness and how your clothes fit.</p>
+<h2>The standard adult categories</h2>
+<ul>
+<li><strong>Below 18.5</strong> — underweight. Persistent underweight can mean nutrient deficiency or an underlying illness; unexplained weight loss deserves a doctor visit.</li>
+<li><strong>18.5 to 24.9</strong> — healthy range for most adults.</li>
+<li><strong>25.0 to 29.9</strong> — overweight. Risk rises gradually through this band, especially with a large waist.</li>
+<li><strong>30.0 and above</strong> — obesity range, where the risk of type 2 diabetes, heart disease and joint problems climbs more steeply.</li>
+</ul>
+<p>Some guidelines use lower cut-offs for South and East Asian populations — overweight from 23 and obesity from 27.5 — because metabolic risk appears at lower BMI values. If that applies to you, judge your result against those thresholds instead.</p>
+<h2>Worked example</h2>
+<p>A person who is 170 cm tall and weighs 68 kg: height in metres is 1.70, squared is 2.89, and 68 ÷ 2.89 = 23.5. That sits inside the healthy range. The healthy weight band for 170 cm runs from about 53.5 kg (BMI 18.5) to about 72 kg (BMI 24.9) — the calculator shows this range for your own height so you can see how far you are from either edge, which is usually more useful than the single number.</p>
+<h2>How to measure properly</h2>
+<ul>
+<li>Weigh yourself in the morning, after the bathroom, before eating, in light clothing.</li>
+<li>Measure height barefoot, heels against a wall, looking straight ahead.</li>
+<li>Track the trend over weeks rather than reacting to daily swings of a kilogram or more, which are mostly water.</li>
+<li>Pair BMI with a waist measurement: for most adults, a waist over half your height is a warning sign worth acting on.</li>
+</ul>
+<div class="warn"><strong>Note:</strong> BMI does not apply the same way to children and teenagers, whose healthy range changes with age and sex, or during pregnancy. This page is general information, not medical advice — for a personal assessment, talk to a doctor.</div>
+<h2>If your BMI is outside the healthy range</h2>
+<p>Small, steady changes beat crash efforts. A daily 30-minute brisk walk, cutting sugary drinks, sleeping enough and adding protein and fibre at meals move weight in the right direction for most people, in either direction. Aim for gradual change — roughly 0.25 to 0.5 kg a week — and recheck monthly, not daily. If weight changes without you trying, or BMI is far outside the range, get checked rather than guessing.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How is BMI calculated?</h3><p>BMI equals weight in kilograms divided by height in metres squared. In imperial units the same formula is 703 × weight in pounds ÷ height in inches squared. The calculator handles both.</p><h3>What is a healthy BMI?</h3><p>For most adults, 18.5 to 24.9. Some guidelines use 18.5 to 22.9 as the healthy band for South and East Asian populations because health risk rises at lower values.</p><h3>Is BMI accurate for muscular people?</h3><p>Not very — muscle is denser than fat, so athletes and bodybuilders often score as overweight despite low body fat. Waist size and body-fat percentage give a fairer picture for them.</p><h3>Does BMI apply to children?</h3><p>No. Children and teenagers are assessed with age- and sex-specific BMI percentiles, not the adult cut-offs used here.</p></div>
+<p class="links"><strong>Related tools:</strong> <a href="../sleep-calculator/">Sleep Calculator</a> · <a href="../running-pace-calculator/">Running Pace Calculator</a> · <a href="../age-calculator/">Age Calculator</a></p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function toggleU(){var i=document.getElementById('unit').value==='i';document.getElementById('hl').textContent=i?'Height (inches)':'Height (cm)';document.getElementById('wl').textContent=i?'Weight (lb)':'Weight (kg)';}
+function calcBmi(){var h=parseFloat(document.getElementById('h').value),w=parseFloat(document.getElementById('w').value),imp=document.getElementById('unit').value==='i';var out=document.getElementById('out'),st=document.getElementById('steps');if(!(h>0)||!(w>0)){out.textContent='Enter a valid height and weight.';st.textContent='';return;}var hm=imp?h*0.0254:h/100,kg=imp?w*0.453592:w;var bmi=kg/(hm*hm);var cat=bmi<18.5?'Underweight':bmi<25?'Healthy range':bmi<30?'Overweight':'Obesity range';var lo=18.5*hm*hm,hi=24.9*hm*hm;function fmt(kgv){return imp?(kgv/0.453592).toFixed(1)+' lb':kgv.toFixed(1)+' kg';}out.textContent='Your BMI is '+bmi.toFixed(1)+' — '+cat+'.';st.textContent='Healthy weight range for your height: '+fmt(lo)+' to '+fmt(hi)+'.\nBMI is a screening guide, not a diagnosis.';}
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

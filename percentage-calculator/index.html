@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Percentage Calculator — Percent Of, Increase, Decrease & Difference | Noryvello</title>
+<meta name="description" content="Free percentage calculator with four modes: what percent of a number, what percent one number is of another, percentage increase or decrease, and percentage difference.">
+<link rel="canonical" href="https://noryvello.github.io/percentage-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Percentage Calculator — Percent Of, Increase, Decrease & Difference">
+<meta property="og:description" content="Free percentage calculator with four modes: what percent of a number, what percent one number is of another, percentage increase or decrease, and percentage difference.">
+<meta property="og:url" content="https://noryvello.github.io/percentage-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px;margin-right:8px}.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}.chk{display:inline-block;margin:8px 14px 0 0;font-weight:600}.chk input{width:auto}.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}code{background:#eef2ff;padding:1px 5px;border-radius:5px}@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate a percentage of a number?", "acceptedAnswer": {"@type": "Answer", "text": "Multiply the number by the percentage and divide by 100. For example, 15% of 240 = 240 \u00d7 15 \u00f7 100 = 36."}}, {"@type": "Question", "name": "How do I work out percentage increase?", "acceptedAnswer": {"@type": "Answer", "text": "Subtract the starting value from the new value, divide by the starting value, and multiply by 100. From 80 to 100 is (20 \u00f7 80) \u00d7 100 = 25% increase."}}, {"@type": "Question", "name": "What is the difference between percentage change and percentage difference?", "acceptedAnswer": {"@type": "Answer", "text": "Percentage change treats one value as the starting point. Percentage difference treats both equally and divides by their average, so it gives the same result whichever order you enter the numbers."}}, {"@type": "Question", "name": "Why does a 10% rise then a 10% fall not cancel out?", "acceptedAnswer": {"@type": "Answer", "text": "Because the base changes. 100 rises 10% to 110; a 10% fall from 110 removes 11, leaving 99 \u2014 one less than you started with."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Percentage Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Percentages answer four everyday questions: what is X% of a number, one number is what percent of another, how much something rose or fell in percent, and the percentage difference between two values. Pick a mode below — each shows the working, not just the answer.</div>
+<div class="calc">
+<label for="mode">What do you want to calculate?</label><select id="mode" onchange="labels()">
+<option value="of">What is X% of Y?</option><option value="is">X is what percent of Y?</option>
+<option value="change">Percentage increase / decrease from X to Y</option><option value="diff">Percentage difference between X and Y</option></select>
+<label for="a" id="la">Percent (%)</label><input id="a" type="number" step="any" placeholder="e.g. 15">
+<label for="b" id="lb">Of number</label><input id="b" type="number" step="any" placeholder="e.g. 240">
+<button type="button" onclick="calcPct()">Calculate</button>
+<div class="out" id="out"></div><div class="steps" id="steps"></div>
+</div>
+<h2>The four percentage questions, explained</h2>
+<p><strong>What is X% of Y?</strong> Multiply Y by X and divide by 100. Fifteen percent of 240 is 240 × 15 ÷ 100 = 36. This is the mode for tips, tax amounts, discounts and "how much is the deposit".</p>
+<p><strong>X is what percent of Y?</strong> Divide X by Y and multiply by 100. If you scored 42 out of 60, that is 42 ÷ 60 × 100 = 70%. Use it for exam marks, completion rates and budget shares.</p>
+<p><strong>Percentage increase or decrease.</strong> Take the change, divide by the starting value, multiply by 100. A price rising from 80 to 100 rose by 20, and 20 ÷ 80 × 100 = 25% — not 20%. The starting value is always the base, which is exactly where most people slip.</p>
+<p><strong>Percentage difference</strong> is different again: it compares two values without treating either as the start, so it divides by their average. Between 80 and 100 the difference is 20, the average is 90, and 20 ÷ 90 × 100 ≈ 22.2%. Scientists use this when comparing two measurements of the same thing.</p>
+<h2>Percentage points versus percent</h2>
+<p>If an interest rate moves from 4% to 5%, it rose by one <em>percentage point</em>, but by 25 <em>percent</em> relative to where it started. News reports mix these up constantly, and the confusion is often deliberate in advertising. Whenever someone quotes a percentage change, ask: percent of what, and compared with when?</p>
+<h2>Quick mental shortcuts</h2>
+<ul>
+<li><strong>10%</strong> — move the decimal point one place left. 10% of 240 is 24.</li>
+<li><strong>5%</strong> — half of 10%. 5% of 240 is 12.</li>
+<li><strong>15%</strong> — 10% + 5% = 24 + 12 = 36.</li>
+<li><strong>1%</strong> — divide by 100; any other percent is a multiple of that.</li>
+<li><strong>Swap trick</strong> — X% of Y equals Y% of X. 8% of 50 is the same as 50% of 8, which is obviously 4.</li>
+</ul>
+<h2>Where percentages mislead</h2>
+<p>A "50% extra free" pack and a "33% off" offer can be the same deal dressed differently. A salary rising 10% then falling 10% does not return to the start — 100 becomes 110, then 99. And a risk that "doubles" may move from 0.1% to 0.2%, which is still tiny. Percentages are honest only when the base is stated; this calculator always shows its working so you can see the base for yourself.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How do I calculate a percentage of a number?</h3><p>Multiply the number by the percentage and divide by 100. For example, 15% of 240 = 240 × 15 ÷ 100 = 36.</p><h3>How do I work out percentage increase?</h3><p>Subtract the starting value from the new value, divide by the starting value, and multiply by 100. From 80 to 100 is (20 ÷ 80) × 100 = 25% increase.</p><h3>What is the difference between percentage change and percentage difference?</h3><p>Percentage change treats one value as the starting point. Percentage difference treats both equally and divides by their average, so it gives the same result whichever order you enter the numbers.</p><h3>Why does a 10% rise then a 10% fall not cancel out?</h3><p>Because the base changes. 100 rises 10% to 110; a 10% fall from 110 removes 11, leaving 99 — one less than you started with.</p></div>
+<p class="links"><strong>Related tools:</strong> <a href="../discount-calculator/">Discount Calculator</a> · <a href="../sales-tax-calculator/">Sales Tax Calculator</a> · <a href="../gpa-calculator/">GPA Calculator</a></p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function labels(){var m=document.getElementById('mode').value;var L={of:['Percent (%)','Of number'],is:['Number (X)','Out of (Y)'],change:['Starting value (X)','New value (Y)'],diff:['First value (X)','Second value (Y)']}[m];document.getElementById('la').textContent=L[0];document.getElementById('lb').textContent=L[1];}
+function calcPct(){var m=document.getElementById('mode').value,a=parseFloat(document.getElementById('a').value),b=parseFloat(document.getElementById('b').value);var out=document.getElementById('out'),st=document.getElementById('steps');if(isNaN(a)||isNaN(b)){out.textContent='Enter both numbers.';st.textContent='';return;}function f(n){return Math.round(n*10000)/10000;}if(m==='of'){out.textContent=f(a)+'% of '+f(b)+' is '+f(b*a/100)+'.';st.textContent='Working: '+f(b)+' × '+f(a)+' ÷ 100 = '+f(b*a/100)+'.';}else if(m==='is'){if(b===0){out.textContent='The second number cannot be zero.';return;}out.textContent=f(a)+' is '+f(a/b*100)+'% of '+f(b)+'.';st.textContent='Working: '+f(a)+' ÷ '+f(b)+' × 100 = '+f(a/b*100)+'%.';}else if(m==='change'){if(a===0){out.textContent='The starting value cannot be zero.';return;}var c=(b-a)/Math.abs(a)*100;out.textContent=(c>=0?'Increase':'Decrease')+' of '+f(Math.abs(c))+'% (from '+f(a)+' to '+f(b)+').';st.textContent='Working: ('+f(b)+' − '+f(a)+') ÷ '+f(a)+' × 100 = '+f(c)+'%.';}else{var avg=(a+b)/2;if(avg===0){out.textContent='The average of the two values is zero.';return;}var d=Math.abs(a-b)/Math.abs(avg)*100;out.textContent='Percentage difference: '+f(d)+'%.';st.textContent='Working: |'+f(a)+' − '+f(b)+'| ÷ average '+f(avg)+' × 100 = '+f(d)+'%.';}}
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

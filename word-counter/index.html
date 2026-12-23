@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Counter — Words, Characters, Sentences & Reading Time | Noryvello</title>
+<meta name="description" content="Free online word counter: paste text to count words, characters with and without spaces, sentences, paragraphs and estimated reading and speaking time. Nothing is uploaded.">
+<link rel="canonical" href="https://noryvello.github.io/word-counter/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Word Counter — Words, Characters, Sentences & Reading Time">
+<meta property="og:description" content="Free online word counter: paste text to count words, characters with and without spaces, sentences, paragraphs and estimated reading and speaking time. Nothing is uploaded.">
+<meta property="og:url" content="https://noryvello.github.io/word-counter/">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px;margin-right:8px}.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}.chk{display:inline-block;margin:8px 14px 0 0;font-weight:600}.chk input{width:auto}.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}code{background:#eef2ff;padding:1px 5px;border-radius:5px}@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How are words counted here?", "acceptedAnswer": {"@type": "Answer", "text": "Words are groups of characters separated by spaces or line breaks, the same method word processors use. Hyphenated words count as one word."}}, {"@type": "Question", "name": "What reading speed is assumed?", "acceptedAnswer": {"@type": "Answer", "text": "About 200 words per minute for silent reading and 130 words per minute for speaking aloud, which are typical adult averages."}}, {"@type": "Question", "name": "Is my text uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The counter runs entirely in your browser; your text never leaves the page."}}, {"@type": "Question", "name": "What is the difference between characters with and without spaces?", "acceptedAnswer": {"@type": "Answer", "text": "Character limits on forms and social posts usually include spaces. Translation and some academic counts exclude them, so both figures are shown."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Word Counter</h1>
+<div class="answer"><strong>Short answer:</strong> Paste or type your text below to count words, characters (with and without spaces), sentences and paragraphs, plus estimated reading time and speaking time. Everything is counted instantly in your browser — your text never leaves this page.</div>
+<div class="calc">
+<label for="txt">Your text</label><textarea id="txt" rows="9" placeholder="Paste or type your text here..." oninput="countWords()"></textarea>
+<div class="out" id="out">0 words</div><div class="steps" id="steps"></div>
+</div>
+<h2>Why word counts matter</h2>
+<p>Almost every piece of writing has a length rule attached. Essays and assignments carry word limits where going over can cost marks. Job applications cap cover letters. Social posts, ad copy, meta descriptions and abstracts all have character limits. A word counter that also shows characters, sentences and reading time lets you trim with intent instead of guessing — you can see whether a text is too long because of a few bloated sentences or because the whole piece needs restructuring.</p>
+<h2>How the counting works</h2>
+<p>Words are counted as groups of characters separated by spaces or line breaks, which matches how word processors count. Characters are shown two ways: with spaces (the measure most character limits use) and without spaces (useful for translation quotes and some academic rules). Sentences are counted by their ending punctuation — full stops, question marks and exclamation marks — and paragraphs by blank lines. Reading time assumes an average adult reading speed of about 200 words per minute; speaking time assumes about 130 words per minute, the pace of a clear presentation.</p>
+<h2>Typical length targets</h2>
+<ul>
+<li><strong>Meta description</strong> — about 150–160 characters, or search engines truncate it.</li>
+<li><strong>Cover letter</strong> — 250–400 words; recruiters skim, so shorter usually wins.</li>
+<li><strong>Blog post</strong> — 800–1,500 words covers most topics thoroughly without padding.</li>
+<li><strong>Five-minute speech</strong> — roughly 650 words at a natural speaking pace.</li>
+<li><strong>Essay</strong> — follow the brief; a ±10% tolerance is common but never assume it.</li>
+</ul>
+<h2>Cutting words without cutting meaning</h2>
+<ul>
+<li>Delete filler openers: "in order to" becomes "to", "due to the fact that" becomes "because".</li>
+<li>Turn passive constructions active where you can — they are usually shorter and clearer.</li>
+<li>One idea per sentence. If a sentence needs two commas and a semicolon, it is probably two sentences.</li>
+<li>Cut adjectives before nouns: strong nouns rarely need decoration.</li>
+<li>Read the text aloud. Anywhere you run out of breath, a reader runs out of patience.</li>
+</ul>
+<p class="note">Privacy: counting happens entirely on your device. Nothing you paste is uploaded, stored or shared, so it is safe for drafts, essays and work documents.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How are words counted here?</h3><p>Words are groups of characters separated by spaces or line breaks, the same method word processors use. Hyphenated words count as one word.</p><h3>What reading speed is assumed?</h3><p>About 200 words per minute for silent reading and 130 words per minute for speaking aloud, which are typical adult averages.</p><h3>Is my text uploaded anywhere?</h3><p>No. The counter runs entirely in your browser; your text never leaves the page.</p><h3>What is the difference between characters with and without spaces?</h3><p>Character limits on forms and social posts usually include spaces. Translation and some academic counts exclude them, so both figures are shown.</p></div>
+<p class="links"><strong>Related tools:</strong> <a href="../reading-time-calculator/">Reading Time Calculator</a> · <a href="../speaking-time-calculator/">Speaking Time Calculator</a> · <a href="../password-generator/">Password Generator</a></p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="https://noryvello.github.io/about/">About</a> · <a href="https://noryvello.github.io/contact/">Contact</a> · <a href="https://noryvello.github.io/privacy-policy/">Privacy Policy</a> · <a href="https://noryvello.github.io/disclaimer/">Disclaimer</a> · <a href="https://noryvello.github.io/terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function countWords(){var t=document.getElementById('txt').value;var words=(t.trim().match(/\S+/g)||[]).length;var chars=t.length,charsNo=t.replace(/\s/g,'').length;var sents=(t.match(/[.!?]+(\s|$)/g)||[]).length;var paras=t.trim()?t.trim().split(/\n\s*\n/).length:0;document.getElementById('out').textContent=words.toLocaleString()+' words';function tm(min){if(min<1)return Math.max(1,Math.round(min*60))+' sec';return (Math.round(min*10)/10)+' min';}document.getElementById('steps').textContent='Characters (with spaces): '+chars.toLocaleString()+'\nCharacters (without spaces): '+charsNo.toLocaleString()+'\nSentences: '+sents+' · Paragraphs: '+paras+'\nReading time: '+tm(words/200)+' · Speaking time: '+tm(words/130);}countWords();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>
