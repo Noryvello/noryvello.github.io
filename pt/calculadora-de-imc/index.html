@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de IMC — Índice de Massa Corporal para Adultos | Noryvello</title>
+<meta name="description" content="Calculadora de IMC gratuita: informe altura e peso para obter seu índice de massa corporal, a faixa em que você está e o peso saudável para a sua altura.">
+<link rel="canonical" href="https://noryvello.github.io/pt/calculadora-de-imc/">
+<link rel="alternate" hreflang="en" href="https://noryvello.github.io/bmi-calculator/">
+<link rel="alternate" hreflang="pt" href="https://noryvello.github.io/pt/calculadora-de-imc/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Calculadora de IMC — Índice de Massa Corporal para Adultos">
+<meta property="og:description" content="Calculadora de IMC gratuita: informe altura e peso para obter seu índice de massa corporal, a faixa em que você está e o peso saudável para a sua altura.">
+<meta property="og:url" content="https://noryvello.github.io/pt/calculadora-de-imc/">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px;margin-right:8px}.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}.big{font-size:44px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;margin:10px 0}.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}table{width:100%;border-collapse:collapse;margin:10px 0}td,th{border:1px solid #cbd5e1;padding:7px 9px;text-align:left;font-size:15px}@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}.big{font-size:34px}}</style>
+<link rel="stylesheet" href="../../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como o IMC é calculado?", "acceptedAnswer": {"@type": "Answer", "text": "IMC é o peso em quilos dividido pela altura em metros ao quadrado. Por exemplo, 68 kg e 1,70 m: 68 ÷ 2,89 = 23,5."}}, {"@type": "Question", "name": "Qual é o IMC saudável?", "acceptedAnswer": {"@type": "Answer", "text": "Para a maioria dos adultos, de 18,5 a 24,9. Abaixo disso é abaixo do peso; de 25 a 29,9, sobrepeso; 30 ou mais, obesidade."}}, {"@type": "Question", "name": "O IMC funciona para pessoas musculosas?", "acceptedAnswer": {"@type": "Answer", "text": "Nem sempre — músculo é mais denso que gordura, então atletas podem aparecer como sobrepeso mesmo com pouca gordura corporal. A cintura dá uma imagem mais justa."}}, {"@type": "Question", "name": "O IMC vale para crianças?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Crianças e adolescentes são avaliados por percentis de IMC por idade e sexo, não pelos limites de adultos usados aqui."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Calculadora de IMC</h1>
+<div class="answer"><strong>Resposta curta:</strong> O índice de massa corporal (IMC) é o peso em quilos dividido pela altura em metros ao quadrado. Informe sua altura e peso para ver seu IMC, a classificação padrão para adultos e a faixa de peso saudável para a sua altura.</div>
+<div class="calc">
+<label for="h">Altura (cm)</label><input id="h" type="number" step="0.1" placeholder="ex.: 170">
+<label for="w">Peso (kg)</label><input id="w" type="number" step="0.1" placeholder="ex.: 68">
+<button type="button" onclick="calcImc()">Calcular IMC</button>
+<div class="out" id="out"></div><div class="steps" id="steps"></div>
+</div>
+<h2>O que o IMC é — e o que ele não é</h2>
+<p>O IMC é um número de triagem, não um diagnóstico. Ele foi criado para comparar populações e funciona razoavelmente bem para a maioria dos adultos que não são muito musculosos, não estão grávidas, não perderam massa muscular com a idade e já terminaram de crescer. Ele não distingue músculo de gordura e não diz onde a gordura está acumulada — a circunferência da cintura costuma importar mais para o risco de coração e diabetes do que o IMC sozinho. Use o resultado como um primeiro sinal e observe o quadro completo: cintura, pressão arterial, glicemia, condicionamento e como as roupas vestem.</p>
+<h2>As faixas padrão para adultos</h2>
+<ul>
+<li><strong>Abaixo de 18,5</strong> — abaixo do peso. Persistindo, pode indicar deficiência nutricional ou alguma doença; perda de peso sem explicação merece avaliação médica.</li>
+<li><strong>18,5 a 24,9</strong> — faixa saudável para a maioria dos adultos.</li>
+<li><strong>25,0 a 29,9</strong> — sobrepeso. O risco aumenta gradualmente nessa faixa, sobretudo com cintura grande.</li>
+<li><strong>30,0 ou mais</strong> — faixa de obesidade, em que o risco de diabetes tipo 2, doenças do coração e problemas nas articulações sobe mais rápido.</li>
+</ul>
+<h2>Exemplo prático</h2>
+<p>Uma pessoa com 170 cm e 68 kg: a altura em metros é 1,70, ao quadrado dá 2,89, e 68 ÷ 2,89 = 23,5 — dentro da faixa saudável. Para 170 cm, o peso saudável vai de cerca de 53,5 kg (IMC 18,5) a cerca de 72 kg (IMC 24,9). A calculadora mostra essa faixa para a sua altura, o que costuma ser mais útil do que o número isolado, porque você enxerga a distância até cada limite.</p>
+<h2>Como medir corretamente</h2>
+<ul>
+<li>Pese-se de manhã, depois de ir ao banheiro, antes de comer, com roupa leve.</li>
+<li>Meça a altura descalço, com os calcanhares encostados na parede, olhando para a frente.</li>
+<li>Acompanhe a tendência ao longo de semanas; oscilações diárias de um quilo ou mais são quase sempre água.</li>
+<li>Combine o IMC com a medida da cintura: para a maioria dos adultos, cintura maior que metade da altura é um sinal de alerta.</li>
+</ul>
+<div class="warn"><strong>Observação:</strong> o IMC não se aplica da mesma forma a crianças e adolescentes, cuja faixa saudável muda com idade e sexo, nem durante a gravidez. Esta página é informação geral, não orientação médica — para uma avaliação pessoal, procure um médico.</div>
+<h2>Se o seu IMC estiver fora da faixa saudável</h2>
+<p>Mudanças pequenas e constantes vencem esforços radicais. Caminhar rápido 30 minutos por dia, cortar bebidas açucaradas, dormir bem e incluir proteína e fibras nas refeições movem o peso na direção certa para a maioria das pessoas, nos dois sentidos. Mire uma mudança gradual, de 0,25 a 0,5 kg por semana, e confira uma vez por mês, não todo dia. Se o peso mudar sem você tentar, ou se o IMC estiver muito fora da faixa, procure avaliação em vez de adivinhar.</p>
+<h2>Perguntas frequentes</h2>
+<div class="faq"><h3>Como o IMC é calculado?</h3><p>IMC é o peso em quilos dividido pela altura em metros ao quadrado. Por exemplo, 68 kg e 1,70 m: 68 ÷ 2,89 = 23,5.</p><h3>Qual é o IMC saudável?</h3><p>Para a maioria dos adultos, de 18,5 a 24,9. Abaixo disso é abaixo do peso; de 25 a 29,9, sobrepeso; 30 ou mais, obesidade.</p><h3>O IMC funciona para pessoas musculosas?</h3><p>Nem sempre — músculo é mais denso que gordura, então atletas podem aparecer como sobrepeso mesmo com pouca gordura corporal. A cintura dá uma imagem mais justa.</p><h3>O IMC vale para crianças?</h3><p>Não. Crianças e adolescentes são avaliados por percentis de IMC por idade e sexo, não pelos limites de adultos usados aqui.</p></div>
+<p class="links"><strong>Ferramentas relacionadas:</strong> <a href="../../bmi-calculator/">BMI Calculator (English)</a> · <a href="../../calorie-calculator/">Calorie Calculator</a> · <a href="../../age-calculator/">Age Calculator</a></p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="../../about/">About</a> · <a href="../../contact/">Contact</a> · <a href="../../privacy-policy/">Privacy Policy</a> · <a href="../../disclaimer/">Disclaimer</a> · <a href="../../terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function calcImc(){var h=parseFloat(document.getElementById('h').value),w=parseFloat(document.getElementById('w').value);var out=document.getElementById('out'),st=document.getElementById('steps');if(!(h>0)||!(w>0)){out.textContent='Informe altura e peso válidos.';st.textContent='';return;}var hm=h/100,bmi=w/(hm*hm);var cat=bmi<18.5?'Abaixo do peso':bmi<25?'Faixa saudável':bmi<30?'Sobrepeso':'Obesidade';var lo=18.5*hm*hm,hi=24.9*hm*hm;function f(n){return n.toFixed(1).replace('.',',');}out.textContent='Seu IMC é '+f(bmi)+' — '+cat+'.';st.textContent='Peso saudável para a sua altura: '+f(lo)+' kg a '+f(hi)+' kg.\nO IMC é uma referência de triagem, não um diagnóstico.';}
+</script>
+<script src="../../ads-config.js"></script>
+</body>
+</html>

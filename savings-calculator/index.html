@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savings Calculator — How Much Will Your Savings Grow? | Noryvello</title>
+<meta name="description" content="Free savings calculator: starting amount plus monthly deposits and interest rate shows your future balance, total deposits and interest earned, year by year.">
+<link rel="canonical" href="https://noryvello.github.io/savings-calculator/">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Savings Calculator — How Much Will Your Savings Grow?">
+<meta property="og:description" content="Free savings calculator: starting amount plus monthly deposits and interest rate shows your future balance, total deposits and interest earned, year by year.">
+<meta property="og:url" content="https://noryvello.github.io/savings-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px;margin-right:8px}.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}.big{font-size:44px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;margin:10px 0}.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}table{width:100%;border-collapse:collapse;margin:10px 0}td,th{border:1px solid #cbd5e1;padding:7px 9px;text-align:left;font-size:15px}@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}.big{font-size:34px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is savings growth calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Each month the balance earns one twelfth of the annual interest rate and your deposit is added. Repeating that for every month is monthly compounding, which this calculator does exactly."}}, {"@type": "Question", "name": "How much should I save each month?", "acceptedAnswer": {"@type": "Answer", "text": "Work backwards from your goal and deadline: try monthly amounts above until the future balance reaches your target. Even small deposits grow substantially over 10–20 years thanks to compounding."}}, {"@type": "Question", "name": "What interest rate should I use?", "acceptedAnswer": {"@type": "Answer", "text": "Enter the rate your savings account pays after any introductory bonus ends. For long-term investing, 5–7% is a common cautious modelling assumption, but returns are never guaranteed."}}, {"@type": "Question", "name": "Does the calculator include tax or inflation?", "acceptedAnswer": {"@type": "Answer", "text": "No. Tax on interest and inflation reduce real growth, so compare the result with inflation in your country to judge buying-power growth."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Savings Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Enter what you have saved, what you add each month, the annual interest rate and how many years you will save. The calculator shows your future balance, how much of it is your own deposits, and how much is interest — the part that quietly does the heavy lifting over time.</div>
+<div class="calc">
+<label for="start">Starting amount</label><input id="start" type="number" step="any" min="0" placeholder="e.g. 1000">
+<label for="monthly">Monthly deposit</label><input id="monthly" type="number" step="any" min="0" placeholder="e.g. 200">
+<label for="rate">Annual interest rate (%)</label><input id="rate" type="number" step="any" min="0" placeholder="e.g. 5">
+<label for="years">Years to save</label><input id="years" type="number" step="any" min="0" placeholder="e.g. 10">
+<button type="button" onclick="calcSave()">Calculate savings</button>
+<div class="out" id="out"></div><div class="steps" id="steps"></div>
+</div>
+<h2>How savings growth actually works</h2>
+<p>Two engines build a savings balance. The first is your deposits — predictable, and entirely under your control. The second is compound interest: interest is added to the balance, and next month interest is paid on that larger balance, so growth bends upward over time. Early on, deposits dominate and the interest looks disappointingly small. Later, the curve steepens and interest can add more each year than you deposit. The single most powerful lever is starting earlier, because compounding needs time more than it needs a high rate.</p>
+<p>This calculator compounds monthly, which matches most savings accounts: each month the balance earns one twelfth of the annual rate, and your deposit is added. Real accounts may compound daily or pay interest annually, so treat the result as a close estimate, not a promise. Tax on interest and inflation also eat into the real value — a 5% rate with 3% inflation grows your buying power by roughly 2% a year.</p>
+<h2>Worked example</h2>
+<p>Start with 1,000, add 200 a month, earn 5% a year for 10 years. Your deposits total 1,000 + 200 × 120 = 25,000. The final balance comes to about 32,700 — roughly 7,700 of it is interest you did not have to earn by working. Stretch the same habit to 20 years and deposits reach 49,000 while the balance climbs to about 84,600: the second decade adds far more interest than the first, even though you deposit the same amount. That asymmetry is the whole argument for starting now with whatever amount is realistic.</p>
+<h2>Making the plan stick</h2>
+<ul>
+<li><strong>Automate the deposit</strong> for the day after payday, so saving happens before spending gets a vote.</li>
+<li><strong>Raise the deposit with income</strong> — adding half of every pay rise keeps lifestyle and savings growing together.</li>
+<li><strong>Keep an emergency fund separate</strong> — three to six months of expenses in an instant-access account, so a surprise does not raid long-term savings.</li>
+<li><strong>Match the account to the goal</strong> — money needed within a year or two belongs somewhere safe and accessible; long horizons can accept more ups and downs for higher returns.</li>
+<li><strong>Watch fees and teaser rates</strong> — a bonus rate that expires after a year can quietly become a poor one.</li>
+</ul>
+<h2>What rate should you enter?</h2>
+<p>Use the rate your account actually pays, after any bonus period ends. For long-term investing, people often model 5–7% a year as a cautious long-run average, but investment returns are not guaranteed and can be negative for stretches — this calculator shows smooth growth, while real markets zigzag. Run a few scenarios: your current rate, a lower one, and what happens if you add 50 more a month. The comparison usually matters more than any single number.</p>
+<div class="warn"><strong>Note:</strong> this is an educational estimate with monthly compounding and deposits at each month end. It ignores tax, fees and inflation, and it is not financial advice.</div>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How is savings growth calculated?</h3><p>Each month the balance earns one twelfth of the annual interest rate and your deposit is added. Repeating that for every month is monthly compounding, which this calculator does exactly.</p><h3>How much should I save each month?</h3><p>Work backwards from your goal and deadline: try monthly amounts above until the future balance reaches your target. Even small deposits grow substantially over 10–20 years thanks to compounding.</p><h3>What interest rate should I use?</h3><p>Enter the rate your savings account pays after any introductory bonus ends. For long-term investing, 5–7% is a common cautious modelling assumption, but returns are never guaranteed.</p><h3>Does the calculator include tax or inflation?</h3><p>No. Tax on interest and inflation reduce real growth, so compare the result with inflation in your country to judge buying-power growth.</p></div>
+<p class="links"><strong>Related tools:</strong> <a href="../percentage-calculator/">Percentage Calculator</a> · <a href="../discount-calculator/">Discount Calculator</a> · <a href="../sales-tax-calculator/">Sales Tax Calculator</a></p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="../about/">About</a> · <a href="../contact/">Contact</a> · <a href="../privacy-policy/">Privacy Policy</a> · <a href="../disclaimer/">Disclaimer</a> · <a href="../terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function calcSave(){var s=parseFloat(document.getElementById('start').value)||0,mo=parseFloat(document.getElementById('monthly').value)||0,r=parseFloat(document.getElementById('rate').value)||0,y=parseFloat(document.getElementById('years').value)||0;var out=document.getElementById('out'),st=document.getElementById('steps');if(y<=0){out.textContent='Enter how many years you will save.';st.textContent='';return;}var months=Math.round(y*12),bal=s,mr=r/100/12;for(var i=0;i<months;i++){bal=bal*(1+mr)+mo;}var deposits=s+mo*months,interest=bal-deposits;function m(n){return n.toLocaleString(undefined,{maximumFractionDigits:0});}out.textContent='Future balance: '+m(bal)+'.';st.textContent='Your deposits: '+m(deposits)+'\nInterest earned: '+m(interest)+'\nMonthly compounding at '+r+'% a year for '+months+' months.';}
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

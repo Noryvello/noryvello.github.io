@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time Zone Converter — Convert Meeting Times Between Cities | Noryvello</title>
+<meta name="description" content="Free time zone converter: enter a date and time in one time zone and see it instantly in major cities worldwide, with daylight saving handled automatically.">
+<link rel="canonical" href="https://noryvello.github.io/time-zone-converter/">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Time Zone Converter — Convert Meeting Times Between Cities">
+<meta property="og:description" content="Free time zone converter: enter a date and time in one time zone and see it instantly in major cities worldwide, with daylight saving handled automatically.">
+<meta property="og:url" content="https://noryvello.github.io/time-zone-converter/">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px;margin-right:8px}.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}.big{font-size:44px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;margin:10px 0}.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}table{width:100%;border-collapse:collapse;margin:10px 0}td,th{border:1px solid #cbd5e1;padding:7px 9px;text-align:left;font-size:15px}@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}.big{font-size:34px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I convert a meeting time to my time zone?", "acceptedAnswer": {"@type": "Answer", "text": "Enter the date and time, select the zone it was announced in, and read your city in the results list. Daylight saving for that date is applied automatically."}}, {"@type": "Question", "name": "What is UTC?", "acceptedAnswer": {"@type": "Answer", "text": "UTC is the global reference time. Every time zone is an offset from UTC — for example Dhaka is UTC+6 and London is UTC+0 in winter, UTC+1 in summer."}}, {"@type": "Question", "name": "Why does the difference between two cities change during the year?", "acceptedAnswer": {"@type": "Answer", "text": "Daylight saving time starts and ends on different dates in different countries, and some countries do not use it at all, so offsets shift relative to each other."}}, {"@type": "Question", "name": "Why are some offsets 30 or 45 minutes?", "acceptedAnswer": {"@type": "Answer", "text": "Countries choose offsets that suit their geography and politics. India uses UTC+5:30 and Nepal UTC+5:45, so conversions are not always whole hours."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Time Zone Converter</h1>
+<div class="answer"><strong>Short answer:</strong> Enter a date and time, choose the time zone it is in, and see the same moment in major cities around the world — daylight saving included. Perfect for scheduling calls, classes, webinars and flights across countries without the mental arithmetic.</div>
+<div class="calc">
+<label for="dt">Date and time</label><input id="dt" type="datetime-local">
+<label for="from">This time is in</label><select id="from"></select>
+<button type="button" onclick="convertTz()">Convert</button>
+<div class="out" id="out"></div><div class="steps" id="steps"></div>
+</div>
+<h2>Why time zones trip everyone up</h2>
+<p>The world is split into time zones roughly an hour apart, but the details are messy. Some regions sit on half-hour offsets — India at UTC+5:30, Iran at +3:30 — and Nepal even uses +5:45. Many countries shift clocks for daylight saving time, and they do it on different dates: the United States and Europe change weeks apart, so the gap between New York and London is not the same in March as in July. The southern hemisphere does the opposite, moving clocks forward while the north moves back. Adding or subtracting a fixed number of hours from memory is how people miss meetings.</p>
+<p>This converter avoids all of that by using the time-zone database built into your browser — the same IANA database phones and computers use — so daylight saving rules for the exact date you pick are applied automatically. Choose a date in January and the same clock time in July and you will see some cities shift relative to each other. That is correct behaviour, not a bug.</p>
+<h2>Worked example</h2>
+<p>A webinar at 9:00 in the morning in Dhaka (UTC+6, no daylight saving) is 3:00 in the morning the same day in London in winter (UTC+0), 22:00 the previous evening in New York (UTC−5), and 14:00 the same afternoon in Sydney during its daylight saving (UTC+11). One event, three different calendar dates for different attendees — which is why invitations should always name the zone, and why "9 AM your time" is a sentence that causes chaos.</p>
+<h2>Scheduling across zones without pain</h2>
+<ul>
+<li><strong>Always state the zone</strong> — write "15:00 UTC" or "9:00 AM Dhaka time", never a bare clock time.</li>
+<li><strong>Check the date, not just the hour</strong> — a Tuesday evening call in Asia can be Tuesday morning in Europe and Monday night in America.</li>
+<li><strong>Mind the changeover weeks</strong> — in March and October/November, offsets shift on different weekends in different countries; recheck recurring meetings then.</li>
+<li><strong>Pick humane hours for everyone</strong> — rotate the inconvenient slot if the same team member always gets the midnight call.</li>
+<li><strong>Send calendar invites</strong> — a proper invite stores the absolute moment and displays it in each person's local time automatically.</li>
+</ul>
+<h2>UTC, GMT and offsets</h2>
+<p>UTC is the world's reference clock; every zone is described as an offset from it, like UTC+6 for Dhaka or UTC−5 for New York in winter. GMT is effectively the same as UTC for everyday purposes. When a flight, exam or livestream lists a UTC time, convert from UTC in the tool above to see your local equivalent. And when you travel, your phone updates itself — but your body clock takes about a day per zone crossed, which no converter can fix.</p>
+<p class="note">Conversion happens in your browser using its built-in time-zone database. Nothing is sent anywhere.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How do I convert a meeting time to my time zone?</h3><p>Enter the date and time, select the zone it was announced in, and read your city in the results list. Daylight saving for that date is applied automatically.</p><h3>What is UTC?</h3><p>UTC is the global reference time. Every time zone is an offset from UTC — for example Dhaka is UTC+6 and London is UTC+0 in winter, UTC+1 in summer.</p><h3>Why does the difference between two cities change during the year?</h3><p>Daylight saving time starts and ends on different dates in different countries, and some countries do not use it at all, so offsets shift relative to each other.</p><h3>Why are some offsets 30 or 45 minutes?</h3><p>Countries choose offsets that suit their geography and politics. India uses UTC+5:30 and Nepal UTC+5:45, so conversions are not always whole hours.</p></div>
+<p class="links"><strong>Related tools:</strong> <a href="../date-calculator/">Date Calculator</a> · <a href="../online-stopwatch/">Online Stopwatch</a> · <a href="../sleep-calculator/">Sleep Calculator</a></p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="../about/">About</a> · <a href="../contact/">Contact</a> · <a href="../privacy-policy/">Privacy Policy</a> · <a href="../disclaimer/">Disclaimer</a> · <a href="../terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+var CITIES=[['Dhaka','Asia/Dhaka'],['Kolkata','Asia/Kolkata'],['Karachi','Asia/Karachi'],['Dubai','Asia/Dubai'],['Singapore','Asia/Singapore'],['Jakarta','Asia/Jakarta'],['Tokyo','Asia/Tokyo'],['Sydney','Australia/Sydney'],['London','Europe/London'],['Berlin','Europe/Berlin'],['Istanbul','Europe/Istanbul'],['New York','America/New_York'],['Chicago','America/Chicago'],['Los Angeles','America/Los_Angeles'],['Sao Paulo','America/Sao_Paulo'],['UTC','UTC']];
+(function(){var sel=document.getElementById('from');var zones=[];try{zones=Intl.supportedValuesOf('timeZone');}catch(e){zones=CITIES.map(function(c){return c[1];});}
+var local=Intl.DateTimeFormat().resolvedOptions().timeZone;
+zones.forEach(function(z){var o=document.createElement('option');o.value=z;o.textContent=z.replace(/_/g,' ');if(z===local)o.selected=true;sel.appendChild(o);});
+var now=new Date();now.setMinutes(now.getMinutes()-now.getTimezoneOffset());
+document.getElementById('dt').value=now.toISOString().slice(0,16);})();
+function zonedToUtc(y,mo,d,h,mi,tz){var guess=Date.UTC(y,mo-1,d,h,mi);for(var i=0;i<3;i++){var parts=new Intl.DateTimeFormat('en-US',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).formatToParts(new Date(guess));var p={};parts.forEach(function(x){p[x.type]=parseInt(x.value);});var asUtc=Date.UTC(p.year,p.month-1,p.day,p.hour%24,p.minute,p.second);var diff=Date.UTC(y,mo-1,d,h,mi)-asUtc;if(diff===0)break;guess+=diff;}return new Date(guess);}
+function convertTz(){var v=document.getElementById('dt').value,tz=document.getElementById('from').value;var out=document.getElementById('out'),st=document.getElementById('steps');if(!v){out.textContent='Enter a date and time.';st.textContent='';return;}var m=v.match(/(\d+)-(\d+)-(\d+)T(\d+):(\d+)/);var utc=zonedToUtc(+m[1],+m[2],+m[3],+m[4],+m[5],tz);out.textContent='Same moment around the world:';st.textContent=CITIES.map(function(c){return c[0]+': '+new Intl.DateTimeFormat('en-GB',{timeZone:c[1],weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:true}).format(utc);}).join('\n');}convertTz();
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

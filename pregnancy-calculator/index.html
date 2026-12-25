@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pregnancy Calculator — Due Date, Current Week & Trimester | Noryvello</title>
+<meta name="description" content="Free pregnancy calculator: enter the first day of your last period to estimate your due date, how many weeks pregnant you are today, trimester and key milestones.">
+<link rel="canonical" href="https://noryvello.github.io/pregnancy-calculator/">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pregnancy Calculator — Due Date, Current Week & Trimester">
+<meta property="og:description" content="Free pregnancy calculator: enter the first day of your last period to estimate your due date, how many weeks pregnant you are today, trimester and key milestones.">
+<meta property="og:url" content="https://noryvello.github.io/pregnancy-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px;margin-right:8px}.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}.big{font-size:44px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;margin:10px 0}.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}table{width:100%;border-collapse:collapse;margin:10px 0}td,th{border:1px solid #cbd5e1;padding:7px 9px;text-align:left;font-size:15px}@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}.big{font-size:34px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is my due date calculated?", "acceptedAnswer": {"@type": "Answer", "text": "By Naegele rule: 280 days (40 weeks) from the first day of your last period, adjusted if your cycle is longer or shorter than 28 days. Early ultrasound may refine it."}}, {"@type": "Question", "name": "How many weeks pregnant am I?", "acceptedAnswer": {"@type": "Answer", "text": "Count from the first day of your last period to today. Enter that date above and the calculator shows weeks and days, plus your trimester."}}, {"@type": "Question", "name": "What if my cycle is irregular?", "acceptedAnswer": {"@type": "Answer", "text": "The estimate becomes less reliable. An early dating ultrasound is the accurate way to establish how far along you are."}}, {"@type": "Question", "name": "Will my baby arrive on the due date?", "acceptedAnswer": {"@type": "Answer", "text": "Probably not exactly — only about 1 in 20 do. Anywhere from 37 to 42 weeks is considered the normal window."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Pregnancy Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Enter the first day of your last menstrual period (LMP) to estimate your due date, how far along you are today in weeks and days, your trimester, and approximate milestone dates. It uses the standard 280-day rule doctors use for a first estimate.</div>
+<div class="calc">
+<label for="lmp">First day of last period</label><input id="lmp" type="date">
+<label for="cycle">Usual cycle length (days)</label><input id="cycle" type="number" step="1" min="20" max="45" value="28">
+<button type="button" onclick="calcPreg()">Calculate due date</button>
+<div class="out" id="out"></div><div class="steps" id="steps"></div>
+</div>
+<h2>How the due date is estimated</h2>
+<p>Most due-date estimates start from Naegele's rule: take the first day of the last menstrual period, add one year, subtract three months, add seven days — in total, 280 days or 40 weeks. This assumes a regular 28-day cycle with ovulation around day 14. If your cycle is longer, ovulation and conception likely happened later, so this calculator shifts the estimate by the difference from 28 days. A 32-day cycle moves the due date about four days later; a 25-day cycle moves it about three days earlier.</p>
+<p>Only about 1 baby in 20 arrives on the exact due date. A full-term pregnancy normally lasts anywhere from 37 to 42 weeks, so treat the date as the centre of a window, not an appointment. Early ultrasound dating — usually at the first scan — is more accurate than period dates and often replaces this estimate in your medical record.</p>
+<h2>Weeks, trimesters and milestones</h2>
+<ul>
+<li><strong>First trimester (weeks 1–13)</strong> — the baby's organs form; nausea and tiredness are common. The first scan and screening tests usually happen around weeks 11–14.</li>
+<li><strong>Second trimester (weeks 14–27)</strong> — energy often returns, the bump shows, and first movements are felt, commonly between weeks 16 and 24. The detailed anatomy scan is usually around weeks 18–22.</li>
+<li><strong>Third trimester (weeks 28–40+)</strong> — rapid growth, more antenatal visits, birth planning, and watching for signs of labour from week 37 onward.</li>
+</ul>
+<p>Pregnancy weeks are counted from the last period, not from conception — so at "4 weeks pregnant", conception was only about two weeks ago. This is why the count starts before you could possibly have known, and why your week number can sound ahead of what you expected.</p>
+<h2>Worked example</h2>
+<p>If the first day of the last period was 1 December 2026 with a 28-day cycle, the estimated due date is 7 September 2027. On 25 December 2026 you would be 3 weeks and 3 days along — very early, around when a home test first turns positive. The end of the first trimester falls near 2 March 2027, and 37 weeks (early term) near 17 August 2027. Enter your own dates above to see your version of this timeline.</p>
+<h2>When to get checked promptly</h2>
+<p>Contact your doctor or midwife urgently for bleeding, severe abdominal pain, severe headache or vision changes, reduced baby movements once you have been feeling them, leaking fluid, or fever. Also book your first antenatal appointment as soon as you know you are pregnant — early care, folic acid, and dating scans all work best when they start early.</p>
+<div class="warn"><strong>Note:</strong> this calculator gives a general estimate from period dates. It is not medical advice and does not replace antenatal care or ultrasound dating.</div>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How is my due date calculated?</h3><p>By Naegele rule: 280 days (40 weeks) from the first day of your last period, adjusted if your cycle is longer or shorter than 28 days. Early ultrasound may refine it.</p><h3>How many weeks pregnant am I?</h3><p>Count from the first day of your last period to today. Enter that date above and the calculator shows weeks and days, plus your trimester.</p><h3>What if my cycle is irregular?</h3><p>The estimate becomes less reliable. An early dating ultrasound is the accurate way to establish how far along you are.</p><h3>Will my baby arrive on the due date?</h3><p>Probably not exactly — only about 1 in 20 do. Anywhere from 37 to 42 weeks is considered the normal window.</p></div>
+<p class="links"><strong>Related tools:</strong> <a href="../age-calculator/">Age Calculator</a> · <a href="../date-calculator/">Date Calculator</a> · <a href="../bmi-calculator/">BMI Calculator</a></p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="../about/">About</a> · <a href="../contact/">Contact</a> · <a href="../privacy-policy/">Privacy Policy</a> · <a href="../disclaimer/">Disclaimer</a> · <a href="../terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function fmtD(d){return d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});}
+function calcPreg(){var v=document.getElementById('lmp').value,cycle=parseInt(document.getElementById('cycle').value)||28;var out=document.getElementById('out'),st=document.getElementById('steps');if(!v){out.textContent='Enter the first day of your last period.';st.textContent='';return;}var lmp=new Date(v+'T00:00:00'),today=new Date();today.setHours(0,0,0,0);var adj=cycle-28;var due=new Date(lmp);due.setDate(due.getDate()+280+adj);var elapsed=Math.round((today-lmp)/86400000)-adj;if(elapsed<0){out.textContent='That date is in the future — check the period date.';st.textContent='';return;}var wk=Math.floor(elapsed/7),dy=elapsed%7;var tri=wk<14?'First trimester':wk<28?'Second trimester':'Third trimester';var t1=new Date(lmp);t1.setDate(t1.getDate()+91+adj);var term=new Date(lmp);term.setDate(term.getDate()+259+adj);out.textContent='Estimated due date: '+fmtD(due)+'.';st.textContent='Today you are about '+wk+' weeks and '+dy+' day(s) pregnant — '+tri+'.\nEnd of first trimester: '+fmtD(t1)+'\n37 weeks (early term): '+fmtD(term)+'\nDays until due date: '+Math.round((due-today)/86400000);}
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>

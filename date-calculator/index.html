@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Date Calculator — Days Between Dates, Add or Subtract Days | Noryvello</title>
+<meta name="description" content="Free date calculator: count exact days, weeks and months between two dates, or add and subtract days, weeks, months and years from any date. Weekday included.">
+<link rel="canonical" href="https://noryvello.github.io/date-calculator/">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Date Calculator — Days Between Dates, Add or Subtract Days">
+<meta property="og:description" content="Free date calculator: count exact days, weeks and months between two dates, or add and subtract days, weeks, months and years from any date. Weekday included.">
+<meta property="og:url" content="https://noryvello.github.io/date-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px;margin-right:8px}.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}.big{font-size:44px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;margin:10px 0}.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}table{width:100%;border-collapse:collapse;margin:10px 0}td,th{border:1px solid #cbd5e1;padding:7px 9px;text-align:left;font-size:15px}@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}.big{font-size:34px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many days are between two dates?", "acceptedAnswer": {"@type": "Answer", "text": "Subtract the earlier date from the later one, counting real calendar days including leap days. Enter both dates above for the exact total, plus weeks and a years-months-days breakdown."}}, {"@type": "Question", "name": "How do I add 90 days to a date?", "acceptedAnswer": {"@type": "Answer", "text": "Choose \"Add / subtract from a date\", enter the start date, amount 90 and unit Days. The calculator counts across month ends and leap years for you."}}, {"@type": "Question", "name": "What happens when adding a month to 31 January?", "acceptedAnswer": {"@type": "Answer", "text": "The result clamps to the last day of February — 28 February, or 29 in a leap year — because February has no 31st."}}, {"@type": "Question", "name": "Does the count include both the start and end date?", "acceptedAnswer": {"@type": "Answer", "text": "No, it reports the difference in days, like hotel nights. If your rule counts both endpoints, add one day to the result."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Date Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Pick two dates to count the exact days between them — with weeks, months and weekdays broken out — or add and subtract days, weeks, months or years from a starting date to find a deadline, expiry date or anniversary. Leap years are handled correctly.</div>
+<div class="calc">
+<label for="mode">What do you want to calculate?</label><select id="mode" onchange="modeUI()">
+<option value="between">Days between two dates</option><option value="add">Add / subtract from a date</option></select>
+<label for="d1">Start date</label><input id="d1" type="date">
+<div id="betweenUI"><label for="d2">End date</label><input id="d2" type="date"></div>
+<div id="addUI" style="display:none"><label for="amt">Amount (use a negative number to subtract)</label><input id="amt" type="number" step="1" placeholder="e.g. 90 or -30">
+<label for="unit">Unit</label><select id="unit"><option value="days">Days</option><option value="weeks">Weeks</option><option value="months">Months</option><option value="years">Years</option></select></div>
+<button type="button" onclick="calcDate()">Calculate</button>
+<div class="out" id="out"></div><div class="steps" id="steps"></div>
+</div>
+<h2>Counting days between two dates</h2>
+<p>The exact gap between two dates is simply the number of midnights between them. That sounds trivial, yet it is where most manual counts go wrong: months have 28 to 31 days, and February gains a day in leap years (years divisible by 4, except century years not divisible by 400 — so 2000 was a leap year but 1900 was not). Counting on a calendar by hand across a year boundary invites exactly these slips. This calculator counts in whole days using the real calendar, so a span crossing 29 February 2028 includes that extra day automatically.</p>
+<p>The result is shown three ways because different jobs need different units. Total days is what contracts, visa rules and return policies use. Weeks and remaining days is how people plan projects and pregnancies. Years, months and days is how ages and service lengths are stated. Note that "1 month" is not a fixed number of days, so the years-months-days breakdown counts completed calendar months first, then the leftover days — the same convention used for exact age.</p>
+<h2>Worked examples</h2>
+<p>From 25 December 2026 to 25 March 2027 is exactly 90 days: 6 remaining days of December, 31 in January, 28 in February 2027 (not a leap year) and 25 in March. That is 12 weeks and 6 days, or exactly 3 calendar months. In the other direction, adding 90 days to 25 December 2026 lands on 25 March 2027 — try both modes above and they agree, as they should.</p>
+<p>Adding months needs one rule for month ends: adding 1 month to 31 January gives 28 February (or 29 in a leap year), because February has no 31st. This calculator clamps to the last day of the target month, which is the convention most legal and banking systems use.</p>
+<h2>Where exact date maths matters</h2>
+<ul>
+<li><strong>Deadlines and notice periods</strong> — "within 30 days" and "one calendar month" are different promises; check which one your contract states.</li>
+<li><strong>Visa and stay limits</strong> — overstaying by a single day can mean fines or a ban, so count entry and exit days the way the border authority does.</li>
+<li><strong>Warranties, returns and subscriptions</strong> — a 90-day warranty from 25 December expires on 25 March, not at the end of March.</li>
+<li><strong>Project planning</strong> — converting a deadline into weeks and days shows how many working weeks really remain.</li>
+<li><strong>Anniversaries and milestones</strong> — 1,000 days together, 10,000 days alive, or the exact date a loan term ends.</li>
+</ul>
+<h2>Inclusive or exclusive counting?</h2>
+<p>If a hotel stay runs from Friday to Sunday, that is 2 nights but 3 calendar days touched. Date calculators, including this one, report the difference: Sunday minus Friday equals 2 days. If your rule counts both the first and last day — some legal filing rules and "day 1" medical counts do — add one to the result. Knowing which convention applies is half the battle; the arithmetic is the easy half, and it is handled above.</p>
+<p class="note">Everything runs in your browser. No date you enter is sent anywhere or stored.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How many days are between two dates?</h3><p>Subtract the earlier date from the later one, counting real calendar days including leap days. Enter both dates above for the exact total, plus weeks and a years-months-days breakdown.</p><h3>How do I add 90 days to a date?</h3><p>Choose "Add / subtract from a date", enter the start date, amount 90 and unit Days. The calculator counts across month ends and leap years for you.</p><h3>What happens when adding a month to 31 January?</h3><p>The result clamps to the last day of February — 28 February, or 29 in a leap year — because February has no 31st.</p><h3>Does the count include both the start and end date?</h3><p>No, it reports the difference in days, like hotel nights. If your rule counts both endpoints, add one day to the result.</p></div>
+<p class="links"><strong>Related tools:</strong> <a href="../age-calculator/">Age Calculator</a> · <a href="../sleep-calculator/">Sleep Calculator</a> · <a href="../time-zone-converter/">Time Zone Converter</a></p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="../about/">About</a> · <a href="../contact/">Contact</a> · <a href="../privacy-policy/">Privacy Policy</a> · <a href="../disclaimer/">Disclaimer</a> · <a href="../terms-and-conditions/">Terms</a></footer>
+</div>
+<script>
+function modeUI(){var m=document.getElementById('mode').value;document.getElementById('betweenUI').style.display=m==='between'?'':'none';document.getElementById('addUI').style.display=m==='add'?'':'none';}
+function pd(id){var v=document.getElementById(id).value;return v?new Date(v+'T00:00:00'):null;}
+function fmt(d){return d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});}
+function calcDate(){var out=document.getElementById('out'),st=document.getElementById('steps');var a=pd('d1');if(!a){out.textContent='Please enter a start date.';st.textContent='';return;}
+if(document.getElementById('mode').value==='between'){var b=pd('d2');if(!b){out.textContent='Please enter an end date.';st.textContent='';return;}
+var sign=b<a?-1:1,lo=sign>0?a:b,hi=sign>0?b:a;var days=Math.round((hi-lo)/86400000);
+var y=hi.getFullYear()-lo.getFullYear(),m=hi.getMonth()-lo.getMonth(),dd=hi.getDate()-lo.getDate();
+if(dd<0){m--;dd+=new Date(hi.getFullYear(),hi.getMonth(),0).getDate();}if(m<0){y--;m+=12;}
+out.textContent=days.toLocaleString()+' days'+(sign<0?' (end date is before start date)':'')+'.';
+st.textContent='That is '+Math.floor(days/7)+' weeks and '+(days%7)+' day(s).\nCalendar breakdown: '+y+' year(s), '+m+' month(s), '+dd+' day(s).\nStart: '+fmt(a)+'\nEnd: '+fmt(b);
+}else{var amt=parseInt(document.getElementById('amt').value),unit=document.getElementById('unit').value;
+if(isNaN(amt)){out.textContent='Enter an amount (negative to subtract).';st.textContent='';return;}
+var r=new Date(a);
+if(unit==='days')r.setDate(r.getDate()+amt);else if(unit==='weeks')r.setDate(r.getDate()+amt*7);
+else if(unit==='months'||unit==='years'){var months=unit==='years'?amt*12:amt;var day=r.getDate();r.setDate(1);r.setMonth(r.getMonth()+months);var last=new Date(r.getFullYear(),r.getMonth()+1,0).getDate();r.setDate(Math.min(day,last));}
+out.textContent=fmt(r)+'.';
+st.textContent=fmt(a)+' '+(amt>=0?'+':'−')+' '+Math.abs(amt)+' '+unit+' = '+fmt(r)+'.\nThat is '+Math.abs(Math.round((r-a)/86400000)).toLocaleString()+' days '+(amt>=0?'later':'earlier')+'.';}}
+</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>
