@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loan Calculator — Monthly Payment, Total Interest & Amortisation | Noryvello</title>
+<meta name="description" content="Free loan calculator: enter amount, annual interest rate and term to get the monthly payment, total interest and total cost of any personal, car or home loan.">
+<link rel="canonical" href="https://noryvello.github.io/loan-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Loan Calculator — Monthly Payment, Total Interest & Amortisation">
+<meta property="og:description" content="Free loan calculator: enter amount, annual interest rate and term to get the monthly payment, total interest and total cost of any personal, car or home loan.">
+<meta property="og:url" content="https://noryvello.github.io/loan-calculator/">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(160deg,#e0e7ff,#f5f3ff 45%,#dbeafe) fixed;color:#1e293b;line-height:1.65}.wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}.brand{font-weight:800;font-size:15px;letter-spacing:.4px}.brand a{text-decoration:none}.brand .n{color:#4338ca}.brand .v{color:#0d9488}h1{font-size:28px;line-height:1.3;margin:14px 0 10px}h2{font-size:21px;margin:26px 0 8px}h3{font-size:17px;margin:16px 0 6px}p{margin:8px 0}ol,ul{margin:8px 0 8px 22px}li{margin:5px 0}.answer,.calc,.faq,.warn{background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 8px 20px rgba(30,41,59,.10)}.answer{font-size:16.5px}.warn{background:rgba(255,251,235,.92);border-color:#fde68a;font-size:15px}.calc label{display:block;font-weight:600;margin:10px 0 4px;font-size:14.5px}.calc input,.calc select,.calc textarea{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;background:#fff;color:#1e293b}.calc button{background:#4338ca;color:#fff;border:none;padding:11px 20px;font-size:16px;font-weight:600;border-radius:8px;cursor:pointer;margin-top:14px;margin-right:8px}.calc .out{font-size:19px;font-weight:700;margin-top:14px}.calc .steps{font-size:15px;color:#334155;margin-top:6px;white-space:pre-line}.big{font-size:44px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;margin:10px 0}.note{font-size:14px;color:#64748b}.links a{color:#4338ca}footer{margin-top:36px;font-size:13.5px;color:#64748b}table{width:100%;border-collapse:collapse;margin:10px 0}td,th{border:1px solid #cbd5e1;padding:7px 9px;text-align:left;font-size:15px}@media(max-width:560px){h1{font-size:24px}.wrap{padding:18px 12px 40px}.big{font-size:34px}}</style>
+<link rel="stylesheet" href="../theme-inner.css?v=20261216c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How is a monthly loan payment calculated?", "acceptedAnswer": {"@type": "Answer", "text": "With the amortisation formula M = P × r(1+r)^n ÷ ((1+r)^n − 1), where P is the amount borrowed, r is the annual rate divided by 12, and n is the number of monthly payments."}}, {"@type": "Question", "name": "Does a longer loan term save money?", "acceptedAnswer": {"@type": "Answer", "text": "No. A longer term lowers each monthly payment but increases total interest, because the balance falls more slowly and interest accrues for longer."}}, {"@type": "Question", "name": "What is the difference between flat rate and reducing balance?", "acceptedAnswer": {"@type": "Answer", "text": "A flat rate charges interest on the original amount for the whole term. Reducing balance charges interest only on what you still owe, so the same quoted rate costs much less."}}, {"@type": "Question", "name": "Are fees included in this calculation?", "acceptedAnswer": {"@type": "Answer", "text": "No. Add arrangement fees, insurance and other charges to the total cost shown before comparing loan offers."}}]}</script>
+</head>
+<body>
+<div class="wrap">
+<p class="brand"><a href="../"><span class="n">NORY</span><span class="v">VELLO</span></a></p>
+<h1>Loan Calculator</h1>
+<div class="answer"><strong>Short answer:</strong> Enter how much you borrow, the annual interest rate and the term. You get the fixed monthly payment, the total interest over the life of the loan, and the true total cost — the three numbers that decide whether a loan is affordable.</div>
+<div class="calc"><label for="amt">Loan amount</label><input id="amt" type="number" min="0" step="any" placeholder="e.g. 10000">
+<label for="rate">Annual interest rate (%)</label><input id="rate" type="number" min="0" step="any" placeholder="e.g. 8.5">
+<label for="years">Term (years)</label><input id="years" type="number" min="0" step="any" placeholder="e.g. 5">
+<button type="button" onclick="calcLoan()">Calculate payment</button><div class="out" id="out"></div><div class="steps" id="steps"></div></div>
+<h2>How a loan payment is worked out</h2>
+<p>Most instalment loans are amortising: every monthly payment is the same, but its split changes. Early payments are mostly interest, because the balance is at its largest; late payments are mostly principal. The payment is set by the standard formula <strong>M = P × r(1+r)<sup>n</sup> ÷ ((1+r)<sup>n</sup> − 1)</strong>, where P is the amount borrowed, r is the monthly rate (annual rate ÷ 12) and n is the number of monthly payments. This calculator applies that formula exactly, then multiplies the payment by the number of months to show total interest and total cost.</p>
+<h2>Worked example</h2>
+<p>Borrow 10,000 at 8.5% a year over 5 years and the monthly payment is about 205.17. Over 60 payments you hand back roughly 12,310, so the loan costs about 2,310 in interest — nearly a quarter of what you borrowed. Stretch the same loan to 7 years and the payment falls to about 158, which feels easier month to month, but total interest climbs to roughly 3,280. That trade-off is the single most important thing to see before signing: a longer term always lowers the payment and always raises the total cost.</p>
+<h2>What moves the payment most</h2>
+<ul>
+<li><strong>Interest rate</strong> — on a 10,000 five-year loan, dropping from 12% to 8% saves about 20 a month and over 1,200 in total. Shopping around beats negotiating almost anything else.</li>
+<li><strong>Term length</strong> — doubling the term roughly halves the principal part of each payment, but interest keeps accruing on a balance that falls more slowly.</li>
+<li><strong>Amount borrowed</strong> — the payment scales in direct proportion, so borrowing 10% less cuts every payment by 10%.</li>
+<li><strong>Fees</strong> — arrangement fees, insurance and late charges are not in this calculation. Add them to the total cost before comparing offers; a low rate with high fees can lose to a slightly higher rate with none.</li>
+</ul>
+<h2>Flat rate versus reducing balance</h2>
+<p>Some lenders quote a "flat" rate, charged on the original amount for the whole term even though you repay it gradually. A 6% flat rate over five years costs far more than 6% on a reducing balance — roughly double. If a quote does not say which method it uses, ask, and compare using the total amount repayable, which cannot be dressed up. This calculator assumes the standard reducing-balance method used by banks for mortgages and most personal loans.</p>
+<h2>Before you borrow</h2>
+<p>Check the payment against a bad month, not a good one: could you still pay it if income dipped for a quarter? Keep an emergency cushion rather than borrowing to the limit, and remember that secured loans put the asset — car or home — at risk if payments stop. Everything here runs in your browser; nothing you type is sent or stored.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>How is a monthly loan payment calculated?</h3><p>With the amortisation formula M = P × r(1+r)^n ÷ ((1+r)^n − 1), where P is the amount borrowed, r is the annual rate divided by 12, and n is the number of monthly payments.</p><h3>Does a longer loan term save money?</h3><p>No. A longer term lowers each monthly payment but increases total interest, because the balance falls more slowly and interest accrues for longer.</p><h3>What is the difference between flat rate and reducing balance?</h3><p>A flat rate charges interest on the original amount for the whole term. Reducing balance charges interest only on what you still owe, so the same quoted rate costs much less.</p><h3>Are fees included in this calculation?</h3><p>No. Add arrangement fees, insurance and other charges to the total cost shown before comparing loan offers.</p></div>
+<p class="links"><strong>Related tools:</strong> <a href="../mortgage-calculator/">Mortgage Calculator</a> · <a href="../compound-interest-calculator/">Compound Interest Calculator</a> · <a href="../savings-calculator/">Savings Calculator</a></p>
+<div style="margin:28px auto 4px;text-align:center;max-width:100%;overflow:hidden">
+<div id="container-d3643148ad0d192d49387f5ff33bfbab"></div>
+<div id="noryvello-ad-banner-slot"></div>
+</div>
+<footer>© Noryvello — <a href="https://noryvello.github.io/">noryvello.github.io</a> · <a href="../about/">About</a> · <a href="../contact/">Contact</a> · <a href="../privacy-policy/">Privacy Policy</a> · <a href="../disclaimer/">Disclaimer</a> · <a href="../terms-and-conditions/">Terms</a></footer>
+</div>
+<script>function fmt(n){return n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});}
+function calcLoan(){var P=parseFloat(document.getElementById('amt').value),a=parseFloat(document.getElementById('rate').value),y=parseFloat(document.getElementById('years').value),out=document.getElementById('out'),st=document.getElementById('steps');
+if(!(P>0)||isNaN(a)||a<0||!(y>0)){out.textContent='Enter an amount, a rate (0 or more) and a term.';st.textContent='';return;}
+var n=Math.round(y*12),r=a/100/12,m=r===0?P/n:P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1),tot=m*n;
+out.textContent='Monthly payment: '+fmt(m);
+st.textContent='Payments: '+n+' monthly\nTotal repaid: '+fmt(tot)+'\nTotal interest: '+fmt(tot-P)+'\nFirst payment split: '+fmt(P*r)+' interest, '+fmt(m-P*r)+' principal.';}</script>
+<script src="../ads-config.js"></script>
+</body>
+</html>
